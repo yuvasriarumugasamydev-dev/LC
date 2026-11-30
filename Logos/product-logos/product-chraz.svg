@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" role="img" aria-labelledby="title">
+  <title id="title">Chraz restaurant software logo</title>
+  <g fill="#fff" stroke="#20243a" stroke-width="6" stroke-linejoin="round">
+    <path d="M130 18c-17 0-30 13-30 29-15 4-24 16-24 30 0 17 14 30 31 30h114c17 0 30-13 30-30 0-14-9-26-23-30 0-16-13-29-30-29-8 0-15 3-20 8-6-10-17-16-29-16-12 0-23 6-29 16-5-5-12-8-20-8z"/>
+    <path d="M88 104h140v12c0 9-7 16-16 16H104c-9 0-16-7-16-16z"/>
+  </g>
+  <circle cx="158" cy="81" r="3.5" fill="#20243a"/>
+  <circle cx="190" cy="81" r="3.5" fill="#20243a"/>
+  <path d="M163 96q11 9 22 0" fill="none" stroke="#d94c43" stroke-width="4" stroke-linecap="round"/>
+  <text x="180" y="166" text-anchor="middle" fill="#20243a" font-family="Georgia,serif" font-size="43" font-weight="700">Chraz</text>
+</svg>

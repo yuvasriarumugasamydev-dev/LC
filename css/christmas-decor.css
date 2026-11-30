@@ -1,0 +1,91 @@
+.christmas-decor-target {
+  position: relative;
+  isolation: isolate;
+}
+
+.christmas-decor-target > .container,
+.christmas-decor-target > .container-fluid {
+  position: relative;
+  z-index: 2;
+}
+
+.christmas-snowflake-corners {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.christmas-snowflake-corners span {
+  position: absolute;
+  aspect-ratio: 1;
+  opacity: 0.42;
+  background: #81d3e8;
+  -webkit-mask: url("../christmas/Untitled_design.webp") center / contain no-repeat;
+  mask: url("../christmas/Untitled_design.webp") center / contain no-repeat;
+  animation: christmas-snowflake-spin 30s linear infinite;
+}
+.christmas-snowflake-corners .top-left,
+.christmas-snowflake-corners .bottom-right { width: clamp(150px, 20vw, 220px); }
+.christmas-snowflake-corners .top-left { top: -34px; left: -38px; }
+.christmas-snowflake-corners .left-mid,
+.christmas-snowflake-corners .right-mid { width: clamp(64px, 8vw, 92px); opacity: 0.34; animation-duration: 36s; }
+.christmas-snowflake-corners .left-mid { top: 45%; left: -30px; animation-direction: reverse; }
+.christmas-snowflake-corners .right-mid { top: 50%; right: -30px; }
+.christmas-snowflake-corners .bottom-right { right: -38px; bottom: -34px; animation-duration: 40s; animation-direction: reverse; }
+@keyframes christmas-snowflake-spin { to { transform: rotate(360deg); } }
+
+.christmas-site-sticker-anchor {
+  position: absolute;
+  z-index: 1;
+  width: clamp(38px, 4.5vw, 68px);
+  max-height: 98px;
+  opacity: 0.94;
+  pointer-events: none;
+}
+
+.christmas-site-sticker {
+  display: block;
+  width: 100%;
+  max-height: 98px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 9px rgba(8, 18, 35, 0.28));
+  animation: christmas-sticker-drift 4.2s ease-in-out infinite;
+  animation-delay: var(--sticker-delay, 0s);
+}
+
+.christmas-site-sticker-anchor--left { left: 10px; }
+.christmas-site-sticker-anchor--right { right: 10px; }
+.christmas-site-sticker-anchor--top { top: 14px; }
+.christmas-site-sticker-anchor--bottom { bottom: 14px; }
+.christmas-site-sticker-anchor--middle { top: 50%; transform: translateY(-50%); }
+.christmas-site-sticker-anchor--ornament { width: clamp(38px, 4vw, 58px); opacity: 1; }
+
+@keyframes christmas-sticker-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-5deg) scale(1); }
+  50% { transform: translate3d(8px, -13px, 0) rotate(6deg) scale(1.06); }
+}
+
+@media (max-width: 767.98px) {
+  .christmas-site-sticker-anchor { width: 44px; opacity: 0.94; }
+  .christmas-site-sticker-anchor--left { left: 1px; }
+  .christmas-site-sticker-anchor--right { right: 1px; }
+  .christmas-site-sticker { max-height: 82px; }
+  .christmas-site-sticker-anchor--ornament { width: 40px; opacity: 1; }
+}
+
+@media (max-width: 575.98px) {
+  .christmas-site-sticker-anchor { width: 38px; opacity: 0.92; }
+  .christmas-site-sticker { max-height: 70px; }
+  .christmas-site-sticker-anchor--ornament { width: 36px; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-site-sticker,
+  .christmas-snowflake-corners span { animation: none; }
+}
+
+.christmas-product-card { position: relative; }
+.christmas-product-sticker { position: absolute; z-index: 4; top: 14px; right: 14px; width: 48px; height: 48px; object-fit: contain; pointer-events: none; filter: drop-shadow(0 3px 7px rgba(8,18,35,.22)); animation: christmas-sticker-drift 4.2s ease-in-out infinite; }
+@media (max-width: 767.98px) { .christmas-product-sticker { width: 38px; height: 38px; top: 10px; right: 10px; } }
+

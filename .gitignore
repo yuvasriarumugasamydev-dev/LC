@@ -1,0 +1,6 @@
+﻿.data/
+.sessions/
+log/
+uploads/
+.vscode/
+*.log
