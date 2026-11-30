@@ -1,0 +1,1263 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>if(/\.(html|php)$/i.test(location.pathname)){history.replaceState(null,'',(location.pathname.replace(/\.(html|php)$/i,'').replace(/\/index$/i,'')||'/')+location.search+location.hash);}</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphic Design Services in Tirunelveli | Life Changers Ind</title>
+  <meta name="description" content="Life Changers Ind creates logos, brand identity, posters and digital graphics for businesses in Tirunelveli and across India.">
+  <link rel="icon" href="assets/logo/image-mark-transparent.png?v=logo-favicon-2" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="css/style.css?v=christmas-active-hat-drop-1" rel="stylesheet">
+
+  <style>
+    /* ENQUIRE POPUP MODAL STYLES */
+    .enquire-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 14, 40, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .enquire-modal-backdrop.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .enquire-modal-dialog {
+      background: #ffffff;
+      width: 100%;
+      max-width: 620px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: 24px;
+      box-shadow: 0 25px 70px rgba(10, 16, 48, 0.35);
+      border: 1px solid rgba(59, 76, 138, 0.14);
+      overflow: hidden;
+      transform: scale(0.92) translateY(20px);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .enquire-modal-backdrop.active .enquire-modal-dialog {
+      transform: scale(1) translateY(0);
+    }
+    .enquire-modal-header {
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid #edf0f8;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      background: #fafbff;
+      flex-shrink: 0;
+    }
+    .enquire-modal-title-wrap h3 {
+      margin: 0 0 4px 0;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0f1638;
+    }
+    .enquire-modal-title-wrap p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #637092;
+    }
+    .enquire-modal-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, rgba(59, 76, 138, 0.1), rgba(255, 80, 98, 0.12));
+      color: #ff5062;
+      border: 1px solid rgba(255, 80, 98, 0.2);
+      margin-bottom: 6px;
+    }
+    .enquire-modal-close {
+      background: #edf1fb;
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      color: #556085;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+    .enquire-modal-close:hover {
+      background: #ff5062;
+      color: #fff;
+      transform: rotate(90deg);
+    }
+    .enquire-modal-body {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+    }
+    .enquire-form-group {
+      margin-bottom: 16px;
+    }
+    .enquire-form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #273456;
+      margin-bottom: 6px;
+    }
+    .enquire-form-label span.req {
+      color: #ff5062;
+    }
+    .enquire-form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #dfe5f2;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      color: #0f1638;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      box-sizing: border-box;
+      font-family: inherit;
+      background-color: #ffffff;
+    }
+    .enquire-form-control:focus {
+      border-color: #3b4c8a;
+      box-shadow: 0 0 0 3px rgba(59, 76, 138, 0.12);
+    }
+    select.enquire-form-control {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%233B4C8A' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 38px;
+      cursor: pointer;
+    }
+    .enquire-submit-btn {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      color: #ffffff;
+      border: none;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 22px rgba(59, 76, 138, 0.28);
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+    .enquire-submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(255, 80, 98, 0.35);
+    }
+    .enquire-submit-btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .enquire-success-msg {
+      display: none;
+      text-align: center;
+      padding: 24px 10px;
+    }
+    .enquire-success-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(37, 211, 102, 0.12);
+      color: #25D366;
+      font-size: 2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    /* Custom Styling for Graphics Design Showcase */
+    .gd-hero {
+      background: radial-gradient(circle at top right, rgba(255, 80, 98, 0.2), transparent 45%),
+                  radial-gradient(circle at bottom left, rgba(168, 85, 247, 0.2), transparent 45%),
+                  linear-gradient(135deg, #070A1C 0%, #150E30 55%, #25123A 100%);
+      padding: 90px 0 60px;
+      position: relative;
+      overflow: hidden;
+      color: #FFFFFF;
+    }
+    .gd-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 38px 38px;
+      pointer-events: none;
+    }
+    .gd-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 80, 98, 0.14);
+      border: 1px solid rgba(255, 80, 98, 0.35);
+      border-radius: 100px;
+      padding: 7px 22px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #FF5062;
+      margin-bottom: 22px;
+      box-shadow: 0 0 20px rgba(255, 80, 98, 0.2);
+    }
+    .gd-hero-title {
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      font-weight: 900;
+      line-height: 1.15;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+    }
+    .gd-hero-title .gradient-text {
+      background: none !important;
+      -webkit-text-fill-color: #FF6878 !important;
+      color: #FF6878 !important;
+      display: inline-block;
+    }
+    .gd-hero-tagline {
+      font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #FF5062 0%, #FF8A3D 35%, #A855F7 70%, #00C4FF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 22px;
+      display: inline-block;
+    }
+    .gd-hero-desc {
+      font-size: 1.1rem;
+      color: #B2BDDB;
+      line-height: 1.85;
+      max-width: 620px;
+      margin-bottom: 34px;
+    }
+    .gd-stat-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      padding: 16px 20px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .gd-stat-pill:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 80, 98, 0.4);
+      background: rgba(255, 255, 255, 0.09);
+    }
+    .gd-stat-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      flex-shrink: 0;
+    }
+    .gd-stat-val {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.1;
+      font-family: var(--font-head);
+    }
+    .gd-stat-lbl {
+      font-size: 0.76rem;
+      color: #9098BF;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    /* Creative Design Cards */
+    .gd-service-card {
+      background: #FFFFFF;
+      border-radius: 22px;
+      padding: 34px 28px;
+      border: 1.5px solid rgba(84, 103, 181, 0.14);
+      box-shadow: 0 12px 32px rgba(15, 22, 56, 0.05);
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: visible;
+    }
+    .gd-service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--gd-card-gradient, linear-gradient(90deg, #FF5062, #A855F7));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease;
+    }
+    .gd-service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 22px 48px rgba(15, 22, 56, 0.12);
+      border-color: rgba(255, 80, 98, 0.35);
+    }
+    .gd-service-card:hover,
+    .gd-service-card:focus-within {
+      z-index: 5;
+    }
+    .gd-service-card:hover::before {
+      transform: scaleX(1);
+    }
+    .gd-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .gd-card-icon {
+      position: relative;
+      z-index: 2;
+      width: 60px;
+      height: 60px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.65rem;
+      transform-origin: center;
+      transition: transform 0.45s cubic-bezier(0.2, 0.85, 0.25, 1.35),
+                  filter 0.35s ease;
+    }
+    .gd-service-card:hover .gd-card-icon,
+    .gd-service-card:focus-within .gd-card-icon {
+      transform: translate3d(0, -22px, 0) scale(1.4) rotate(-8deg);
+      filter: drop-shadow(0 16px 12px rgba(15, 22, 56, 0.3));
+    }
+    .gd-service-card::before {
+      border-radius: 22px 22px 0 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .gd-card-icon { transition: none; }
+      .gd-service-card:hover .gd-card-icon,
+      .gd-service-card:focus-within .gd-card-icon { transform: none; }
+    }
+    .gd-card-badge {
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 50px;
+      background: #F1F4FA;
+      color: #4A5578;
+    }
+    .gd-card-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0F1638;
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+    .gd-card-desc {
+      font-size: 0.93rem;
+      color: #4A5578;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .gd-card-footer {
+      border-top: 1px solid rgba(84, 103, 181, 0.1);
+      padding-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #FF5062;
+    }
+    .gd-card-footer a,
+    .gd-card-footer button {
+      background: linear-gradient(135deg, #273C82 0%, #FF5062 100%);
+      border: 0;
+      border-radius: 999px;
+      padding: 9px 13px;
+      cursor: pointer;
+      font-family: inherit;
+      color: #FFFFFF;
+      display: inline-flex;
+      flex: 0 0 auto;
+      white-space: nowrap;
+      align-items: center;
+      gap: 6px;
+      font-size: .8rem;
+      font-weight: 750;
+      box-shadow: 0 5px 14px rgba(39, 60, 130, .2);
+      transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+    }
+    .gd-card-footer a:hover,
+    .gd-card-footer button:hover {
+      color: #FFFFFF;
+      background: linear-gradient(135deg, #FF5062 0%, #A855F7 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(255, 80, 98, .28);
+    }
+
+    /* Unique Request Callout Box */
+    .unique-request-box {
+      background: linear-gradient(135deg, rgba(255, 80, 98, 0.08) 0%, rgba(168, 85, 247, 0.08) 100%), #FFFFFF;
+      border: 2px dashed rgba(255, 80, 98, 0.4);
+      border-radius: 26px;
+      padding: 40px 34px;
+      box-shadow: 0 14px 40px rgba(255, 80, 98, 0.06);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.35s ease;
+    }
+    .unique-request-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 50px rgba(255, 80, 98, 0.14);
+      border-color: #FF5062;
+    }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <meta name="keywords" content="graphic design Tirunelveli, logo design, brand identity design, poster design, business graphic design, Tamil Nadu">
+  <link rel="canonical" href="https://www.lifechangersind.com/graphics-design">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Life Changers Ind">
+  <meta property="og:title" content="Graphic Design Services in Tirunelveli | Life Changers Ind">
+  <meta property="og:description" content="Life Changers Ind creates logos, brand identity, posters and digital graphics for businesses in Tirunelveli and across India.">
+  <meta property="og:url" content="https://www.lifechangersind.com/graphics-design">
+  <meta property="og:image" content="https://www.lifechangersind.com/assets/logo/image.png">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Graphic Design Services in Tirunelveli | Life Changers Ind">
+  <meta name="twitter:description" content="Life Changers Ind creates logos, brand identity, posters and digital graphics for businesses in Tirunelveli and across India.">
+  <meta name="twitter:image" content="https://www.lifechangersind.com/assets/logo/image.png">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body><div id="scrollProgressBar"></div>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+      <div>
+        <div class="nav-logo-name">Life Changers Ind</div>
+        <div class="nav-logo-tag">Enlightenment to the Future</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Our Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions-group d-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <a href="https://wa.me/919486042369" class="nav-social-btn nav-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/lifechangersind/" class="nav-social-btn nav-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/lc.ind.50" class="nav-social-btn nav-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="nav-social-btn nav-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="gd-hero">
+  <div class="container position-relative text-center" style="z-index: 2;">
+    <h1 class="gd-hero-title mt-3">
+      GRAPHICS <span class="gradient-text">DESIGN</span>
+    </h1>
+    <div class="gd-hero-tagline">
+      LET US DESIGN YOUR DREAMS
+    </div>
+    <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+      <a href="#creative-services" class="btn-lc btn-primary-lc">
+        Explore Services <i class="fas fa-arrow-down"></i>
+      </a>
+      <a href="https://wa.me/919486042369?text=Hi%20Life%20Changers%20IND,%20I%20want%20to%20start%20a%20Graphics%20Design%20project!" target="_blank" class="btn-lc btn-outline-lc">
+        <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem;"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BREADCRUMB BAR -->
+<div style="background:#FFFFFF;border-bottom:1px solid rgba(84,103,181,0.12);padding:14px 0;">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <div class="breadcrumb-lc mb-0">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="services.html">Services</a>
+        <span>/</span>
+        <span style="color:var(--clr-accent);font-weight:700;">Graphics Design</span>
+      </div>
+      <div class="d-none d-md-flex align-items-center gap-3" style="font-size:0.86rem;color:#4A5578;">
+        <span><i class="fas fa-brush text-danger"></i> Custom Typography &amp; Branding</span>
+        <span>&bull;</span>
+        <span><i class="fas fa-video text-primary"></i> 4K Video &amp; AI Productions</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CORE CREATIVE DESIGN SERVICES (Directly from Poster) -->
+<section id="creative-services" class="section-padding" style="background:#F8FAFD;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag" style="background:rgba(255,80,98,0.12);border-color:rgba(255,80,98,0.28);color:#FF5062;margin:0 auto 16px;">
+        Visual Identity &amp; Media Studio
+      </div>
+      <h2 class="section-title">
+        Crafted To <span class="gradient-text">Captivate Your Audience</span>
+      </h2>
+      <div class="divider center"></div>
+      <p class="section-subtitle" style="margin:0 auto;">
+        From iconic brand trademarks to viral social banners and AI video promotions, our creative team turns imagination into high-converting visuals.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- 1. LOGOS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #FF5062, #FF7E36);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;">
+              <i class="fas fa-pen-nib" aria-hidden="true"></i>
+            </div>
+            <span class="gd-card-badge">Brand Trademark</span>
+          </div>
+          <h3 class="gd-card-title">Logos</h3>
+          <p class="gd-card-desc">
+            Your brand deserves a symbol that speaks volumes. At Life Changers IND, we craft custom logos that blend creativity with clarity, ensuring your identity stands out across industries. From minimalist marks to detailed emblems, our designs capture your vision and leave a lasting impression.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Full Vector Source Files</span>
+            <button type="button" class="open-enquiry-modal" data-service="Logo Design" data-title="Logos (Brand Trademark)" data-subject="Order Enquiry for Logo Design">Order Logo <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. POSTERS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #FF7E36, #FFD84A);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(255,126,54,0.12);color:#FF7E36;">
+              <i class="fas fa-image"></i>
+            </div>
+            <span class="gd-card-badge">Event &amp; Campaign</span>
+          </div>
+          <h3 class="gd-card-title">Posters</h3>
+          <p class="gd-card-desc">
+            Posters are more than visuals&mdash;they're storytellers. We design eye-catching posters for events, campaigns, and promotions, combining bold layouts, impactful typography, and vibrant imagery. Whether digital or print, our posters amplify your message and engage your audience instantly.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Print &amp; Digital HD</span>
+            <button type="button" class="open-enquiry-modal" data-service="Poster Design" data-title="Posters (Event &amp; Campaign)" data-subject="Order Enquiry for Poster Design">Order Poster <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. LETTER HEADS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #3F5199, #00C4FF);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(63,81,153,0.12);color:#3F5199;">
+              <i class="fas fa-envelope-open-text"></i>
+            </div>
+            <span class="gd-card-badge">Corporate Identity</span>
+          </div>
+          <h3 class="gd-card-title">Letter Heads</h3>
+          <p class="gd-card-desc">
+            Professional communication starts with presentation. Our tailored letterhead designs reflect your brand's personality while maintaining a clean, corporate look. With precise alignment, elegant fonts, and subtle branding, we help you make every document a statement of trust and professionalism.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Word &amp; PDF Formats</span>
+            <button type="button" class="open-enquiry-modal" data-service="Letterhead &amp; Stationery" data-title="Letter Heads (Corporate Identity)" data-subject="Order Enquiry for Letterhead &amp; Stationery">Order Stationery <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. BANNERS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #00C4FF, #10B981);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(0,196,255,0.12);color:#00C4FF;">
+              <i class="fas fa-ad"></i>
+            </div>
+            <span class="gd-card-badge">Frontline Reach</span>
+          </div>
+          <h3 class="gd-card-title">Banners</h3>
+          <p class="gd-card-desc">
+            From storefronts to social media, banners are your frontline ambassadors. Life Changers IND creates dynamic banners that command attention, optimized for both digital platforms and physical displays. We balance striking visuals with concise messaging to maximize visibility and impact.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Web &amp; Physical Flex</span>
+            <button type="button" class="open-enquiry-modal" data-service="Banner Design" data-title="Banners (Frontline Reach)" data-subject="Order Enquiry for Banner Design">Order Banner <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. VIDEO EDITING -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #A855F7, #FF5062);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;">
+              <i class="fas fa-video"></i>
+            </div>
+            <span class="gd-card-badge">Cinematic Narrative</span>
+          </div>
+          <h3 class="gd-card-title">Video Editing</h3>
+          <p class="gd-card-desc">
+            Bring your stories to life with our professional video editing services. We refine raw footage into polished narratives, adding transitions, effects, and sound design that elevate your content. Perfect for corporate presentations, social media campaigns, and event highlights.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> 4K Transitions &amp; Audio</span>
+            <button type="button" class="open-enquiry-modal" data-service="Video Editing" data-title="Video Editing (Cinematic Narrative)" data-subject="Order Enquiry for Video Editing">Order Video Edit <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. AI VIDEO PROMOTIONS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #FF5062, #00C4FF);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;">
+              <i class="fas fa-magic"></i>
+            </div>
+            <span class="gd-card-badge">Next-Gen AI Ads</span>
+          </div>
+          <h3 class="gd-card-title">AI Video Promotions</h3>
+          <p class="gd-card-desc">
+            Harness the future of marketing with AI-powered video promotions. At Life Changers IND, we integrate advanced AI tools to create personalized, engaging promotional videos that resonate with your audience. From automated voiceovers to smart visual effects, we deliver cutting-edge content that drives results.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Automated Voice &amp; FX</span>
+            <button type="button" class="open-enquiry-modal" data-service="AI Video Promotions" data-title="AI Video Promotions (Next-Gen AI Ads)" data-subject="Order Enquiry for AI Video Promotions">Order AI Promo <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 7. BUSINESS CARDS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #10B981, #00C4FF);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(16,185,129,0.12);color:#10B981;">
+              <i class="fas fa-id-card"></i>
+            </div>
+            <span class="gd-card-badge">Executive Impression</span>
+          </div>
+          <h3 class="gd-card-title">Business Cards</h3>
+          <p class="gd-card-desc">
+            Make an unforgettable first impression. We design sleek, premium business cards that reflect your brand's excellence. From modern minimalist layouts to luxurious matte, gloss, embossed finishes and smart contactless QR code integrations, our cards establish trust at first glance.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Print-Ready &amp; Digital QR</span>
+            <button type="button" class="open-enquiry-modal" data-service="Business Card Design" data-title="Business Cards (Executive Impression)" data-subject="Order Enquiry for Business Card Design">Order Card <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. COMPANY PROFILES -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #3F5199, #A855F7);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(63,81,153,0.12);color:#3F5199;">
+              <i class="fas fa-building"></i>
+            </div>
+            <span class="gd-card-badge">Corporate Portfolio</span>
+          </div>
+          <h3 class="gd-card-title">Company Profiles</h3>
+          <p class="gd-card-desc">
+            Present your company story, core capabilities, milestones, and achievements with an executive corporate profile. We craft compelling, magazine-quality pitch decks and company profiles that win investor confidence, attract enterprise clients, and close high-value deals.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Interactive PDF &amp; Print</span>
+            <button type="button" class="open-enquiry-modal" data-service="Company Profile Design" data-title="Company Profiles (Corporate Portfolio)" data-subject="Order Enquiry for Company Profile Design">Order Profile <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. BROCHURES -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #FF5062, #FF7E36);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;">
+              <i class="fas fa-book-open"></i>
+            </div>
+            <span class="gd-card-badge">Marketing Collateral</span>
+          </div>
+          <h3 class="gd-card-title">Brochures</h3>
+          <p class="gd-card-desc">
+            Transform your marketing narrative into an engaging reading experience. Whether bi-fold, tri-fold, multi-page corporate booklets or interactive digital e-brochures, we combine persuasive visual flow, crisp product showcase layouts, and brand harmony to captivate prospects.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Bi-fold, Tri-fold &amp; Booklets</span>
+            <button type="button" class="open-enquiry-modal" data-service="Brochure Design" data-title="Brochures (Marketing Collateral)" data-subject="Order Enquiry for Brochure Design">Order Brochure <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10. MENU CARDS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #FF7E36, #10B981);">
+          <div class="gd-card-top">
+            <div class="gd-card-icon" style="background:rgba(255,126,54,0.12);color:#FF7E36;">
+              <i class="fas fa-utensils"></i>
+            </div>
+            <span class="gd-card-badge">Hospitality &amp; Dining</span>
+          </div>
+          <h3 class="gd-card-title">Menu Cards</h3>
+          <p class="gd-card-desc">
+            Stimulate your customers' appetite with mouth-watering menu design. Tailored for cafes, fine dining restaurants, bistros, and food trucks, our menu layouts feature clear culinary categorizations, elegant typography, high-definition food styling, and smart contactless QR code layouts.
+          </p>
+          <div class="gd-card-footer">
+            <span><i class="fas fa-check text-success"></i> Dine-in, Takeaway &amp; QR</span>
+            <button type="button" class="open-enquiry-modal" data-service="Menu Card Design" data-title="Menu Cards (Hospitality &amp; Dining)" data-subject="Order Enquiry for Menu Card Design">Order Menu Card <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- ADDITIONAL CREATIVE SERVICES -->
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #A855F7, #00C4FF);">
+          <div class="gd-card-top"><div class="gd-card-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;"><i class="fas fa-camera-retro"></i></div><span class="gd-card-badge">Photo Retouching</span></div>
+          <h3 class="gd-card-title">Photo Editing</h3><p class="gd-card-desc">Enhance your photos with careful retouching, color correction, background cleanup, and polished finishing for personal, business, and social media use.</p>
+          <div class="gd-card-footer"><span><i class="fas fa-check text-success"></i> Retouching &amp; Color Fixes</span><button type="button" class="open-enquiry-modal" data-service="Photo Editing" data-title="Photo Editing (Photo Retouching)" data-subject="Order Enquiry for Photo Editing">Order Photo Edit <i class="fas fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #3F5199, #A855F7);">
+          <div class="gd-card-top"><div class="gd-card-icon" style="background:rgba(63,81,153,0.12);color:#3F5199;"><i class="fas fa-file-pdf"></i></div><span class="gd-card-badge">Document Studio</span></div>
+          <h3 class="gd-card-title">PDF Editing</h3><p class="gd-card-desc">Update and refine PDF documents with clean formatting, page adjustments, text and image changes, and a professional final layout.</p>
+          <div class="gd-card-footer"><span><i class="fas fa-check text-success"></i> Clean, Ready-to-Share PDFs</span><button type="button" class="open-enquiry-modal" data-service="PDF Editing" data-title="PDF Editing (Document Studio)" data-subject="Order Enquiry for PDF Editing">Order PDF Edit <i class="fas fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #FF7E36, #FFD84A);">
+          <div class="gd-card-top"><div class="gd-card-icon" style="background:rgba(255,126,54,0.12);color:#FF7E36;"><i class="fas fa-print"></i></div><span class="gd-card-badge">Print Production</span></div>
+          <h3 class="gd-card-title">Surface Printing</h3><p class="gd-card-desc">Create custom printed designs for selected surfaces and promotional items, prepared with attention to artwork placement, color, and print-ready quality.</p>
+          <div class="gd-card-footer"><span><i class="fas fa-check text-success"></i> Custom Print Artwork</span><button type="button" class="open-enquiry-modal" data-service="Surface Printing" data-title="Surface Printing (Print Production)" data-subject="Order Enquiry for Surface Printing">Order Printing <i class="fas fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #00C4FF, #10B981);">
+          <div class="gd-card-top"><div class="gd-card-icon" style="background:rgba(0,196,255,0.12);color:#00A6D8;"><i class="fas fa-photo-video"></i></div><span class="gd-card-badge">Digital Content</span></div>
+          <h3 class="gd-card-title">Image &amp; Video Editing</h3><p class="gd-card-desc">Polish images and video content with thoughtful edits, color work, transitions, and finishing tailored to your platform and audience.</p>
+          <div class="gd-card-footer"><span><i class="fas fa-check text-success"></i> Social &amp; Business Content</span><button type="button" class="open-enquiry-modal" data-service="Image &amp; Video Editing" data-title="Image &amp; Video Editing (Digital Content)" data-subject="Order Enquiry for Image &amp; Video Editing">Order Edit <i class="fas fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #A855F7, #FF5062);">
+          <div class="gd-card-top"><div class="gd-card-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;"><i class="fas fa-film"></i></div><span class="gd-card-badge">Motion Graphics</span></div>
+          <h3 class="gd-card-title">Animated Video Creation</h3><p class="gd-card-desc">Turn your idea into an engaging animated video with a clear visual story, lively motion, and a style suited to your brand or occasion.</p>
+          <div class="gd-card-footer"><span><i class="fas fa-check text-success"></i> Custom Motion &amp; Story</span><button type="button" class="open-enquiry-modal" data-service="Animated Video Creation" data-title="Animated Video Creation (Motion Graphics)" data-subject="Order Enquiry for Animated Video Creation">Order Animation <i class="fas fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #10B981, #00C4FF);">
+          <div class="gd-card-top"><div class="gd-card-icon" style="background:rgba(16,185,129,0.12);color:#10B981;"><i class="fas fa-file-alt"></i></div><span class="gd-card-badge">Career Branding</span></div>
+          <h3 class="gd-card-title">Custom CV Design</h3><p class="gd-card-desc">Present your experience with a custom-designed CV that is easy to scan, professionally formatted, and tailored to your career goals.</p>
+          <div class="gd-card-footer"><span><i class="fas fa-check text-success"></i> Editable &amp; PDF Formats</span><button type="button" class="open-enquiry-modal" data-service="Custom CV Design" data-title="Custom CV Design (Career Branding)" data-subject="Order Enquiry for Custom CV Design">Order CV Design <i class="fas fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #FF5062, #FF7E36);">
+          <div class="gd-card-top"><div class="gd-card-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;"><i class="fas fa-gift"></i></div><span class="gd-card-badge">Memorable Moments</span></div>
+          <h3 class="gd-card-title">Special Day Video Editing</h3><p class="gd-card-desc">Celebrate birthdays, anniversaries, and other special days with a personal video edit that brings photos and clips together into a keepsake.</p>
+          <div class="gd-card-footer"><span><i class="fas fa-check text-success"></i> Photos, Clips &amp; Music</span><button type="button" class="open-enquiry-modal" data-service="Special Day Video Editing" data-title="Special Day Video Editing (Memorable Moments)" data-subject="Order Enquiry for Special Day Video Editing">Order Special Video <i class="fas fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="gd-service-card" style="--gd-card-gradient: linear-gradient(90deg, #A855F7, #FF5062);">
+          <div class="gd-card-top"><div class="gd-card-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;"><i class="fas fa-heart"></i></div><span class="gd-card-badge">Engagement Memories</span></div>
+          <h3 class="gd-card-title">Engagement Video Editing</h3><p class="gd-card-desc">Shape your engagement photos and footage into a warm, polished video that captures the occasion and is ready to share with family and friends.</p>
+          <div class="gd-card-footer"><span><i class="fas fa-check text-success"></i> Event Highlights &amp; Music</span><button type="button" class="open-enquiry-modal" data-service="Engagement Video Editing" data-title="Engagement Video Editing (Engagement Memories)" data-subject="Order Enquiry for Engagement Video Editing">Order Engagement Video <i class="fas fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 7. WE TAKE UNIQUE REQUESTS (Featured Callout Box from Poster) -->
+    <div class="row mt-5">
+      <div class="col-12">
+        <div class="unique-request-box">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-3" style="background:rgba(255,80,98,0.15);color:#FF5062;font-size:0.82rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;">
+                <i class="fas fa-gem"></i> Bespoke Creative Solutions
+              </div>
+              <h2 style="font-size:clamp(1.8rem, 3.2vw, 2.5rem);font-weight:900;color:#0F1638;margin-bottom:14px;">
+                WE TAKE <span class="gradient-text">UNIQUE REQUESTS</span>
+              </h2>
+              <p style="font-size:1.05rem;color:#4A5578;line-height:1.8;margin-bottom:0;">
+                We understand that creativity doesn't fit into boxes. Our team specializes in customized design solutions&mdash;whether it's festival greetings, personalized event graphics, or innovative layouts tailored to your unique vision. <strong>If you can imagine it, we can design it.</strong>
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="https://wa.me/919486042369?text=Hi%20Life%20Changers%20IND,%20I%20have%20a%20unique%20graphic%20design%20request!" target="_blank" class="btn-lc btn-primary-lc shadow-lg">
+                <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem;"></i> Submit Unique Request
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CALL TO ACTION BANNER -->
+<section class="section-padding" style="background:#070A1C;position:relative;">
+  <div class="container">
+    <div style="background:radial-gradient(circle at top right, rgba(255, 80, 98, 0.25), transparent 50%), radial-gradient(circle at bottom left, rgba(168, 85, 247, 0.25), transparent 50%), linear-gradient(135deg, #070A1C 0%, #0F1638 100%);border:1.5px solid rgba(84, 103, 181, 0.25);border-radius:30px;padding:60px 40px;color:#FFFFFF;box-shadow:0 24px 60px rgba(7, 10, 28, 0.4);" class="text-center">
+      <div class="section-tag" style="background:rgba(255,80,98,0.15);border-color:rgba(255,80,98,0.3);color:#FF5062;margin-bottom:20px;">
+        Bring Your Brand Vision To Life
+      </div>
+      <h2 style="font-size:clamp(2rem, 3.8vw, 3rem);font-weight:800;color:#FFFFFF;margin-bottom:18px;">
+        Let Us Design Your Dreams
+      </h2>
+      <p style="font-size:1.05rem;color:#B2BDDB;max-width:640px;margin:0 auto 36px;line-height:1.8;">
+        Partner with Life Changers IND to create world-class visual identities, marketing collateral, and AI video productions that command attention.
+      </p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <button type="button" class="btn-lc btn-primary-lc open-enquiry-modal" data-service="Graphics Design" data-title="Graphics Design Project" data-subject="Start Your Graphics Design Project">
+          Start Your Design Project <i class="fas fa-arrow-right"></i>
+        </button>
+        <a href="https://wa.me/919486042369?text=Hi%20Life%20Changers%20IND,%20I%20want%20to%20start%20a%20Graphics%20Design%20project!" target="_blank" class="btn-lc btn-outline-lc">
+          <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem;"></i> WhatsApp Us Now
+        </a>
+        <a href="services.html" class="btn-lc btn-outline-lc" style="color:#FFFFFF;border-color:rgba(255,255,255,0.25);">
+          View All Services <i class="fas fa-list"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="nav-logo mb-4 d-inline-flex" href="index.html">
+          <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+          <div class="ms-2">
+            <div class="nav-logo-name">Life Changers Ind</div>
+            <div class="nav-logo-tag">Enlightenment to the Future</div>
+          </div>
+        </a>
+        <p class="footer-desc">
+          A premier IT &amp; Software Development Company delivering innovative digital solutions from Tirunelveli, Tamil Nadu.
+        </p>
+        <div class="footer-social">
+          <a href="https://wa.me/919486042369" class="footer-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/lifechangersind/" class="footer-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/lc.ind.50" class="footer-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="footer-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="products.html"><i class="fas fa-chevron-right"></i> Our Products</a></li>
+          <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+          <li><a href="team.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+          <li><a href="careers.html"><i class="fas fa-chevron-right"></i> Careers</a></li>
+          <li><a href="internship.html"><i class="fas fa-chevron-right"></i> Internship</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Services</h6>
+        <ul class="footer-links">
+          <li><a href="graphics-design.html"><i class="fas fa-chevron-right"></i> Graphics Design</a></li>
+          <li><a href="digital-marketing.html"><i class="fas fa-chevron-right"></i> Digital Marketing</a></li>
+          <li><a href="web-development.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+          <li><a href="software-development.html"><i class="fas fa-chevron-right"></i> Software Development</a></li>
+          <li><a href="app-development.html"><i class="fas fa-chevron-right"></i> App Development</a></li>
+          <li><a href="ai-solutions.html"><i class="fas fa-chevron-right"></i> AI Solutions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact Info</h6>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span><a href="https://maps.google.com/?q=Life+Changers+Ind+5%2F106A+JJ+Nagar+Reddiarpatti+Tirunelveli+Tamil+Nadu+627007" target="_blank" rel="noopener">5/106A, JJ Nagar, Reddiarpatti, Tirunelveli, TN 627007</a></span></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span><a href="tel:+919486042369">+91 94860 42369</a> | <a href="tel:+919943042369">+91 99430 42369</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@lifechangersind.com">info@lifechangersind.com</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon &ndash; Sat: 24 Hours</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Life Changers Ind. All rights reserved.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<!-- ENQUIRE POPUP MODAL -->
+<div class="enquire-modal-backdrop" id="enquireModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="enquire-modal-dialog">
+    <div class="enquire-modal-header">
+      <div class="enquire-modal-title-wrap">
+        <span class="enquire-modal-badge" id="modalProductBadge"><i class="fas fa-palette me-1"></i> <span id="modalBadgeText">Graphics Design</span></span>
+        <h3 id="modalProductTitle">Place Your <span class="gradient-text">Design Order</span></h3>
+        <p>Tell us what you need and our creative team will connect with you within 24 hours.</p>
+      </div>
+      <button type="button" class="enquire-modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="enquire-modal-body">
+      <form id="enquireModalForm">
+        <div class="row g-3">
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalName">Your Name <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalName" name="name" placeholder="Full name" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalEmail">Email Address <span class="req">*</span></label>
+            <input type="email" class="enquire-form-control" id="modalEmail" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalPhone">Phone Number</label>
+            <input type="tel" class="enquire-form-control" id="modalPhone" name="phone" placeholder="10 digit phone number" inputmode="numeric" maxlength="10" pattern="[0-9]{10}">
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalService">Service / Item Interested In</label>
+            <select class="enquire-form-control" id="modalService" name="service" required>
+              <option value="" disabled>Select a design service</option>
+              <optgroup label="Graphics &amp; Creative Design">
+                <option value="Logo Design">Logo Design (Brand Trademark)</option>
+                <option value="Poster Design">Poster Design (Event &amp; Campaign)</option>
+                <option value="Letterhead &amp; Stationery">Letterhead &amp; Stationery (Corporate Identity)</option>
+                <option value="Banner Design">Banner Design (Web &amp; Flex)</option>
+                <option value="Video Editing">Video Editing (Cinematic Narrative)</option>
+                <option value="AI Video Promotions">AI Video Promotions (Next-Gen AI Ads)</option>
+                <option value="Business Card Design">Business Card Design (QR &amp; Print)</option>
+                <option value="Company Profile Design">Company Profile Design (Pitch Deck)</option>
+                <option value="Brochure Design">Brochure Design (Bi-fold, Tri-fold)</option>
+                <option value="Menu Card Design">Menu Card Design (Dining &amp; QR)</option>
+                <option value="Photo Editing">Photo Editing</option>
+                <option value="PDF Editing">PDF Editing</option>
+                <option value="Surface Printing">Surface Printing</option>
+                <option value="Image &amp; Video Editing">Image &amp; Video Editing</option>
+                <option value="Animated Video Creation">Animated Video Creation</option>
+                <option value="Custom CV Design">Custom CV Design</option>
+                <option value="Special Day Video Editing">Special Day Video Editing</option>
+                <option value="Engagement Video Editing">Engagement Video Editing</option>
+                <option value="Graphics Design">Graphics Design (General / Custom)</option>
+              </optgroup>
+              <optgroup label="Other Services">
+                <option value="Digital Marketing">Digital Marketing</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Software Development">Software Development</option>
+                <option value="App Development">App Development</option>
+                <option value="AI Solutions">AI Solutions</option>
+                <option value="Other">Other (Type your custom request...)</option>
+              </optgroup>
+              <optgroup label="Our Products">
+                <option value="LC Academy Learning Platform">LC Academy Learning Platform</option>
+                <option value="Create Free Resume">Create Free Resume</option>
+                <option value="Juicy Messaging Platform">Juicy Messaging Platform</option>
+                <option value="Smart Billing Software">Smart Billing Software</option>
+                <option value="WhatsApp Bulk Message Sender">WhatsApp Bulk Message Sender</option>
+              </optgroup>
+            </select>
+            <div id="modalCustomServiceWrap" style="display: none; margin-top: 10px;">
+              <input type="text" class="enquire-form-control" id="modalCustomService" name="custom_service" placeholder="Please specify your design requirement..." autocomplete="off">
+            </div>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalSubject">Subject <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalSubject" name="subject" placeholder="Brief subject of your design order" required>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalMessage">Design Requirements / Message <span class="req">*</span></label>
+            <textarea class="enquire-form-control" id="modalMessage" name="message" rows="4" placeholder="Describe your design vision, preferred colors, content, dimensions, or deadlines..." required></textarea>
+          </div>
+          <div class="col-12">
+            <div id="modalFormError" class="alert alert-danger py-2 px-3 small d-none mb-0" role="alert"></div>
+          </div>
+          <div class="col-12 mt-2">
+            <button type="submit" class="enquire-submit-btn" id="modalSubmitBtn">
+              <span>Submit Design Order</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </form>
+      <div class="enquire-success-msg" id="modalSuccessMsg">
+        <div class="enquire-success-icon"><i class="fas fa-check"></i></div>
+        <h4 style="font-weight:800; color:#0f1638; margin-bottom:8px;">Thank You!</h4>
+        <p style="color:#637092; font-size:0.95rem; margin-bottom:20px;">Your design order enquiry has been received. Our creative team will contact you within 24 hours regarding <strong id="modalSuccessProductName" style="color:#3B4C8A;"></strong>.</p>
+        <button type="button" class="btn-lc btn-primary-lc" id="modalDoneBtn" style="padding:10px 24px;">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const modal = document.getElementById('enquireModal');
+    const closeBtn = document.getElementById('modalCloseBtn');
+    const doneBtn = document.getElementById('modalDoneBtn');
+    const form = document.getElementById('enquireModalForm');
+    const successMsg = document.getElementById('modalSuccessMsg');
+    const modalBadgeText = document.getElementById('modalBadgeText');
+    const modalService = document.getElementById('modalService');
+    const modalCustomServiceWrap = document.getElementById('modalCustomServiceWrap');
+    const modalCustomService = document.getElementById('modalCustomService');
+    const modalSubject = document.getElementById('modalSubject');
+    const modalSuccessProductName = document.getElementById('modalSuccessProductName');
+    const modalFormError = document.getElementById('modalFormError');
+    const modalSubmitBtn = document.getElementById('modalSubmitBtn');
+
+    if (modalService && modalCustomServiceWrap) {
+      modalService.addEventListener('change', function() {
+        if (this.value === 'Other') {
+          modalCustomServiceWrap.style.display = 'block';
+          if (modalCustomService) modalCustomService.focus();
+        } else {
+          modalCustomServiceWrap.style.display = 'none';
+          if (modalCustomService) modalCustomService.value = '';
+        }
+      });
+    }
+
+    function openModal(serviceName, displayTitle, defaultSubject) {
+      if (!modal) return;
+      const sName = serviceName || 'Graphics Design';
+      const dTitle = displayTitle || sName;
+      if (modalBadgeText) modalBadgeText.textContent = dTitle;
+      if (modalSuccessProductName) modalSuccessProductName.textContent = dTitle;
+
+      if (modalService) {
+        let matched = false;
+        for (let i = 0; i < modalService.options.length; i++) {
+          if (modalService.options[i].value.trim().toLowerCase() === sName.trim().toLowerCase()) {
+            modalService.selectedIndex = i;
+            matched = true;
+            break;
+          }
+        }
+        if (!matched) {
+          const newOpt = document.createElement('option');
+          newOpt.value = sName;
+          newOpt.textContent = sName;
+          newOpt.selected = true;
+          modalService.appendChild(newOpt);
+        }
+      }
+
+      if (modalSubject) {
+        modalSubject.value = defaultSubject || ('Order Enquiry for ' + dTitle);
+      }
+
+      if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+      if (modalCustomService) modalCustomService.value = '';
+
+      form.style.display = 'block';
+      successMsg.style.display = 'none';
+      modalFormError.classList.add('d-none');
+      modalSubmitBtn.disabled = false;
+      modalSubmitBtn.innerHTML = '<span>Submit Design Order</span> <i class="fas fa-paper-plane"></i>';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => {
+        const nameInput = document.getElementById('modalName');
+        if (nameInput) nameInput.focus();
+      }, 100);
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        form.reset();
+        if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+        if (modalCustomService) modalCustomService.value = '';
+        form.style.display = 'block';
+        successMsg.style.display = 'none';
+        modalFormError.classList.add('d-none');
+      }, 300);
+    }
+
+    document.querySelectorAll('.open-enquiry-modal').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const service = this.getAttribute('data-service') || 'Graphics Design';
+        const title = this.getAttribute('data-title') || service;
+        const subject = this.getAttribute('data-subject') || ('Order Enquiry for ' + title);
+        openModal(service, title, subject);
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (doneBtn) doneBtn.addEventListener('click', closeModal);
+
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+        closeModal();
+      }
+    });
+
+    if (form) {
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        modalFormError.classList.add('d-none');
+        modalFormError.textContent = '';
+
+        const name = (document.getElementById('modalName').value || '').trim();
+        const email = (document.getElementById('modalEmail').value || '').trim();
+        const phone = (document.getElementById('modalPhone').value || '').trim();
+        let service = (modalService ? modalService.value : '') || 'Graphics Design';
+        if (service === 'Other' && modalCustomService && modalCustomService.value.trim() !== '') {
+          service = 'Other: ' + modalCustomService.value.trim();
+        }
+        const subject = (modalSubject ? modalSubject.value : '').trim();
+        const message = (document.getElementById('modalMessage').value || '').trim();
+
+        if (phone && !/^[0-9]{10}$/.test(phone)) {
+          modalFormError.textContent = 'Please enter a valid 10-digit mobile number.';
+          modalFormError.classList.remove('d-none');
+          return;
+        }
+
+        modalSubmitBtn.disabled = true;
+        modalSubmitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span> Submitting...';
+
+        try {
+          const res = await fetch('submit-form.php', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              type: 'contact',
+              fields: {
+                name: name,
+                email: email,
+                phone: phone,
+                service: service,
+                subject: subject,
+                message: message
+              }
+            })
+          });
+
+          const data = await res.json();
+          if (data && data.status === 'success') {
+            form.style.display = 'none';
+            successMsg.style.display = 'block';
+          } else {
+            modalFormError.textContent = (data && data.message) || 'Something went wrong. Please try again.';
+            modalFormError.classList.remove('d-none');
+            modalSubmitBtn.disabled = false;
+            modalSubmitBtn.innerHTML = '<span>Submit Design Order</span> <i class="fas fa-paper-plane"></i>';
+          }
+        } catch (err) {
+          modalFormError.textContent = 'Network error. Please try again or reach out on WhatsApp.';
+          modalFormError.classList.remove('d-none');
+          modalSubmitBtn.disabled = false;
+          modalSubmitBtn.innerHTML = '<span>Submit Design Order</span> <i class="fas fa-paper-plane"></i>';
+        }
+      });
+    }
+  })();
+</script>
+
+<button id="backToTop" title="Back to Top" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js?v=single-cursor-15"></script>
+<script src="assets/js/star-burst.js"></script>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+  // Dynamic Scroll Progress Bar
+  window.addEventListener('scroll', function() {
+    var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    var scrolled = (winScroll / height) * 100;
+    var progressBar = document.getElementById('scrollProgressBar');
+    if (progressBar) {
+      progressBar.style.width = scrolled + '%';
+    }
+  });
+
+  // Back to top button
+  var backToTop = document.getElementById('backToTop');
+  if (backToTop) {
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 300) {
+        backToTop.style.display = 'flex';
+      } else {
+        backToTop.style.display = 'none';
+      }
+    });
+    backToTop.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+</script>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>

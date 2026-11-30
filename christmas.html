@@ -1,0 +1,335 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+@font-face{
+  font-family:'Valorant';
+  src:url('assets/fonts/Valorant%20Font.ttf?v=brand-only') format('truetype');
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+}
+:root{
+  --noise:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:transparent;font-family:'Cormorant Garamond',Georgia,serif}
+
+/* Background shown only during the gift-opening transition. */
+#site{position:fixed;inset:0;z-index:1;overflow:hidden;background:transparent;color:#f5f6ff}
+
+/* ===== ENVELOPE ===== */
+#welcome{position:fixed;inset:0;z-index:10;perspective:1500px;overflow:hidden}
+#bg{position:absolute;inset:0;background:#0a1a7a;transition:opacity .4s .7s}
+.flap{position:absolute;inset:0;backface-visibility:hidden;transition:transform 1.5s cubic-bezier(.7,0,.25,1),opacity .5s 1.1s}
+.top{transform-origin:50% 0;clip-path:polygon(0 0,100% 0,50% 50%);
+  background:var(--noise),linear-gradient(115deg,transparent 40%,rgba(255,255,255,.08) 50%,transparent 60%),linear-gradient(180deg,#0a21a0,#1a3ed6 70%,#1736c6)}
+.bottom{transform-origin:50% 100%;clip-path:polygon(0 100%,100% 100%,50% 50%);
+  background:var(--noise),linear-gradient(0deg,#081a86,#1634c4 70%,#1a3dd2)}
+.left{transform-origin:0 50%;clip-path:polygon(0 0,50% 50%,0 100%);
+  background:var(--noise),linear-gradient(90deg,#0a1d8c,#1d44d6 75%,#2450e6)}
+.right{transform-origin:100% 50%;clip-path:polygon(100% 0,100% 100%,50% 50%);
+  background:var(--noise),linear-gradient(270deg,#0a1d8c,#1d44d6 75%,#2450e6)}
+.opened .top{transform:rotateX(110deg);opacity:0;transition-delay:.35s,1.3s}
+.opened .bottom{transform:rotateX(-110deg);opacity:0;transition-delay:.45s,1.4s}
+.opened .left{transform:rotateY(-110deg);opacity:0;transition-delay:.4s,1.35s}
+.opened .right{transform:rotateY(110deg);opacity:0;transition-delay:.4s,1.35s}
+.opened #bg{opacity:0}
+
+#aura{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(circle at 50% 50%,rgba(90,150,255,.6),transparent 55%);transition:opacity .3s}
+#seams{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;filter:drop-shadow(0 0 4px rgba(130,180,255,.9));transition:opacity .3s}
+#seams line{stroke:#a9cbff;stroke-opacity:.7;stroke-width:1.4;vector-effect:non-scaling-stroke}
+#seams line.d{stroke:#000;stroke-opacity:.25;stroke-width:4}
+.opened #seams,.opened #aura{opacity:0}
+.opened #snow{opacity:0;transition:opacity .5s ease}
+
+/* decorations that fade when opened */
+.deco{position:absolute;inset:0;z-index:3;pointer-events:none;transition:opacity .4s}
+.opened .deco{opacity:0}
+.corner{position:absolute;top:0;width:clamp(150px,36vw,300px);height:auto;overflow:visible}
+.cl{left:0}.cr{right:0;transform:scaleX(-1)}
+.sl{position:absolute;left:0;bottom:0;width:clamp(150px,38vw,300px);overflow:visible}
+.sr{position:absolute;right:0;bottom:0;width:clamp(160px,40vw,320px);overflow:visible}
+.ground{position:absolute;left:-10%;right:-10%;bottom:-3vh;height:9vh;background:linear-gradient(#f4f8ff,#bcd0ff);border-radius:50% 50% 0 0/80% 80% 0 0}
+.bulb{animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.35}}
+.flake{position:absolute;filter:drop-shadow(0 0 5px #9fc8ff);animation:tw 3.4s ease-in-out infinite,spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sp4{position:absolute;fill:#cfe8ff;filter:drop-shadow(0 0 5px #8cc0ff);animation:tw 2.6s ease-in-out infinite}
+
+.title{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10%);left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1}
+.title h1{font-weight:400}
+.m,.c{font-family:'Pacifico',cursive;-webkit-background-clip:text;background-clip:text;color:transparent}
+.m{position:relative;display:inline-block;font-size:clamp(1.65rem,min(7.1vw,5.6vh),3rem);background-image:linear-gradient(180deg,#fff,#cfe6ff);filter:drop-shadow(0 0 10px rgba(150,200,255,.7))}
+.c{display:block;margin-top:-.12em;font-size:clamp(2.2rem,min(10.5vw,8.1vh),4.8rem);background-image:linear-gradient(90deg,#58e1ff,#9fb8ff 55%,#ff8fd0);filter:drop-shadow(0 4px 14px rgba(80,160,255,.6))}
+.hat{position:absolute;left:-.7em;top:-.55em;width:.95em;transform:rotate(-12deg);filter:none}
+.swoosh{display:block;width:clamp(200px,58vw,340px);margin:-2px auto 0;filter:drop-shadow(0 0 6px rgba(120,190,255,.8))}
+
+.hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 12vh);display:flex;align-items:center;justify-content:center;gap:12px;color:#dbe8ff;font-style:italic;font-size:clamp(1.05rem,3.2vw,1.35rem)}
+.hint i{flex:0 0 clamp(26px,9vw,70px);height:1px;background:linear-gradient(90deg,transparent,#bcd8ff)}
+.hint i:last-child{transform:scaleX(-1)}
+.brand-wish{position:relative;z-index:4;text-align:center;color:#ffe7a6;font-family:Georgia,serif;font-size:clamp(.68rem,2.5vw,.9rem);font-style:italic;letter-spacing:.06em;line-height:1.5;text-shadow:0 2px 8px rgba(0,0,35,.9);margin-bottom:clamp(8px,2vh,18px)}
+.brand-wish strong{display:block;margin-top:2px;color:#fff;font-family:'Valorant',sans-serif;font-size:clamp(1.28rem,5.5vw,1.9rem);font-style:normal;font-weight:400;letter-spacing:.18em;text-shadow:0 0 8px rgba(255,222,145,.8),0 2px 8px rgba(0,0,35,.9)}
+
+/* the glowing gift button */
+#orb{all:unset;position:absolute;z-index:4;left:50%;top:50%;width:min(88vw,520px);aspect-ratio:400/220;transform:translate(-50%,-50%);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .5s cubic-bezier(.4,1.6,.5,1),opacity .45s .1s}
+#orb:focus-visible{outline:3px solid #fff;outline-offset:6px;border-radius:20px}
+#orb svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 8px 14px rgba(0,0,40,.55))}
+#halo{transform-box:fill-box;transform-origin:center;animation:halo 2.4s ease-in-out infinite}
+@keyframes halo{50%{transform:scale(1.18);opacity:.6}}
+#orb:hover svg{transform:scale(1.03)}
+.opened #orb{transform:translate(-50%,-50%) scale(1.5);opacity:0;pointer-events:none}
+
+#glow{position:absolute;inset:0;z-index:5;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 50%,#fff,rgba(150,200,255,.7) 40%,transparent 72%)}
+.opened #glow{animation:flash 1.8s ease-out .2s}
+@keyframes flash{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+#snow{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* Use the detailed holiday artwork for a more realistic scene. */
+.deco::before{content:"";position:absolute;inset:0 0 auto;height:clamp(96px,25vh,190px);background:url('christmas/Festive Evergreen Garland Border.png') center top/100% 100% no-repeat;filter:drop-shadow(0 4px 10px rgba(0,0,0,.24))}
+.deco .corner{display:none}
+.deco .sl,.deco .sr{height:min(72vh,390px);width:clamp(138px,22vw,250px);background-position:center bottom;background-repeat:no-repeat;background-size:contain}
+.deco .sl{background-image:url('christmas/Cheerful Snowman with Lantern.png')}
+.deco .sr{height:min(78vh,430px);width:clamp(140px,24vw,275px);background-image:url('christmas/Snowy Christmas Tree with Gifts.png')}
+.deco .sl>*,.deco .sr>*{visibility:hidden}
+.santa-deco{position:absolute;z-index:1;right:clamp(210px,20vw,320px);bottom:3vh;height:min(58vh,360px);width:auto;object-fit:contain;filter:drop-shadow(0 5px 9px rgba(0,0,0,.28));pointer-events:none}
+.santa-gift{position:absolute;z-index:2;left:clamp(12px,6vw,72px);top:clamp(145px,32vh,210px);width:clamp(44px,6vw,64px);height:auto;object-fit:contain;filter:drop-shadow(0 5px 8px rgba(0,0,0,.32));pointer-events:none;animation:gift-delivery-float 2.3s ease-in-out infinite}
+@keyframes gift-delivery-float{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-7px) rotate(-3deg)}}
+.ground{height:7vh;background:linear-gradient(#fff 0%,#e9f1ff 68%,#c9daf8 100%);box-shadow:0 -8px 28px rgba(220,235,255,.2)}
+@media(max-width:767px){.santa-deco{right:clamp(105px,20vw,170px);height:min(36vh,220px)}.santa-gift{left:14px;top:31%;width:clamp(42px,9vw,54px)}}
+@media(max-width:600px){.deco::before{height:clamp(85px,18vh,135px)}.deco .sl,.deco .sr{width:clamp(112px,32vw,170px);height:min(58vh,300px)}.deco .sr{height:min(62vh,320px)}.santa-deco{right:105px;height:min(34vh,205px)}.santa-gift{left:12px;top:31%;width:42px}.hint{top:calc(50% - 90px);bottom:auto;font-size:clamp(1.12rem,4.7vw,1.35rem);text-shadow:0 2px 6px rgba(0,0,0,.55)}.brand-wish{}}
+.title{top:calc(env(safe-area-inset-top,0px) + 8% + 10px);z-index:4;padding:0 16px}
+.m,.c{filter:drop-shadow(0 3px 8px rgba(4,18,64,.72))}
+.m{background-image:linear-gradient(180deg,#fff 0%,#f2f8ff 65%,#cfe5ff 100%);font-size:clamp(2rem,min(8vw,6vh),3.4rem)}
+.c{background-image:linear-gradient(180deg,#fff 4%,#eaf4ff 54%,#b9d8ff 100%);font-size:clamp(2.6rem,min(12vw,9vh),5.6rem);letter-spacing:-.025em}
+.swoosh{filter:drop-shadow(0 2px 5px rgba(0,12,52,.65))}
+.swoosh path{stroke:url(#sw);stroke-width:4.5}
+.hat{left:-1.18em;top:-.92em;width:clamp(50px,7vw,72px);height:clamp(43px,6vw,62px);background:url('christmas/santa-hat.png') center/contain no-repeat;filter:drop-shadow(0 3px 5px rgba(0,0,0,.3))}
+.hat>*{visibility:hidden}
+@media(max-height:480px){.title{top:calc(env(safe-area-inset-top,0px) + 3%)}.m{font-size:clamp(1.5rem,6vh,2.4rem)}.c{font-size:clamp(2.2rem,10vh,3.8rem)}.swoosh{width:clamp(170px,42vw,260px)}}
+
+/* Give medium and large tablets room to show the central ornament at a useful scale. */
+@media (min-width:601px) and (max-width:1100px) and (min-height:700px){
+  #orb{top:51%;width:min(88vw,56vh,660px)}
+  .m{font-size:clamp(2rem,8vw,4rem)}
+  .c{font-size:clamp(2.6rem,12vw,6.8rem)}
+  .swoosh{width:clamp(220px,58vw,410px)}
+  .santa-deco{bottom:1vh;height:min(52vh,380px)}
+  .santa-gift{top:clamp(160px,30vh,300px);width:clamp(50px,6.5vw,72px)}
+  .hat{left:-.1em;top:-1.05em}
+  .brand-wish{font-size:clamp(1rem,2.3vw,1.25rem)}
+  .brand-wish strong{font-size:clamp(1.55rem,4vw,1.9rem)}
+  .hint{top:calc(50% - 160px);bottom:auto;font-size:clamp(1.15rem,2.7vw,1.5rem);text-shadow:0 2px 7px rgba(0,0,35,.9)}
+}
+
+/* Keep the greeting title smaller than the brand line at every screen size. */
+.m{font-size:clamp(1.25rem,min(6.2vw,4.9vh),2.4rem)!important}
+.c{font-size:clamp(1.6rem,min(9vw,7vh),3.5rem)!important}
+.swoosh{width:clamp(180px,43vw,320px)!important}
+.hat{left:-.65em!important;top:-1em!important;width:clamp(34px,8vw,44px)!important;height:clamp(30px,7vw,38px)!important;opacity:.94}
+
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="ob" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8fb4ff"/><stop offset=".5" stop-color="#2447e0"/><stop offset="1" stop-color="#0b1a8c"/></radialGradient>
+  <radialGradient id="op" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#d2b0ff"/><stop offset=".5" stop-color="#7a3fe0"/><stop offset="1" stop-color="#3a1590"/></radialGradient>
+  <radialGradient id="hg"><stop offset="0" stop-color="#8cc0ff" stop-opacity=".9"/><stop offset="1" stop-color="#8cc0ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sb" cx=".4" cy=".3" r=".9"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c5d8ff"/></radialGradient>
+  <linearGradient id="gd" x1="0" x2="1"><stop offset="0" stop-color="#a8741f"/><stop offset=".5" stop-color="#ffe08a"/><stop offset="1" stop-color="#b9801f"/></linearGradient>
+  <linearGradient id="snowg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f9ff"/><stop offset="1" stop-color="#b9cffc"/></linearGradient>
+  <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a9a69"/><stop offset="1" stop-color="#0a4a33"/></linearGradient>
+  <linearGradient id="rb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8cff"/><stop offset=".5" stop-color="#3d37cf"/><stop offset="1" stop-color="#1c1a8a"/></linearGradient>
+  <linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#58e1ff"/><stop offset="1" stop-color="#ff8fd0"/></linearGradient>
+  <linearGradient id="hatg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4a5a"/><stop offset="1" stop-color="#c50f26"/></linearGradient>
+  <g id="sp" fill="#0d6b44"><ellipse cx="-26" cy="-2" rx="26" ry="5.5" transform="rotate(-22 -26 -2)"/><ellipse cx="-22" cy="7" rx="22" ry="5" transform="rotate(10 -22 7)"/><ellipse cx="-28" cy="-12" rx="22" ry="5" transform="rotate(-50 -28 -12)"/></g>
+</defs></svg>
+
+<section id="welcome" aria-label="Christmas invitation">
+  <div id="bg"></div>
+  <div class="flap top"></div><div class="flap bottom"></div><div class="flap left"></div><div class="flap right"></div>
+  <div id="aura"></div>
+  <svg id="seams" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    <line class="d" x1="0" y1="0" x2="50" y2="50"/><line class="d" x1="100" y1="0" x2="50" y2="50"/><line class="d" x1="0" y1="100" x2="50" y2="50"/><line class="d" x1="100" y1="100" x2="50" y2="50"/>
+    <line x1="0" y1="0" x2="50" y2="50"/><line x1="100" y1="0" x2="50" y2="50"/><line x1="0" y1="100" x2="50" y2="50"/><line x1="100" y1="100" x2="50" y2="50"/>
+  </svg>
+
+  <div class="deco" id="deco">
+    <div class="ground"></div>
+    <svg class="corner cl" viewBox="0 0 240 220"></svg>
+    <svg class="corner cr" viewBox="0 0 240 220"></svg>
+    <svg class="sl" viewBox="0 0 200 220" id="snowman"></svg>
+    <svg class="sr" viewBox="0 0 200 270" id="tree"></svg>
+    <img class="santa-deco" src="christmas/Cheerful Santa Waving with Gifts.png" alt="" aria-hidden="true">
+    <img class="santa-gift" src="christmas/stickers/glossy-04.png" alt="" aria-hidden="true">
+
+    <div class="title">
+      <div class="brand-wish">Warm wishes from<strong>LIFE CHANGERS IND</strong></div>
+      <h1><span class="m"><svg class="hat" viewBox="0 0 60 52"><path d="M6 44Q8 6 38 8Q50 10 54 36Q30 26 6 44Z" fill="url(#hatg)"/><path d="M2 40Q30 28 56 38Q58 50 48 50Q28 42 8 52Q0 50 2 40Z" fill="#fff"/><circle cx="40" cy="8" r="6.5" fill="#fff"/></svg>Merry</span><span class="c">Christmas</span></h1>
+      <svg class="swoosh" viewBox="0 0 300 20"><path d="M8 14Q150 -4 292 8" stroke="url(#sw)" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
+    </div>
+
+    <div class="hint"><i></i><span>Tap the logo to open</span><i></i></div>
+  </div>
+
+  <button id="orb" aria-label="Open your Christmas surprise">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+      <use href="#sp" transform="translate(200 66)"/><use href="#sp" transform="translate(200 66) scale(-1 1)"/>
+      <g fill="#e0182f"><circle cx="190" cy="62" r="4.5"/><circle cx="200" cy="56" r="4.5"/><circle cx="209" cy="63" r="4.5"/></g>
+      <g id="rib">
+        <path d="M150 96C112 82 64 84 8 78L34 112L8 150C64 142 112 144 150 130Z" fill="url(#rb)" stroke="url(#gd)" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M150 104C112 96 70 98 30 94" stroke="#fff" stroke-opacity=".35" stroke-width="2" fill="none"/>
+        <path d="M156 128C140 160 126 184 92 206L122 198L128 218C156 190 170 160 176 130Z" fill="url(#rb)" stroke="url(#gd)" stroke-width="2.5" stroke-linejoin="round"/>
+      </g>
+      <use href="#rib" transform="translate(400 0) scale(-1 1)"/>
+      <circle id="halo" cx="200" cy="112" r="92" fill="url(#hg)"/>
+      <circle cx="200" cy="112" r="62" fill="#0a1680" stroke="#7fb0ff" stroke-width="3"/>
+      <circle cx="200" cy="112" r="57" fill="url(#ob)"/>
+      <circle cx="200" cy="112" r="66" fill="none" stroke="#9fd0ff" stroke-opacity=".7" stroke-width="1.5"/>
+      <ellipse cx="180" cy="80" rx="26" ry="12" fill="#fff" opacity=".2" transform="rotate(-25 180 80)"/>
+      <image href="assets/logo/lclog.png" x="148" y="60" width="104" height="104" preserveAspectRatio="xMidYMid meet" style="filter:drop-shadow(0 0 3px rgba(255,255,255,.7))"/>
+    </svg>
+  </button>
+
+  <div id="glow"></div>
+  <canvas id="snow"></canvas>
+</section>
+
+<script>
+const $ = s => document.querySelector(s), rnd = (a,b) => a + Math.random()*(b-a);
+const starPts = (cx,cy,R,r) => Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,d=i%2?r:R;return (cx+d*Math.cos(a)).toFixed(1)+','+(cy+d*Math.sin(a)).toFixed(1)}).join(' ');
+const gift = (x,y,w,h,c,r) => { const lh=h*.24, m=x+w/2, bx=w*.16;
+  return `<rect x="${x}" y="${y+lh}" width="${w}" height="${h-lh}" rx="2" fill="${c}"/><rect x="${x-w*.05}" y="${y}" width="${w*1.1}" height="${lh}" rx="2" fill="${c}"/><rect x="${x-w*.05}" y="${y}" width="${w*1.1}" height="${lh}" rx="2" fill="#fff" opacity=".22"/><rect x="${m-w*.07}" y="${y}" width="${w*.14}" height="${h}" fill="${r}"/><ellipse cx="${m-bx}" cy="${y-lh*.1}" rx="${w*.17}" ry="${lh*.55}" fill="${r}" transform="rotate(-20 ${m-bx} ${y})"/><ellipse cx="${m+bx}" cy="${y-lh*.1}" rx="${w*.17}" ry="${lh*.55}" fill="${r}" transform="rotate(20 ${m+bx} ${y})"/>`; };
+
+/* top corners: pine branch + fairy lights + ornaments */
+(function(){
+  let g = '';
+  [[0,22,236,86,1],[0,68,132,130,.72]].forEach(([x0,y0,x1,y1,k])=>{
+    const n = Math.round(24*k);
+    for (let i=0;i<=n;i++){ const t=i/n, x=x0+(x1-x0)*t, y=y0+(y1-y0)*t, L=(40-22*t)*k+8;
+      g += `<path d="M${x} ${y}q${rnd(-5,5)} ${L*.5} ${rnd(-12,4)} ${L}" stroke="${i%2?'#0d6b44':'#0a5236'}" stroke-width="5" stroke-linecap="round" fill="none"/>`;
+      g += `<path d="M${x} ${y}q${rnd(-3,8)} ${-L*.35} ${rnd(0,10)} ${-L*.7}" stroke="#12805a" stroke-width="4" stroke-linecap="round" fill="none"/>`; }
+    g += `<path d="M${x0} ${y0}L${x1} ${y1}" stroke="#073c28" stroke-width="6" fill="none"/>`;
+  });
+  g += '<path d="M0 40Q120 150 240 62" stroke="#0f1d5c" stroke-width="1.6" fill="none"/>';
+  for (let i=1;i<10;i++){ const t=i/10,u=1-t, x=2*u*t*120+t*t*240, y=u*u*40+2*u*t*150+t*t*62;
+    g += `<circle class="bulb" cx="${x}" cy="${y+5}" r="4.6" fill="${i%3?'#ffd98a':'#fff1c9'}" style="animation-delay:${i*.3}s;filter:drop-shadow(0 0 6px #ffc95a)"/>`; }
+  g += `<line x1="40" y1="0" x2="40" y2="98" stroke="#8fb0ff" stroke-width=".8"/><rect x="35" y="96" width="10" height="6" rx="1.5" fill="url(#gd)"/><circle cx="40" cy="122" r="20" fill="url(#ob)" stroke="#9fc4ff" stroke-width="1"/>`;
+  [0,60,120].forEach(a=>g += `<path d="M40 111V133" stroke="#fff" stroke-width="1.6" stroke-linecap="round" transform="rotate(${a} 40 122)"/>`);
+  g += `<line x1="98" y1="0" x2="98" y2="82" stroke="#8fb0ff" stroke-width=".8"/><rect x="94" y="80" width="8" height="5" rx="1.5" fill="url(#gd)"/><circle cx="98" cy="97" r="13" fill="url(#op)"/>`;
+  g += `<line x1="178" y1="70" x2="178" y2="104" stroke="#8fb0ff" stroke-width=".8"/><polygon points="${starPts(178,120,15,6.5)}" fill="url(#gd)" style="filter:drop-shadow(0 0 6px #ffd36a)"/>`;
+  document.querySelectorAll('.corner').forEach(s => s.innerHTML = g);
+})();
+
+/* bottom-left: snowman + gifts */
+$('#snowman').innerHTML = `
+  <path d="M0 220V176Q50 158 104 178T200 188V220Z" fill="url(#snowg)"/>
+  <path d="M18 112Q-6 96 -4 84M30 100L18 112M80 130Q104 118 108 104" stroke="#6b3f1a" stroke-width="3" stroke-linecap="round" fill="none" transform="translate(6 12)"/>
+  <circle cx="62" cy="168" r="27" fill="url(#sb)"/><circle cx="62" cy="128" r="20" fill="url(#sb)"/><circle cx="62" cy="98" r="16" fill="url(#sb)"/>
+  <path d="M44 114Q62 124 80 114L82 122Q62 132 42 122Z" fill="#2a50e0"/><g fill="#fff"><rect x="50" y="116" width="5" height="9" transform="rotate(-8 52 120)"/><rect x="62" y="119" width="5" height="9"/><rect x="73" y="116" width="5" height="9" transform="rotate(8 75 120)"/></g>
+  <path d="M74 120L80 144L72 146L68 124Z" fill="#2a50e0"/>
+  <ellipse cx="62" cy="85" rx="21" ry="4.5" fill="#0f1d63"/><rect x="50" y="62" width="24" height="23" rx="3" fill="#14267f"/><rect x="50" y="76" width="24" height="5" fill="#d3162c"/>
+  <ellipse cx="73" cy="77" rx="6" ry="3" fill="#1c9a62" transform="rotate(-20 73 77)"/><circle cx="71" cy="79" r="2.4" fill="#e0182f"/><circle cx="76" cy="78" r="2.4" fill="#e0182f"/>
+  <circle cx="56" cy="97" r="1.9" fill="#0a1230"/><circle cx="68" cy="97" r="1.9" fill="#0a1230"/><path d="M62 101L82 105L62 108Z" fill="#ff8a1f"/>
+  <g fill="#1a2a7a"><circle cx="62" cy="126" r="2"/><circle cx="62" cy="136" r="2"/><circle cx="62" cy="160" r="2"/><circle cx="62" cy="171" r="2"/></g>
+  ${gift(112,182,36,29,'#2f55e8','#f3c64e')}${gift(120,160,24,20,'#2fc0ff','#fff')}${gift(152,176,32,34,'#7b3fe0','#7fe3ff')}`;
+
+/* bottom-right: tree + gifts */
+(function(){
+  let g = '<path d="M26 150L40 186H12ZM52 162L64 192H40Z" fill="#0a1d8c" opacity=".7"/><rect x="92" y="206" width="16" height="16" fill="#5b3a1a"/>';
+  g += '<path d="M100 112L170 212H30Z" fill="url(#tg)"/><path d="M100 70L152 148H48Z" fill="url(#tg)"/><path d="M100 34L136 96H64Z" fill="url(#tg)"/>';
+  const cols = ['#ffd36a','#ff6a9a','#7fe3ff','#fff','#b58cff'];
+  [[34,96,32],[70,148,52],[112,212,70]].forEach(([a,b,hw])=>{
+    for (let i=0;i<9;i++){ const y=rnd(a+14,b-8), h=hw*(y-a)/(b-a)*.82, x=100+rnd(-h,h);
+      g += `<circle class="bulb" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="${cols[i%5]}" style="animation-delay:${(i*.37).toFixed(2)}s;filter:drop-shadow(0 0 4px ${cols[i%5]})"/>`; }
+  });
+  g += '<circle cx="84" cy="130" r="5.5" fill="url(#op)"/><circle cx="122" cy="172" r="6" fill="url(#gd)"/><circle cx="70" cy="188" r="6" fill="url(#ob)"/><circle cx="112" cy="100" r="4.5" fill="url(#gd)"/>';
+  g += `<polygon points="${starPts(100,32,14,6.5)}" fill="url(#gd)" style="filter:drop-shadow(0 0 8px #ffd36a)"/>`;
+  g += '<path d="M0 270V222Q60 205 110 224T200 214V270Z" fill="url(#snowg)"/>';
+  g += gift(22,226,36,30,'#7b3fe0','#7fe3ff') + gift(62,236,28,22,'#2f55e8','#f3c64e') + gift(146,228,38,28,'#2f55e8','#e8f1ff');
+  $('#tree').innerHTML = g;
+})();
+
+/* floating snowflakes + sparkles */
+(function(){
+  let h = '';
+  [[11,26,26],[89,27,22],[22,46,18],[79,50,20],[8,62,14],[93,63,16],[37,40,12],[64,36,12]].forEach(([x,y,s],i)=>{
+    let p=''; [0,60,120].forEach(a=>p+=`<path d="M0-10V10M-2.5-7.5L0-5.5L2.5-7.5M-2.5 7.5L0 5.5L2.5 7.5" transform="rotate(${a})"/>`);
+    h += `<svg class="flake" viewBox="-12 -12 24 24" style="left:${x}%;top:${y}%;width:${s}px;height:${s}px;margin:-${s/2}px 0 0 -${s/2}px;animation-delay:${i*.6}s"><g stroke="#d6e9ff" stroke-width="1.2" stroke-linecap="round" fill="none">${p}</g></svg>`; });
+  [[30,34],[70,30],[16,40],[84,42],[27,58],[73,60],[46,28],[56,70]].forEach(([x,y],i)=>{ const s=8+(i%3)*4;
+    h += `<svg class="sp4" viewBox="-12 -12 24 24" style="left:${x}%;top:${y}%;width:${s}px;height:${s}px;animation-delay:${i*.45}s"><path d="M0-11C1-3 3-1 11 0C3 1 1 3 0 11C-1 3-3 1-11 0C-3-1-1-3 0-11Z"/></svg>`; });
+  $('#deco').insertAdjacentHTML('afterbegin', h);
+})();
+
+/* snow */
+const cv = $('#snow'), cx = cv.getContext('2d');
+let W, H, fl = [];
+function rs(){ W = cv.width = innerWidth; H = cv.height = innerHeight }
+rs(); addEventListener('resize', rs);
+for (let i=0;i<78;i++) {
+  const kind = Math.random();
+  fl.push({
+    x:Math.random()*W, y:Math.random()*H,
+    r:kind<.38 ? Math.random()*2.2+1.4 : Math.random()*1.2+.45,
+    s:Math.random()*.85+.25, d:Math.random()*6,
+    wind:(Math.random()-.5)*.35, turn:Math.random()*Math.PI,
+    opacity:kind<.38 ? Math.random()*.42+.42 : Math.random()*.38+.18,
+    type:kind<.38 ? 'crystal' : kind<.88 ? 'powder' : 'soft'
+  });
+}
+(function snow(){
+  cx.clearRect(0,0,W,H);
+  fl.forEach(f=>{
+    f.y+=f.s; f.d+=.012; f.turn+=f.wind*.018;
+    f.x+=Math.sin(f.d)*.48+f.wind;
+    if(f.y>H+8){f.y=-8;f.x=Math.random()*W}
+    if(f.type==='crystal'){
+      cx.save(); cx.translate(f.x,f.y); cx.rotate(f.turn);
+      cx.strokeStyle=`rgba(255,255,255,${f.opacity})`;
+      cx.lineWidth=.55; cx.lineCap='round'; cx.beginPath();
+      for(let arm=0;arm<6;arm++){
+        cx.save(); cx.rotate(arm*Math.PI/3);
+        cx.moveTo(0,0); cx.lineTo(0,-f.r*1.7);
+        cx.moveTo(0,-f.r*.8); cx.lineTo(-f.r*.38,-f.r*1.18);
+        cx.moveTo(0,-f.r*.8); cx.lineTo(f.r*.38,-f.r*1.18);
+        cx.restore();
+      }
+      cx.stroke(); cx.restore();
+    } else {
+      cx.save(); cx.translate(f.x,f.y); cx.rotate(f.turn);
+      cx.globalAlpha=f.opacity;
+      if(f.type==='soft'){
+        cx.shadowColor='rgba(235,247,255,.8)'; cx.shadowBlur=5;
+        cx.fillStyle='rgba(255,255,255,.7)';
+        cx.beginPath(); cx.ellipse(0,0,f.r*1.1,f.r*.72,0,0,Math.PI*2); cx.fill();
+      } else {
+        cx.fillStyle='rgba(255,255,255,.9)';
+        cx.beginPath(); cx.ellipse(0,0,f.r*.72,f.r*1.15,0,0,Math.PI*2); cx.fill();
+      }
+      cx.restore();
+    }
+  });
+  requestAnimationFrame(snow);
+})();
+
+/* open */
+const welcome = $('#welcome');
+let done = false;
+$('#orb').addEventListener('click', ()=>{
+  if (done) return; done = true;
+  welcome.classList.add('opened');
+  setTimeout(()=>{
+    if (window.parent !== window) window.parent.postMessage('lc-christmas-opened', location.origin);
+    else window.location.replace(new URL('index.html?welcome=opened', window.location.href).href);
+  }, 2000);
+});
+</script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>

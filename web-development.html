@@ -1,0 +1,1644 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>if(/\.(html|php)$/i.test(location.pathname)){history.replaceState(null,'',(location.pathname.replace(/\.(html|php)$/i,'').replace(/\/index$/i,'')||'/')+location.search+location.hash);}</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Development in Tirunelveli | Life Changers Ind</title>
+  <meta name="description" content="Plan and build a responsive business website with Life Changers Ind. Web design and development services for Tirunelveli businesses and clients across India.">
+  <link rel="icon" href="assets/logo/image-mark-transparent.png?v=logo-favicon-2" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="css/style.css?v=christmas-active-hat-drop-1" rel="stylesheet">
+
+  <style>
+    /* ENQUIRE POPUP MODAL STYLES */
+    .enquire-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 14, 40, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .enquire-modal-backdrop.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .enquire-modal-dialog {
+      background: #ffffff;
+      width: 100%;
+      max-width: 620px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: 24px;
+      box-shadow: 0 25px 70px rgba(10, 16, 48, 0.35);
+      border: 1px solid rgba(59, 76, 138, 0.14);
+      overflow: hidden;
+      transform: scale(0.92) translateY(20px);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .enquire-modal-backdrop.active .enquire-modal-dialog {
+      transform: scale(1) translateY(0);
+    }
+    .enquire-modal-header {
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid #edf0f8;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      background: #fafbff;
+      flex-shrink: 0;
+    }
+    .enquire-modal-title-wrap h3 {
+      margin: 0 0 4px 0;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0f1638;
+    }
+    .enquire-modal-title-wrap p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #637092;
+    }
+    .enquire-modal-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, rgba(59, 76, 138, 0.1), rgba(255, 80, 98, 0.12));
+      color: #ff5062;
+      border: 1px solid rgba(255, 80, 98, 0.2);
+      margin-bottom: 6px;
+    }
+    .enquire-modal-close {
+      background: #edf1fb;
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      color: #556085;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+    .enquire-modal-close:hover {
+      background: #ff5062;
+      color: #fff;
+      transform: rotate(90deg);
+    }
+    .enquire-modal-body {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+    }
+    .enquire-form-group {
+      margin-bottom: 16px;
+    }
+    .enquire-form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #273456;
+      margin-bottom: 6px;
+    }
+    .enquire-form-label span.req {
+      color: #ff5062;
+    }
+    .enquire-form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #dfe5f2;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      color: #0f1638;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      box-sizing: border-box;
+      font-family: inherit;
+      background-color: #ffffff;
+    }
+    .enquire-form-control:focus {
+      border-color: #3b4c8a;
+      box-shadow: 0 0 0 3px rgba(59, 76, 138, 0.12);
+    }
+    select.enquire-form-control {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%233B4C8A' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 38px;
+      cursor: pointer;
+    }
+    .enquire-submit-btn {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      color: #ffffff;
+      border: none;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 22px rgba(59, 76, 138, 0.28);
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+    .enquire-submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(255, 80, 98, 0.35);
+    }
+    .enquire-submit-btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .enquire-success-msg {
+      display: none;
+      text-align: center;
+      padding: 24px 10px;
+    }
+    .enquire-success-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(37, 211, 102, 0.12);
+      color: #25D366;
+      font-size: 2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    /* Custom Styling for Web Development Showcase */
+    .wd-hero {
+      background: radial-gradient(circle at top right, rgba(0, 196, 255, 0.15), transparent 50%),
+                  radial-gradient(circle at bottom left, rgba(63, 81, 153, 0.2), transparent 50%),
+                  linear-gradient(135deg, #070A1C 0%, #0C1130 55%, #141C48 100%);
+      padding: 90px 0 60px;
+      position: relative;
+      overflow: hidden;
+      color: #FFFFFF;
+    }
+    .wd-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 38px 38px;
+      pointer-events: none;
+    }
+    .wd-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(0, 196, 255, 0.14);
+      border: 1px solid rgba(0, 196, 255, 0.35);
+      border-radius: 100px;
+      padding: 7px 22px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #00C4FF;
+      margin-bottom: 22px;
+      box-shadow: 0 0 20px rgba(0, 196, 255, 0.2);
+    }
+    .wd-hero-title {
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      font-weight: 900;
+      line-height: 1.15;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+    }
+    .wd-hero-tagline {
+      font-size: clamp(1.1rem, 2.2vw, 1.45rem);
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #FF5062 0%, #FF8A3D 50%, #00C4FF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 22px;
+      display: inline-block;
+    }
+    .wd-hero-desc {
+      font-size: 1.1rem;
+      color: #B2BDDB;
+      line-height: 1.85;
+      max-width: 620px;
+      margin-bottom: 34px;
+    }
+    .wd-stat-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      padding: 16px 20px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .wd-stat-pill:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0, 196, 255, 0.4);
+      background: rgba(255, 255, 255, 0.09);
+    }
+    .wd-stat-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      flex-shrink: 0;
+    }
+    .wd-stat-val {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.1;
+      font-family: var(--font-head);
+    }
+    .wd-stat-lbl {
+      font-size: 0.76rem;
+      color: #9098BF;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    /* Filter Tabs */
+    .filter-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+    .filter-tab-btn {
+      background: #FFFFFF;
+      border: 1.5px solid rgba(84, 103, 181, 0.18);
+      color: #334155;
+      padding: 10px 22px;
+      border-radius: 100px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .filter-tab-btn:hover {
+      border-color: #3F5199;
+      color: #3F5199;
+      transform: translateY(-2px);
+    }
+    .filter-tab-btn.active {
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      color: #FFFFFF;
+      border-color: transparent;
+      box-shadow: 0 4px 18px rgba(59, 76, 138, 0.35);
+    }
+
+    /* Website Type Card */
+    .web-type-card {
+      background: #FFFFFF;
+      border-radius: 22px;
+      padding: 32px 28px;
+      border: 1.5px solid rgba(84, 103, 181, 0.14);
+      box-shadow: 0 10px 30px rgba(15, 22, 56, 0.05);
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+    .web-type-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #3F5199 0%, #00C4FF 50%, #FF5062 100%);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease;
+    }
+    .web-type-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 45px rgba(15, 22, 56, 0.12);
+      border-color: rgba(0, 196, 255, 0.35);
+    }
+    .web-type-card:hover::before {
+      transform: scaleX(1);
+    }
+    .web-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .web-card-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      transition: transform 0.35s ease;
+    }
+    .web-type-card:hover .web-card-icon {
+      transform: scale(1.1) rotate(4deg);
+    }
+    .web-card-num {
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 50px;
+      background: #F1F4FA;
+      color: #4A5578;
+    }
+    .web-card-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #0F1638;
+      margin-bottom: 12px;
+      line-height: 1.35;
+    }
+    .web-card-desc {
+      font-size: 0.92rem;
+      color: #4A5578;
+      line-height: 1.75;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .web-card-footer {
+      border-top: 1px solid rgba(84, 103, 181, 0.1);
+      padding-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #3F5199;
+    }
+    .web-card-footer a,
+    .web-card-footer button {
+      background: linear-gradient(135deg, #273C82 0%, #FF5062 100%);
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 700;
+      color: #FFFFFF;
+      display: inline-flex;
+      flex: 0 0 auto;
+      white-space: nowrap;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 5px 14px rgba(39, 60, 130, 0.2);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+    .web-card-footer a:hover,
+    .web-card-footer button:hover {
+      color: #FFFFFF;
+      background: linear-gradient(135deg, #FF5062 0%, #A83F79 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(255, 80, 98, 0.3);
+    }
+
+    /* Tech Stack Badge */
+    .tech-pill {
+      background: #FFFFFF;
+      border: 1px solid rgba(84, 103, 181, 0.16);
+      border-radius: 14px;
+      padding: 16px;
+      text-align: center;
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+    .tech-pill:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(15, 22, 56, 0.08);
+      border-color: #00C4FF;
+    }
+    .tech-pill i {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      display: block;
+    }
+      /* 5-PHASE PROCESS SECTION STYLES */
+    .process-card {
+      background: #FFFFFF;
+      border-radius: 22px;
+      padding: 32px 24px 26px;
+      border: 1.5px solid rgba(84, 103, 181, 0.14);
+      box-shadow: 0 10px 30px rgba(15, 22, 56, 0.04);
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+    .process-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--phase-gradient, linear-gradient(90deg, #3F5199, #00C4FF));
+      opacity: 0.9;
+    }
+    .process-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 22px 50px rgba(15, 22, 56, 0.12);
+      border-color: var(--phase-color, #3F5199);
+    }
+    .process-card-watermark {
+      position: absolute;
+      top: 10px;
+      right: 14px;
+      font-size: 3.8rem;
+      font-weight: 900;
+      font-family: var(--font-head);
+      color: rgba(15, 22, 56, 0.04);
+      line-height: 1;
+      pointer-events: none;
+      transition: all 0.3s ease;
+    }
+    .process-card:hover .process-card-watermark {
+      color: var(--phase-watermark, rgba(63, 81, 153, 0.08));
+      transform: scale(1.08);
+    }
+    .process-icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 20px;
+      background: var(--phase-bg, rgba(63, 81, 153, 0.1));
+      color: var(--phase-color, #3F5199);
+      border: 1px solid var(--phase-border, rgba(63, 81, 153, 0.2));
+      transition: all 0.3s ease;
+    }
+    .process-card:hover .process-icon-box {
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 8px 20px var(--phase-glow, rgba(63, 81, 153, 0.25));
+    }
+    .process-phase-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 100px;
+      background: var(--phase-bg, rgba(63, 81, 153, 0.1));
+      color: var(--phase-color, #3F5199);
+      border: 1px solid var(--phase-border, rgba(63, 81, 153, 0.2));
+      margin-bottom: 12px;
+      align-self: flex-start;
+    }
+    .process-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #0F1638;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+    .process-desc {
+      font-size: 0.88rem;
+      color: #4A5578;
+      line-height: 1.65;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+    .process-meta-tag {
+      padding-top: 14px;
+      border-top: 1px dashed rgba(84, 103, 181, 0.18);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--phase-color, #3F5199);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <meta name="keywords" content="website development Tirunelveli, web design company, business website, ecommerce website, responsive web development Tamil Nadu">
+  <link rel="canonical" href="https://www.lifechangersind.com/web-development">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Life Changers Ind">
+  <meta property="og:title" content="Website Development in Tirunelveli | Life Changers Ind">
+  <meta property="og:description" content="Plan and build a responsive business website with Life Changers Ind. Web design and development services for Tirunelveli businesses and clients across India.">
+  <meta property="og:url" content="https://www.lifechangersind.com/web-development">
+  <meta property="og:image" content="https://www.lifechangersind.com/assets/logo/image.png">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Website Development in Tirunelveli | Life Changers Ind">
+  <meta name="twitter:description" content="Plan and build a responsive business website with Life Changers Ind. Web design and development services for Tirunelveli businesses and clients across India.">
+  <meta name="twitter:image" content="https://www.lifechangersind.com/assets/logo/image.png">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body><div id="scrollProgressBar"></div>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+      <div>
+        <div class="nav-logo-name">Life Changers Ind</div>
+        <div class="nav-logo-tag">Enlightenment to the Future</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Our Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions-group d-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <a href="https://wa.me/919486042369" class="nav-social-btn nav-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/lifechangersind/" class="nav-social-btn nav-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/lc.ind.50" class="nav-social-btn nav-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="nav-social-btn nav-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="wd-hero">
+  <div class="container position-relative text-center" style="z-index: 2;">
+    <h1 class="wd-hero-title mt-3">
+      WEB <span class="gradient-text">DEVELOPMENT</span>
+    </h1>
+    <div class="wd-hero-tagline">
+      LET'S GET YOU UPDATED TO THE CURRENT TRENDS
+    </div>
+    <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+      <a href="#website-types" class="btn-lc btn-primary-lc">
+        Explore 21+ Website Types <i class="fas fa-arrow-down"></i>
+      </a>
+      <a href="https://wa.me/919486042369?text=Hi%20Life%20Changers%20IND,%20I%20want%20to%20build%20a%20website%20for%20my%20business!" target="_blank" class="btn-lc btn-outline-lc">
+        <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem;"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BREADCRUMB BAR -->
+<div style="background:#FFFFFF;border-bottom:1px solid rgba(84,103,181,0.12);padding:14px 0;">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <div class="breadcrumb-lc mb-0">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="services.html">Services</a>
+        <span>/</span>
+        <span style="color:var(--clr-accent);font-weight:700;">Web Development</span>
+      </div>
+      <div class="d-none d-md-flex align-items-center gap-3" style="font-size:0.86rem;color:#4A5578;">
+        <span><i class="fas fa-layer-group text-primary"></i> 21+ Distinct Website Types</span>
+        <span>&bull;</span>
+        <span><i class="fas fa-bolt text-warning"></i> Accelerated Speed &amp; Security</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 21 WEBSITE TYPES SHOWCASE SECTION -->
+<section id="website-types" class="section-padding" style="background:#F8FAFD;">
+  <div class="container">
+    <div class="text-center mb-4">
+      <div class="section-tag" style="background:rgba(255,80,98,0.12);border-color:rgba(255,80,98,0.28);color:#FF5062;margin:0 auto 16px;">
+        Comprehensive Catalog
+      </div>
+      <h2 class="section-title">
+        Website Types <span class="gradient-text">We Build</span>
+      </h2>
+      <div class="divider center"></div>
+      <p class="section-subtitle" style="margin:0 auto 30px;">
+        From sleek personal blogs and e-commerce stores to complex enterprise portals and multi-login systems, we develop purpose-built web solutions for every industry.
+      </p>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-btn-group">
+        <button class="filter-tab-btn active" data-filter="all"><i class="fas fa-th-large"></i> All Types (21+)</button>
+        <button class="filter-tab-btn" data-filter="business"><i class="fas fa-briefcase"></i> Business &amp; Corporate</button>
+        <button class="filter-tab-btn" data-filter="commerce"><i class="fas fa-shopping-cart"></i> Commerce &amp; Portals</button>
+        <button class="filter-tab-btn" data-filter="media"><i class="fas fa-photo-video"></i> Media &amp; Content</button>
+        <button class="filter-tab-btn" data-filter="community"><i class="fas fa-users"></i> Community &amp; Learning</button>
+        <button class="filter-tab-btn" data-filter="management"><i class="fas fa-cogs"></i> Management &amp; Systems</button>
+      </div>
+    </div>
+
+    <!-- The 21 Cards Grid -->
+    <div class="row g-4" id="webTypesGrid">
+      <!-- BUSINESS / CORPORATE WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="business">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(63,81,153,0.12);color:#3F5199;">
+              <i class="fas fa-building"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Business / Corporate Websites</h3>
+          <p class="web-card-desc">
+            We engineer high-converting corporate websites tailored to your brand identity. From custom service showcases and executive profiles to lead-capture funnels and stakeholder portals, we build credible digital experiences that elevate your market presence.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Corporate Identity &amp; Leads</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Business / Corporate Websites" data-subject="Enquiry for Business / Corporate Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- E-COMMERCE WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="commerce">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(0,196,255,0.12);color:#00C4FF;">
+              <i class="fas fa-shopping-bag"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">E-Commerce Websites</h3>
+          <p class="web-card-desc">
+            We develop scalable online storefronts equipped with secure checkout, automated inventory sync, coupon engines, and global payment gateways. We deliver seamless mobile-first shopping experiences that maximize conversion rates and repeat sales.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Payment Gateway &amp; Stock Sync</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="E-Commerce Websites" data-subject="Enquiry for E-Commerce Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- MULTI-LOGIN WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="management">
+        <div class="web-type-card" style="border-color:rgba(255,80,98,0.3);box-shadow:0 12px 35px rgba(255,80,98,0.08);">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(255,80,98,0.15);color:#FF5062;">
+              <i class="fas fa-users-cog"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Multi-Login Websites</h3>
+          <p class="web-card-desc">
+            We architect secure multi-tiered login platforms with role-based access control (RBAC) for admins, staff, vendors, and clients. We implement custom dashboard workflows, granular permissions, and encrypted data partitions designed for total administrative control.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Role-Based Access &amp; RBAC</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Multi-Login Websites" data-subject="Enquiry for Multi-Login Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- MANAGEMENT WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="management">
+        <div class="web-type-card" style="border-color:rgba(0,196,255,0.3);box-shadow:0 12px 35px rgba(0,196,255,0.08);">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(0,196,255,0.15);color:#00C4FF;">
+              <i class="fas fa-chart-pie"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Management Websites</h3>
+          <p class="web-card-desc">
+            We design comprehensive enterprise management web portals to centralize your operations, team tasks, and asset tracking. We integrate real-time operational analytics, automated audit trails, and reporting pipelines to eliminate operational bottlenecks.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Centralized ERP &amp; Analytics</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Management Websites" data-subject="Enquiry for Management Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- LANDING PAGES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="business">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;">
+              <i class="fas fa-rocket"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Landing Pages</h3>
+          <p class="web-card-desc">
+            We build ultra-fast, high-converting landing pages tailored for ad campaigns and product launches. We implement persuasive CRO layouts, engaging micro-interactions, CRM webhooks, and sub-second load times that turn ad clicks into qualified leads.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> High-Converting CRO &amp; Ads</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Landing Pages" data-subject="Enquiry for Landing Pages">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- PORTFOLIO WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="business">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;">
+              <i class="fas fa-portrait"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Portfolio Websites</h3>
+          <p class="web-card-desc">
+            We create bespoke, visually captivating portfolio platforms for creative agencies, architects, consultants, and leaders. We build interactive project case studies, dynamic filtering galleries, and client testimonial showcases that win high-value contracts.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Dynamic Case Studies &amp; Showcase</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Portfolio Websites" data-subject="Enquiry for Portfolio Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- PERSONAL WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="business">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(16,185,129,0.12);color:#10B981;">
+              <i class="fas fa-user-circle"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Personal Websites</h3>
+          <p class="web-card-desc">
+            We build distinctive personal branding websites for executives, thought leaders, speakers, and professionals. We integrate digital CVs, media press kits, speaking engagement booking, and direct contact channels to amplify your personal influence.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Personal Authority &amp; Booking</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Personal Websites" data-subject="Enquiry for Personal Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- EDUCATIONAL WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="community">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(255,126,54,0.12);color:#FF7E36;">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Educational Websites</h3>
+          <p class="web-card-desc">
+            We develop interactive EdTech platforms and institutional websites with course management (LMS), student portals, automated grading, and live video class integrations. We streamline student enrollment and provide intuitive learning environments.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Custom LMS &amp; Student Portals</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Educational Websites" data-subject="Enquiry for Educational Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- BLOGS -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="media">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;">
+              <i class="fas fa-blog"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Blogs</h3>
+          <p class="web-card-desc">
+            We design high-traffic publishing blogs and content hubs equipped with custom CMS workflows, newsletter integrations, SEO schema markup, and social sharing engines. We make content publishing effortless while growing your organic reader base.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Custom CMS &amp; SEO Schema</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Blogs" data-subject="Enquiry for Blogs">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- WEB PORTALS -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="commerce">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(63,81,153,0.12);color:#3F5199;">
+              <i class="fas fa-door-open"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Web Portals</h3>
+          <p class="web-card-desc">
+            We engineer secure enterprise web portals that connect clients, partners, and employees with self-service tools, knowledge repositories, and internal databases. We implement single-sign-on (SSO) and API integrations for frictionless collaboration.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Enterprise SSO &amp; Self-Service</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Web Portals" data-subject="Enquiry for Web Portals">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- BROCHURE WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="business">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(0,196,255,0.12);color:#00C4FF;">
+              <i class="fas fa-book-open"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Brochure Websites</h3>
+          <p class="web-card-desc">
+            We build sleek, mobile-optimized digital brochure websites that present your companyÃ¢â‚¬â„¢s catalog, capabilities, and contact details with high-impact elegance. We ensure effortless navigation and instant WhatsApp/call inquiries for prospective clients.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Digital Catalog &amp; Quick Inquiry</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Brochure Websites" data-subject="Enquiry for Brochure Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- MEMBERSHIP WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="commerce">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;">
+              <i class="fas fa-id-card"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Membership Websites</h3>
+          <p class="web-card-desc">
+            We develop recurring subscription platforms and membership sites with automated recurring billing, paywalled premium content, tiered member perks, and self-serve account management that drive predictable recurring revenue.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Recurring Billing &amp; Paywalls</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Membership Websites" data-subject="Enquiry for Membership Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- SOCIAL MEDIA WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="community">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(255,126,54,0.12);color:#FF7E36;">
+              <i class="fas fa-share-alt"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Social Media Websites</h3>
+          <p class="web-card-desc">
+            We engineer niche community social platforms featuring user profiles, real-time activity feeds, group channels, direct messaging, and interactive notifications. We implement scalable architectures that nurture user engagement and brand loyalty.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Activity Feeds &amp; Messaging</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Social Media Websites" data-subject="Enquiry for Social Media Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- FORUMS -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="community">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(16,185,129,0.12);color:#10B981;">
+              <i class="fas fa-comments"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Forums</h3>
+          <p class="web-card-desc">
+            We build modern, moderated discussion forums with structured categories, upvoting, rich-text markdown editors, and member reputation systems. We empower your community to ask questions, share answers, and build a lasting knowledge base.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Moderated Q&amp;A &amp; Reputation</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Forums" data-subject="Enquiry for Forums">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- COMMUNITY FORUM &AMP; WIKI SITE -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="community">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(63,81,153,0.12);color:#3F5199;">
+              <i class="fas fa-users"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Community Forum &amp; Wiki Site</h3>
+          <p class="web-card-desc">
+            We build collaborative knowledge wikis and community documentation portals with version history, full-text search, user contributions, and hierarchical indexing to support large user communities and open knowledge bases.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Knowledge Base &amp; Search</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Community Forum &amp; Wiki Site" data-subject="Enquiry for Community Forum &amp; Wiki Site">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- NEWS WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="media">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;">
+              <i class="fas fa-newspaper"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">News Websites</h3>
+          <p class="web-card-desc">
+            We build high-capacity digital news and media portals with breaking-news banners, live editorial workflows, multi-author desks, Google AMP optimization, and ad-monetization zones engineered for millions of monthly impressions.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Live Newsroom &amp; High Traffic</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="News Websites" data-subject="Enquiry for News Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- VIDEO STREAMING WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="media">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(0,196,255,0.12);color:#00C4FF;">
+              <i class="fas fa-video"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Video Streaming Websites</h3>
+          <p class="web-card-desc">
+            We architect OTT video streaming and video-on-demand (VOD) platforms with adaptive bitrate streaming (HLS), creator channels, watchlists, DRM protection, and pay-per-view monetization pipelines.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Adaptive HLS &amp; Monetization</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Video Streaming Websites" data-subject="Enquiry for Video Streaming Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- ENTERTAINMENT WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="media">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;">
+              <i class="fas fa-gamepad"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Entertainment Websites</h3>
+          <p class="web-card-desc">
+            We craft immersive entertainment web experiences for games, media franchises, and entertainment brands with dynamic animations, audio/video players, interactive teaser campaigns, and fan club integrations.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Immersive Media &amp; Fan Hubs</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Entertainment Websites" data-subject="Enquiry for Entertainment Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- EVENT WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="commerce">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Event Websites</h3>
+          <p class="web-card-desc">
+            We deliver dedicated event and conference websites featuring dynamic speaker schedules, ticket booking integration, QR badge generation, countdown timers, and live virtual stream embeds to ensure maximum attendance.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Ticketing &amp; Speaker Schedules</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Event Websites" data-subject="Enquiry for Event Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- CROWDFUNDING WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="commerce">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(255,126,54,0.12);color:#FF7E36;">
+              <i class="fas fa-hand-holding-usd"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Crowdfunding Websites</h3>
+          <p class="web-card-desc">
+            We develop secure fundraising and crowdfunding platforms with real-time goal trackers, tiered donor rewards, backer feeds, multi-currency processing, and transparent campaign management systems.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Goal Trackers &amp; Backer Tiers</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Crowdfunding Websites" data-subject="Enquiry for Crowdfunding Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <!-- NONPROFIT WEBSITES -->
+      <div class="col-md-6 col-lg-4 web-card-item" data-category="community">
+        <div class="web-type-card">
+          <div class="web-card-top">
+            <div class="web-card-icon" style="background:rgba(0,196,255,0.12);color:#00C4FF;">
+              <i class="fas fa-hand-holding-heart"></i>
+            </div>
+          </div>
+          <h3 class="web-card-title">Nonprofit Websites</h3>
+          <p class="web-card-desc">
+            We build impactful NGO and charity websites with recurring donation checkouts, volunteer registration portals, impact measurement dashboards, and 80G tax-receipt generation that inspire trust and mobilize donor support.
+          </p>
+          <div class="web-card-footer">
+            <span><i class="fas fa-check-circle text-success"></i> Donor Checkout &amp; Impact Reports</span>
+            <button type="button" class="open-enquiry-modal" data-service="Web Development" data-title="Nonprofit Websites" data-subject="Enquiry for Nonprofit Websites">Get Started <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OVERALL ENQUIRY & CONSULTATION SECTION -->
+<section class="section-padding" style="background:linear-gradient(180deg, #F8FAFD 0%, #FFFFFF 100%);border-top:1px solid rgba(84,103,181,0.12);border-bottom:1px solid rgba(84,103,181,0.12);position:relative;">
+  <div class="container">
+    <div style="background:radial-gradient(circle at 10% 20%, rgba(63, 81, 153, 0.05), transparent 45%), radial-gradient(circle at 90% 80%, rgba(255, 80, 98, 0.05), transparent 45%), #FFFFFF; border:1.5px solid rgba(84, 103, 181, 0.18); border-radius:28px; padding:54px 36px; box-shadow:0 18px 45px rgba(15, 22, 56, 0.06); text-align:center;">
+      <div class="section-tag" style="margin:0 auto 16px;background:rgba(63,81,153,0.1);color:#3F5199;border-color:rgba(63,81,153,0.2);">
+        Custom Web Engineering &amp; Consultation
+      </div>
+      <h2 class="section-title" style="margin-bottom:14px;">
+        CanÃ¢â‚¬â„¢t Find Your Exact Website Model? <span class="gradient-text">LetÃ¢â‚¬â„¢s Build It Custom</span>
+      </h2>
+      <div class="divider center"></div>
+      <p class="section-subtitle" style="margin:0 auto 28px;max-width:760px;font-size:1.05rem;line-height:1.8;color:#4A5578;">
+        Every business has distinct operational workflows and branding goals. Whether you need a specialized multi-tier portal, custom ERP/CRM integration, high-concurrency database architecture, or tailored web applications, our senior engineering team is ready to scope, design, and deliver your project.
+      </p>
+
+      <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+        <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.9rem;font-weight:700;color:#0F1638;background:#F1F4FA;padding:8px 18px;border-radius:50px;border:1px solid rgba(84,103,181,0.15);">
+          <i class="fas fa-bolt text-warning"></i> 24-Hour Scope &amp; Quotation
+        </span>
+        <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.9rem;font-weight:700;color:#0F1638;background:#F1F4FA;padding:8px 18px;border-radius:50px;border:1px solid rgba(84,103,181,0.15);">
+          <i class="fas fa-comments text-success"></i> Free 30-Min Tech Consultation
+        </span>
+        <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.9rem;font-weight:700;color:#0F1638;background:#F1F4FA;padding:8px 18px;border-radius:50px;border:1px solid rgba(84,103,181,0.15);">
+          <i class="fas fa-shield-alt text-primary"></i> 100% Secure &amp; Scalable Stack
+        </span>
+        <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.9rem;font-weight:700;color:#0F1638;background:#F1F4FA;padding:8px 18px;border-radius:50px;border:1px solid rgba(84,103,181,0.15);">
+          <i class="fas fa-mobile-alt" style="color:#00C4FF;"></i> Responsive &amp; SEO-First
+        </span>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <button type="button" class="btn-lc btn-primary-lc open-enquiry-modal" data-service="Web Development" data-title="Custom Web Project" data-subject="Overall Custom Web Development Enquiry" style="padding:15px 36px;font-size:1.02rem;font-weight:700;border-radius:12px;box-shadow:0 12px 28px rgba(255,80,98,0.28);display:inline-flex;align-items:center;gap:10px;">
+          <i class="fas fa-paper-plane"></i> Enquire For Custom Website
+        </button>
+        <a href="https://wa.me/919486042369?text=Hi%20Life%20Changers%20IND,%20I%20want%20to%20enquire%20about%20a%20website%20development%20project!" target="_blank" class="btn-lc btn-outline-lc" style="padding:15px 30px;font-size:1.02rem;font-weight:700;border-radius:12px;border-color:rgba(37,211,102,0.4);color:#070A1C;background:#FFFFFF;display:inline-flex;align-items:center;gap:10px;box-shadow:0 6px 20px rgba(0,0,0,0.04);">
+          <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.25rem;"></i> WhatsApp Instant Enquiry
+        </a>
+        <a href="tel:+919486042369" class="btn-lc btn-outline-lc" style="padding:15px 28px;font-size:1.02rem;font-weight:700;border-radius:12px;border-color:rgba(84,103,181,0.25);color:#3F5199;background:#F1F4FA;display:inline-flex;align-items:center;gap:10px;">
+          <i class="fas fa-phone-alt"></i> Call Us: +91 94860 42369
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- 5-PHASE PROCESS SECTION -->
+<section class="section-padding" style="background:#F8FAFD;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag" style="margin:0 auto 16px;">Our Engineering Workflow</div>
+      <h2 class="section-title">From Concept To <span class="gradient-text">Live Production</span></h2>
+      <div class="divider center"></div>
+      <p class="section-subtitle" style="margin:0 auto;">
+        Our structured development process ensures absolute transparency, agile turnaround, and flawless software delivery.
+      </p>
+    </div>
+
+        <div class="row g-4">
+      <!-- Phase 01 -->
+      <div class="col-md-6 col-lg">
+        <div class="process-card" style="--phase-color:#3F5199; --phase-gradient:linear-gradient(90deg,#3F5199,#00C4FF); --phase-bg:rgba(63,81,153,0.1); --phase-border:rgba(63,81,153,0.22); --phase-glow:rgba(63,81,153,0.2); --phase-watermark:rgba(63,81,153,0.08);">
+          <div class="process-card-watermark">01</div>
+          <div class="process-icon-box">
+            <i class="fas fa-compass"></i>
+          </div>
+          <span class="process-phase-badge">Phase 01</span>
+          <h5 class="process-title">Discovery &amp; Scope</h5>
+          <p class="process-desc">Understanding your business goals, user personas, and drafting technical architecture.</p>
+          <div class="process-meta-tag">
+            <i class="fas fa-check-circle text-success"></i> Technical Roadmap
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 02 -->
+      <div class="col-md-6 col-lg">
+        <div class="process-card" style="--phase-color:#00C4FF; --phase-gradient:linear-gradient(90deg,#00C4FF,#3F5199); --phase-bg:rgba(0,196,255,0.1); --phase-border:rgba(0,196,255,0.22); --phase-glow:rgba(0,196,255,0.2); --phase-watermark:rgba(0,196,255,0.08);">
+          <div class="process-card-watermark">02</div>
+          <div class="process-icon-box">
+            <i class="fas fa-bezier-curve"></i>
+          </div>
+          <span class="process-phase-badge">Phase 02</span>
+          <h5 class="process-title">UI/UX Design</h5>
+          <p class="process-desc">Creating intuitive, modern interactive prototypes, user journeys, and responsive layouts.</p>
+          <div class="process-meta-tag">
+            <i class="fas fa-check-circle text-success"></i> Figma Prototypes
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 03 -->
+      <div class="col-md-6 col-lg">
+        <div class="process-card" style="--phase-color:#FF5062; --phase-gradient:linear-gradient(90deg,#FF5062,#FF7E36); --phase-bg:rgba(255,80,98,0.1); --phase-border:rgba(255,80,98,0.22); --phase-glow:rgba(255,80,98,0.2); --phase-watermark:rgba(255,80,98,0.08);">
+          <div class="process-card-watermark">03</div>
+          <div class="process-icon-box">
+            <i class="fas fa-code"></i>
+          </div>
+          <span class="process-phase-badge">Phase 03</span>
+          <h5 class="process-title">Full-Stack Build</h5>
+          <p class="process-desc">Clean, maintainable code implementation with seamless database and API integration.</p>
+          <div class="process-meta-tag">
+            <i class="fas fa-check-circle text-success"></i> Modern Codebase
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 04 -->
+      <div class="col-md-6 col-lg">
+        <div class="process-card" style="--phase-color:#10B981; --phase-gradient:linear-gradient(90deg,#10B981,#00C4FF); --phase-bg:rgba(16,185,129,0.1); --phase-border:rgba(16,185,129,0.22); --phase-glow:rgba(16,185,129,0.2); --phase-watermark:rgba(16,185,129,0.08);">
+          <div class="process-card-watermark">04</div>
+          <div class="process-icon-box">
+            <i class="fas fa-vial-circle-check"></i>
+          </div>
+          <span class="process-phase-badge">Phase 04</span>
+          <h5 class="process-title">QA &amp; Speed Test</h5>
+          <p class="process-desc">Rigorous cross-browser testing, security audits, SEO checks, and mobile responsiveness.</p>
+          <div class="process-meta-tag">
+            <i class="fas fa-check-circle text-success"></i> 99+ Speed Score
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 05 -->
+      <div class="col-md-6 col-lg">
+        <div class="process-card" style="--phase-color:#A855F7; --phase-gradient:linear-gradient(90deg,#A855F7,#FF5062); --phase-bg:rgba(168,85,247,0.1); --phase-border:rgba(168,85,247,0.22); --phase-glow:rgba(168,85,247,0.2); --phase-watermark:rgba(168,85,247,0.08);">
+          <div class="process-card-watermark">05</div>
+          <div class="process-icon-box">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <span class="process-phase-badge">Phase 05</span>
+          <h5 class="process-title">Deploy &amp; Scale</h5>
+          <p class="process-desc">Production deployment on cloud servers, SSL configuration, and 24/7 ongoing support.</p>
+          <div class="process-meta-tag">
+            <i class="fas fa-check-circle text-success"></i> Cloud CI/CD &amp; SSL
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION BANNER -->
+<section class="section-padding" style="background:#070A1C;position:relative;">
+  <div class="container">
+    <div style="background:radial-gradient(circle at top right, rgba(0, 196, 255, 0.2), transparent 50%), radial-gradient(circle at bottom left, rgba(255, 80, 98, 0.2), transparent 50%), linear-gradient(135deg, #070A1C 0%, #0F1638 100%);border:1.5px solid rgba(84, 103, 181, 0.25);border-radius:30px;padding:60px 40px;color:#FFFFFF;box-shadow:0 24px 60px rgba(7, 10, 28, 0.4);" class="text-center">
+      <div class="section-tag" style="background:rgba(0,196,255,0.15);border-color:rgba(0,196,255,0.3);color:#00C4FF;margin-bottom:20px;">
+        Ready To Transform Your Web Presence?
+      </div>
+      <h2 style="font-size:clamp(2rem, 3.8vw, 3rem);font-weight:800;color:#FFFFFF;margin-bottom:18px;">
+        LetÃ¢â‚¬â„¢s Get You Updated To The Current Trends
+      </h2>
+      <p style="font-size:1.05rem;color:#B2BDDB;max-width:640px;margin:0 auto 36px;line-height:1.8;">
+        Whether you need a sleek brochure site, high-volume e-commerce store, or custom multi-login management system, our engineers are ready to build it.
+      </p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <button type="button" class="btn-lc btn-primary-lc open-enquiry-modal" data-service="Web Development" data-title="Web Development Project" data-subject="Start Your Web Development Project">
+          Start Your Web Project <i class="fas fa-arrow-right"></i>
+        </button>
+        <a href="https://wa.me/919486042369?text=Hi%20Life%20Changers%20IND,%20I%20want%20to%20build%20a%20website%20for%20my%20business!" target="_blank" class="btn-lc btn-outline-lc">
+          <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem;"></i> WhatsApp Us Now
+        </a>
+        <a href="services.html" class="btn-lc btn-outline-lc" style="color:#FFFFFF;border-color:rgba(255,255,255,0.25);">
+          View All Services <i class="fas fa-list"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="nav-logo mb-4 d-inline-flex" href="index.html">
+          <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+          <div class="ms-2">
+            <div class="nav-logo-name">Life Changers Ind</div>
+            <div class="nav-logo-tag">Enlightenment to the Future</div>
+          </div>
+        </a>
+        <p class="footer-desc">
+          A premier IT &amp; Software Development Company delivering innovative digital solutions from Tirunelveli, Tamil Nadu.
+        </p>
+        <div class="footer-social">
+          <a href="https://wa.me/919486042369" class="footer-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/lifechangersind/" class="footer-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/lc.ind.50" class="footer-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="footer-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="products.html"><i class="fas fa-chevron-right"></i> Our Products</a></li>
+          <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+          <li><a href="team.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+          <li><a href="careers.html"><i class="fas fa-chevron-right"></i> Careers</a></li>
+          <li><a href="internship.html"><i class="fas fa-chevron-right"></i> Internship</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Services</h6>
+        <ul class="footer-links">
+          <li><a href="graphics-design.html"><i class="fas fa-chevron-right"></i> Graphics Design</a></li>
+          <li><a href="digital-marketing.html"><i class="fas fa-chevron-right"></i> Digital Marketing</a></li>
+          <li><a href="web-development.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+          <li><a href="software-development.html"><i class="fas fa-chevron-right"></i> Software Development</a></li>
+          <li><a href="app-development.html"><i class="fas fa-chevron-right"></i> App Development</a></li>
+          <li><a href="ai-solutions.html"><i class="fas fa-chevron-right"></i> AI Solutions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact Info</h6>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span><a href="https://maps.google.com/?q=Life+Changers+Ind+5%2F106A+JJ+Nagar+Reddiarpatti+Tirunelveli+Tamil+Nadu+627007" target="_blank" rel="noopener">5/106A, JJ Nagar, Reddiarpatti, Tirunelveli, TN 627007</a></span></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span><a href="tel:+919486042369">+91 94860 42369</a> | <a href="tel:+919943042369">+91 99430 42369</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@lifechangersind.com">info@lifechangersind.com</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon &ndash; Sat: 24 Hours</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Life Changers Ind. All rights reserved.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<!-- ENQUIRE POPUP MODAL -->
+<div class="enquire-modal-backdrop" id="enquireModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="enquire-modal-dialog">
+    <div class="enquire-modal-header">
+      <div class="enquire-modal-title-wrap">
+        <span class="enquire-modal-badge" id="modalProductBadge"><i class="fas fa-code me-1"></i> <span id="modalBadgeText">Web Development</span></span>
+        <h3 id="modalProductTitle">Start Your <span class="gradient-text">Web Project</span></h3>
+        <p>Tell us your project requirements and our team will get back with a tailored quote within 24 hours.</p>
+      </div>
+      <button type="button" class="enquire-modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="enquire-modal-body">
+      <form id="enquireModalForm">
+        <div class="row g-3">
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalName">Your Name <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalName" name="name" placeholder="Full name" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalEmail">Email Address <span class="req">*</span></label>
+            <input type="email" class="enquire-form-control" id="modalEmail" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalPhone">Phone Number</label>
+            <input type="tel" class="enquire-form-control" id="modalPhone" name="phone" placeholder="10 digit phone number" inputmode="numeric" maxlength="10" pattern="[0-9]{10}">
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalService">Website Type Interested In</label>
+            <select class="enquire-form-control" id="modalService" name="service" required>
+              <option value="" disabled>Select a website type</option>
+              <optgroup label="Website Solutions">
+                <option value="Blogs">Blogs</option>
+                <option value="Business / Corporate Websites">Business / Corporate Websites</option>
+                <option value="E-Commerce Websites">E-Commerce Websites</option>
+                <option value="Portfolio Websites">Portfolio Websites</option>
+                <option value="Educational Websites">Educational Websites</option>
+                <option value="News & Magazine Websites">News &amp; Magazine Websites</option>
+                <option value="Entertainment Websites">Entertainment Websites</option>
+                <option value="Social Media & Community Platforms">Social Media &amp; Community Platforms</option>
+                <option value="Nonprofit & Religious Websites">Nonprofit &amp; Religious Websites</option>
+                <option value="Government & Public Sector Portals">Government &amp; Public Sector Portals</option>
+                <option value="Booking & Reservation Websites">Booking &amp; Reservation Websites</option>
+                <option value="Real Estate Portals">Real Estate Portals</option>
+                <option value="Job Portals & Recruitment Boards">Job Portals &amp; Recruitment Boards</option>
+                <option value="Event Websites & Ticketing">Event Websites &amp; Ticketing</option>
+                <option value="Auction & Bidding Websites">Auction &amp; Bidding Websites</option>
+                <option value="Crowdfunding Platforms">Crowdfunding Platforms</option>
+                <option value="Web Portals & Dashboards">Web Portals &amp; Dashboards</option>
+                <option value="Landing Pages & Sales Funnels">Landing Pages &amp; Sales Funnels</option>
+                <option value="Healthcare & Telemedicine Portals">Healthcare &amp; Telemedicine Portals</option>
+                <option value="Fitness & Wellness Websites">Fitness &amp; Wellness Websites</option>
+                <option value="Restaurant & Food Ordering Websites">Restaurant &amp; Food Ordering Websites</option>
+                <option value="Custom Web Application">Custom Web Application</option>
+              </optgroup>
+              <optgroup label="Other Services">
+                <option value="Graphics Design">Graphics Design</option>
+                <option value="Digital Marketing">Digital Marketing</option>
+                <option value="Software Development">Software Development</option>
+                <option value="App Development">App Development</option>
+                <option value="AI Solutions">AI Solutions</option>
+                <option value="Other">Other (Type your custom requirement...)</option>
+              </optgroup>
+            </select>
+            <div id="modalCustomServiceWrap" style="display: none; margin-top: 10px;">
+              <input type="text" class="enquire-form-control" id="modalCustomService" name="custom_service" placeholder="Please specify your website requirement..." autocomplete="off">
+            </div>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalSubject">Subject <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalSubject" name="subject" placeholder="Brief subject of your web inquiry" required>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalMessage">Project Requirements / Features <span class="req">*</span></label>
+            <textarea class="enquire-form-control" id="modalMessage" name="message" rows="4" placeholder="Describe your website goals, target audience, needed features, integrations, timeline..." required></textarea>
+          </div>
+          <div class="col-12">
+            <div id="modalFormError" class="alert alert-danger py-2 px-3 small d-none mb-0" role="alert"></div>
+          </div>
+          <div class="col-12 mt-2">
+            <button type="submit" class="enquire-submit-btn" id="modalSubmitBtn">
+              <span>Submit Web Inquiry</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </form>
+      <div class="enquire-success-msg" id="modalSuccessMsg">
+        <div class="enquire-success-icon"><i class="fas fa-check"></i></div>
+        <h4 style="font-weight:800; color:#0f1638; margin-bottom:8px;">Thank You!</h4>
+        <p style="color:#637092; font-size:0.95rem; margin-bottom:20px;">Your project enquiry has been received. Our web development team will contact you within 24 hours regarding <strong id="modalSuccessProductName" style="color:#3B4C8A;"></strong>.</p>
+        <button type="button" class="btn-lc btn-primary-lc" id="modalDoneBtn" style="padding:10px 24px;">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const modal = document.getElementById('enquireModal');
+    const closeBtn = document.getElementById('modalCloseBtn');
+    const doneBtn = document.getElementById('modalDoneBtn');
+    const form = document.getElementById('enquireModalForm');
+    const successMsg = document.getElementById('modalSuccessMsg');
+    const modalBadgeText = document.getElementById('modalBadgeText');
+    const modalService = document.getElementById('modalService');
+    const modalCustomServiceWrap = document.getElementById('modalCustomServiceWrap');
+    const modalCustomService = document.getElementById('modalCustomService');
+    const modalSubject = document.getElementById('modalSubject');
+    const modalSuccessProductName = document.getElementById('modalSuccessProductName');
+    const modalFormError = document.getElementById('modalFormError');
+    const modalSubmitBtn = document.getElementById('modalSubmitBtn');
+
+    if (modalService && modalCustomServiceWrap) {
+      modalService.addEventListener('change', function() {
+        if (this.value === 'Other') {
+          modalCustomServiceWrap.style.display = 'block';
+          if (modalCustomService) modalCustomService.focus();
+        } else {
+          modalCustomServiceWrap.style.display = 'none';
+          if (modalCustomService) modalCustomService.value = '';
+        }
+      });
+    }
+
+    function openModal(serviceName, displayTitle, defaultSubject) {
+      if (!modal) return;
+      const sName = serviceName || 'Web Development';
+      const dTitle = displayTitle || sName;
+      if (modalBadgeText) modalBadgeText.textContent = dTitle;
+      if (modalSuccessProductName) modalSuccessProductName.textContent = dTitle;
+
+      if (modalService) {
+        let matched = false;
+        for (let i = 0; i < modalService.options.length; i++) {
+          if (modalService.options[i].value.trim().toLowerCase() === sName.trim().toLowerCase()) {
+            modalService.selectedIndex = i;
+            matched = true;
+            break;
+          }
+        }
+        if (!matched) {
+          const newOpt = document.createElement('option');
+          newOpt.value = sName;
+          newOpt.textContent = sName;
+          newOpt.selected = true;
+          modalService.appendChild(newOpt);
+        }
+      }
+
+      if (modalSubject) {
+        modalSubject.value = defaultSubject || ('Enquiry for ' + dTitle);
+      }
+
+      if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+      if (modalCustomService) modalCustomService.value = '';
+
+      form.style.display = 'block';
+      successMsg.style.display = 'none';
+      modalFormError.classList.add('d-none');
+      modalSubmitBtn.disabled = false;
+      modalSubmitBtn.innerHTML = '<span>Submit Web Inquiry</span> <i class="fas fa-paper-plane"></i>';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => {
+        const nameInput = document.getElementById('modalName');
+        if (nameInput) nameInput.focus();
+      }, 100);
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        form.reset();
+        if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+        if (modalCustomService) modalCustomService.value = '';
+        form.style.display = 'block';
+        successMsg.style.display = 'none';
+        modalFormError.classList.add('d-none');
+      }, 300);
+    }
+
+    // Auto-bind all cards in web-development.html
+    document.querySelectorAll('.web-type-card').forEach(function(card) {
+      var titleEl = card.querySelector('.web-card-title');
+      var title = titleEl ? titleEl.textContent.trim() : 'Web Development';
+      var link = card.querySelector('.web-card-footer a');
+      if (link) {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          openModal(title, title, 'Enquiry for ' + title);
+        });
+      }
+    });
+
+    document.querySelectorAll('.open-enquiry-modal').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const service = this.getAttribute('data-service') || 'Web Development';
+        const title = this.getAttribute('data-title') || service;
+        const subject = this.getAttribute('data-subject') || ('Enquiry for ' + title);
+        openModal(service, title, subject);
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (doneBtn) doneBtn.addEventListener('click', closeModal);
+
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+        closeModal();
+      }
+    });
+
+    if (form) {
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        modalFormError.classList.add('d-none');
+        modalFormError.textContent = '';
+
+        const name = (document.getElementById('modalName').value || '').trim();
+        const email = (document.getElementById('modalEmail').value || '').trim();
+        const phone = (document.getElementById('modalPhone').value || '').trim();
+        let service = (modalService ? modalService.value : '') || 'Web Development';
+        if (service === 'Other' && modalCustomService && modalCustomService.value.trim() !== '') {
+          service = 'Other: ' + modalCustomService.value.trim();
+        }
+        const subject = (modalSubject ? modalSubject.value : '').trim();
+        const message = (document.getElementById('modalMessage').value || '').trim();
+
+        if (phone && !/^[0-9]{10}$/.test(phone)) {
+          modalFormError.textContent = 'Please enter a valid 10-digit mobile number.';
+          modalFormError.classList.remove('d-none');
+          return;
+        }
+
+        modalSubmitBtn.disabled = true;
+        modalSubmitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span> Submitting...';
+
+        try {
+          const res = await fetch('submit-form.php', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              type: 'contact',
+              fields: {
+                name: name,
+                email: email,
+                phone: phone,
+                service: service,
+                subject: subject,
+                message: message
+              }
+            })
+          });
+
+          const data = await res.json();
+          if (data && data.status === 'success') {
+            form.style.display = 'none';
+            successMsg.style.display = 'block';
+          } else {
+            modalFormError.textContent = (data && data.message) || 'Something went wrong. Please try again.';
+            modalFormError.classList.remove('d-none');
+            modalSubmitBtn.disabled = false;
+            modalSubmitBtn.innerHTML = '<span>Submit Web Inquiry</span> <i class="fas fa-paper-plane"></i>';
+          }
+        } catch (err) {
+          modalFormError.textContent = 'Network error. Please try again or reach out on WhatsApp.';
+          modalFormError.classList.remove('d-none');
+          modalSubmitBtn.disabled = false;
+          modalSubmitBtn.innerHTML = '<span>Submit Web Inquiry</span> <i class="fas fa-paper-plane"></i>';
+        }
+      });
+    }
+  })();
+</script>
+
+<button id="backToTop" title="Back to Top" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js?v=single-cursor-15"></script>
+<script src="assets/js/star-burst.js"></script>
+<script>
+  // Dynamic Scroll Progress Bar
+  window.addEventListener('scroll', function() {
+    var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    var scrolled = (winScroll / height) * 100;
+    var progressBar = document.getElementById('scrollProgressBar');
+    if (progressBar) {
+      progressBar.style.width = scrolled + '%';
+    }
+  });
+
+  // Interactive Category Filter
+  document.addEventListener('DOMContentLoaded', function() {
+    var filterBtns = document.querySelectorAll('.filter-tab-btn');
+    var cards = document.querySelectorAll('.web-card-item');
+
+    filterBtns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        filterBtns.forEach(function(b) { b.classList.remove('active'); });
+        this.classList.add('active');
+
+        var filter = this.getAttribute('data-filter');
+        cards.forEach(function(card) {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'block';
+            card.classList.add('animate__animated', 'animate__fadeIn');
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Back to top button
+    var backToTop = document.getElementById('backToTop');
+    if (backToTop) {
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 300) {
+          backToTop.style.display = 'flex';
+        } else {
+          backToTop.style.display = 'none';
+        }
+      });
+      backToTop.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+  });
+</script>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>

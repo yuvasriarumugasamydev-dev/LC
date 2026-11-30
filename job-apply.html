@@ -1,0 +1,208 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>if(/\.(html|php)$/i.test(location.pathname)){history.replaceState(null,'',(location.pathname.replace(/\.(html|php)$/i,'').replace(/\/index$/i,'')||'/')+location.search+location.hash);}</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application - Life Changers Ind</title>
+  <meta name="description" content="Apply for a role or internship with Life Changers Ind.">
+  <link rel="icon" href="assets/logo/image-mark-transparent.png?v=logo-favicon-2" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css?v=christmas-active-hat-drop-1" rel="stylesheet">
+  <style>
+    .job-apply-section { padding: 150px 0 90px; min-height: 100vh; background: linear-gradient(180deg, #f7f8ff 0%, #fff 55%); }
+    .job-apply-intro { padding: 24px 36px 24px 0; }
+    .job-apply-intro h1 { color: var(--clr-navy); font-size: clamp(2rem, 4vw, 3.3rem); font-weight: 800; line-height: 1.18; margin: 16px 0 22px; }
+    .job-apply-intro p { color: #4A5578; line-height: 1.85; font-size: .94rem; }
+    .job-apply-points { margin-top: 28px; display: grid; gap: 14px; }
+    .job-apply-point { display: flex; gap: 13px; align-items: flex-start; padding: 13px 0; border-bottom: 1px solid rgba(84, 103, 181, .16); }
+    .job-apply-point:last-child { border-bottom: 0; }
+    .job-apply-point-icon { display: grid; place-items: center; width: 38px; height: 38px; flex: 0 0 38px; border-radius: 12px; color: #fff; background: var(--gradient-primary); box-shadow: 0 7px 16px rgba(63, 81, 153, .25); }
+    .job-apply-point strong { display: block; color: var(--clr-navy); font-size: .88rem; margin: 1px 0 3px; }
+    .job-apply-point span, .job-apply-point a { color: #62709b; font-size: .8rem; line-height: 1.5; text-decoration: none; }
+    .job-apply-point a:hover { color: var(--clr-accent); }
+    .job-apply-card { background: #10163a; border: 1px solid rgba(125, 145, 236, .24); border-radius: 26px; padding: 36px; box-shadow: 0 25px 60px rgba(22, 29, 75, .24); position: relative; overflow: hidden; }
+    .job-apply-card::before { content: ''; position: absolute; width: 260px; height: 260px; right: -115px; top: -115px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 91, 112, .28), transparent 68%); pointer-events: none; }
+    .job-apply-card h2 { color: #fff; font-size: 1.65rem; font-weight: 800; margin: 10px 0 8px; position: relative; }
+    .job-apply-card .lead { color: #aeb7dc; font-size: .88rem; line-height: 1.65; margin-bottom: 26px; position: relative; }
+    .job-apply-card .form-label { color: #e6e9ff; font-size: .78rem; font-weight: 700; margin-bottom: 7px; }
+    .job-apply-card .form-control, .job-apply-card .form-select { background: rgba(255,255,255,.08); border: 1px solid rgba(173, 187, 255, .25); border-radius: 10px; color: #fff; padding: 12px 14px; font-size: .86rem; }
+    .job-apply-card .form-control::placeholder { color: #aeb7dc; }
+    .job-apply-card .form-control:focus, .job-apply-card .form-select:focus { color: #fff; background: rgba(255,255,255,.12); border-color: #ff7180; box-shadow: 0 0 0 .22rem rgba(255, 91, 112, .16); }
+    .job-apply-card .form-select { color: #cbd2ef; appearance: none; -webkit-appearance: none; padding-right: 42px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m3 6 5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; background-size: 14px 14px; }
+    .job-apply-card .form-select option { color: #18204a; }
+    .job-apply-card textarea.form-control { min-height: 96px; resize: vertical; }
+    .job-apply-card input[type="date"] { color-scheme: dark; }
+    .job-apply-card input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(1); opacity: .9; cursor: pointer; }
+    .job-apply-submit { width: 100%; border: 0; border-radius: 11px; padding: 13px 18px; background: var(--gradient-accent); color: #fff; font-size: .87rem; font-weight: 800; box-shadow: 0 9px 22px rgba(255, 80, 98, .25); transition: transform .2s ease, box-shadow .2s ease; }
+    .job-apply-submit:hover { transform: translateY(-2px); box-shadow: 0 13px 30px rgba(255, 80, 98, .38); }
+    .job-apply-submit:disabled { cursor: not-allowed; opacity: .45; box-shadow: none; filter: grayscale(.25); }
+    .job-apply-submit:disabled:hover { transform: none; box-shadow: none; }
+    .job-apply-note { margin: 14px 0 0; text-align: center; color: rgba(255,255,255,0.72); font-size: 0.82rem; }
+    .job-apply-footer { padding-top: 0; }
+    .job-apply-footer .footer-bottom { min-height: 70px; margin-top: 0; }
+    @media (max-width: 991.98px) { .job-apply-section { padding-top: 110px; } .job-apply-intro { padding-right: 0; } }
+    @media (max-width: 575.98px) { .job-apply-section { padding: 100px 0 55px; } .job-apply-card { padding: 26px 20px; border-radius: 20px; } }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body><div id="scrollProgressBar"></div>
+  <nav id="mainNav" class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="nav-logo nav-logo-service-style" href="index.html"><img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo"><div><div class="nav-logo-name">Life Changers Ind</div><div class="nav-logo-tag">Enlightenment to the Future</div></div></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav mx-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link" href="services.html">Services</a></li><li class="nav-item"><a class="nav-link" href="products.html">Our Products</a></li><li class="nav-item"><a class="nav-link" href="team.html">Team</a></li><li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li><li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions-group d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <a href="https://wa.me/919486042369" class="nav-social-btn nav-social-wa" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a><a href="https://www.instagram.com/lifechangersind/" class="nav-social-btn nav-social-ig" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a><a href="https://www.facebook.com/lc.ind.50" class="nav-social-btn nav-social-fb" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a><a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="nav-social-btn nav-social-li" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="job-apply-section">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="job-apply-intro">
+            <div class="section-tag">Grow Your Career</div>
+            <h1>Build Your Future With <span class="gradient-text">Life Changers Ind</span></h1>
+            <p>At Life Changers Ind, we believe in talent, continuous learning, and innovation. Join a passionate team building world-class software, websites, and AI solutions.</p>
+            <p>Submit your application details below, and our HR recruitment team will review your profile and get in touch with you.</p>
+            <div class="job-apply-points">
+              <div class="job-apply-point"><div class="job-apply-point-icon"><i class="fas fa-location-dot"></i></div><div><strong>Office Address</strong><a href="https://maps.google.com/?q=Life+Changers+Ind+5%2F106A+JJ+Nagar+Reddiarpatti+Tirunelveli+Tamil+Nadu+627007" target="_blank" rel="noopener">5/106A, JJ Nagar, Reddiarpatti, Tirunelveli, Tamil Nadu 627007</a></div></div>
+              <div class="job-apply-point"><div class="job-apply-point-icon"><i class="fas fa-envelope"></i></div><div><strong>Official Careers Email</strong><a href="mailto:info@lifechangersind.com">info@lifechangersind.com</a></div></div>
+              <div class="job-apply-point"><div class="job-apply-point-icon"><i class="fa-solid fa-phone"></i></div><div><strong>HR Contact</strong><a href="tel:+919486042369">+91 94860 42369</a></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <section class="job-apply-card" aria-labelledby="job-apply-title">
+            <div class="section-tag">Join Our Team</div>
+            <h2 id="job-apply-title">Job Application Form</h2>
+            <p class="lead">Share your details and we will review your application shortly.</p>
+            <form id="jobApplyForm">
+              <div class="row g-3">
+                <div class="col-md-6"><label class="form-label" for="ap-first-name">First Name *</label><input class="form-control" id="ap-first-name" type="text" placeholder="First name" required></div>
+                <div class="col-md-6"><label class="form-label" for="ap-last-name">Last Name *</label><input class="form-control" id="ap-last-name" type="text" placeholder="Last name" required></div>
+                <div class="col-md-6"><label class="form-label" for="ap-email">Your Email ID *</label><input class="form-control" id="ap-email" type="email" placeholder="you@email.com" required></div>
+                <div class="col-md-6"><label class="form-label" for="ap-phone">Contact Number *</label><input class="form-control" id="ap-phone" type="tel" placeholder="10 digit mobile number" inputmode="numeric" maxlength="10" required></div>
+                <div class="col-md-6"><label class="form-label" for="ap-dob">Date of Birth (DOB) *</label><input class="form-control" id="ap-dob" type="date" required></div>
+                <div class="col-md-6"><label class="form-label" for="ap-applied-as">Applied As *</label><select class="form-select" id="ap-applied-as" required><option value="" selected disabled>Select application type</option><option value="Intern">Intern</option><option>Full-Time Employee</option></select></div>
+                <div class="col-12"><label class="form-label" for="ap-address">Address *</label><textarea class="form-control" id="ap-address" placeholder="Your address" required></textarea></div>
+                <div class="col-md-6"><label class="form-label" for="ap-position">Position Applied For *</label><select class="form-select" id="ap-position" required><option value="" selected disabled>Select a position</option><option value="Software Developer">Software Developer</option><option>Designers- UI/UX/Visual/Graphic</option><option>Marketing</option><option value="Web Developer">Web Developer</option><option value="Other">Other (Type your position...)</option></select><div id="ap-custom-position-wrap" style="display: none; margin-top: 10px;"><input type="text" id="ap-custom-position" class="form-control" placeholder="Please specify your position..." autocomplete="off"></div></div>
+                <div class="col-md-6"><label class="form-label" for="ap-skills">Skills *</label><input class="form-control" id="ap-skills" type="text" placeholder="Your key skills" required></div>
+                <div class="col-md-6"><label class="form-label" for="ap-qualification">Educational Qualifications *</label><input class="form-control" id="ap-qualification" type="text" placeholder="Your qualification" required></div>
+                <div class="col-md-6"><label class="form-label" for="ap-availability">Available *</label><select class="form-select" id="ap-availability" required><option value="" selected disabled>Select availability</option><option value="Immediately">Immediately</option><option>Within 15 Days</option><option>Within 1 Month</option></select></div>
+                <div class="col-md-6"><label class="form-label" for="ap-resume">Upload Resume *</label><input class="form-control" id="ap-resume" type="file" accept=".pdf,.doc,.docx" required></div>
+                <div class="col-md-6"><label class="form-label" for="ap-photo">Upload Photo</label><input class="form-control" id="ap-photo" type="file" accept="image/*"></div>
+                <div class="col-12"><button class="job-apply-submit" type="submit" disabled>Submit Application <i class="fas fa-arrow-right ms-2"></i></button></div>
+              </div>
+            </form>
+            <p class="job-apply-note"><i class="fas fa-shield-alt me-1"></i> Your application will be submitted directly to our recruitment team.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer job-apply-footer"><div class="container"><div class="footer-bottom"><p>&copy; 2026 Life Changers Ind. All rights reserved.</p><p><a href="contact.html">Contact Us</a> | <a href="services.html">Our Services</a></p></div></div></footer>
+  <button id="backToTop" title="Back to Top" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script><script src="assets/js/main.js?v=single-cursor-15"></script>
+  <script>
+    const jobApplyForm = document.getElementById('jobApplyForm');
+    const jobPhone = document.getElementById('ap-phone');
+    const apDob = document.getElementById('ap-dob');
+    if (apDob) {
+      apDob.max = new Date().toISOString().split('T')[0];
+    }
+    const jobSubmit = jobApplyForm.querySelector('.job-apply-submit');
+    function updateSubmitState() {
+      jobSubmit.disabled = !jobApplyForm.checkValidity() || jobPhone.value.length !== 10;
+    }
+    var apPositionSelect = document.getElementById('ap-position');
+    var apCustomWrap = document.getElementById('ap-custom-position-wrap');
+    var apCustomInput = document.getElementById('ap-custom-position');
+    if (apPositionSelect && apCustomWrap) {
+      apPositionSelect.addEventListener('change', function() {
+        if (this.value === 'Other') {
+          apCustomWrap.style.display = 'block';
+          if (apCustomInput) apCustomInput.focus();
+        } else {
+          apCustomWrap.style.display = 'none';
+          if (apCustomInput) apCustomInput.value = '';
+        }
+      });
+    }
+
+    jobPhone.addEventListener('input', function () {
+      this.value = this.value.replace(/\D/g, '').slice(0, 10);
+      updateSubmitState();
+    });
+    jobApplyForm.addEventListener('input', updateSubmitState);
+    jobApplyForm.addEventListener('change', updateSubmitState);
+    updateSubmitState();
+    jobApplyForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (!jobApplyForm.checkValidity() || jobPhone.value.length !== 10) { jobApplyForm.reportValidity(); return; }
+      var dobVal = apDob ? apDob.value : '';
+      var posVal = document.getElementById('ap-position').value;
+      if (posVal === 'Other' && apCustomInput && apCustomInput.value.trim() !== '') {
+        posVal = 'Other: ' + apCustomInput.value.trim();
+      }
+      var formData = new FormData();
+      formData.append('payload', JSON.stringify({
+        type: 'job',
+        fields: {
+          name: document.getElementById('ap-first-name').value.trim() + ' ' + document.getElementById('ap-last-name').value.trim(),
+          dob: dobVal,
+          email: document.getElementById('ap-email').value.trim(),
+          phone: jobPhone.value,
+          address: document.getElementById('ap-address').value.trim(),
+          position: posVal,
+          skills: document.getElementById('ap-skills').value.trim(),
+          qualification: document.getElementById('ap-qualification').value.trim(),
+          availability: document.getElementById('ap-availability').value,
+          applied_as: document.getElementById('ap-applied-as').value
+        }
+      }));
+      if (document.getElementById('ap-resume').files[0]) {
+        formData.append('resume', document.getElementById('ap-resume').files[0]);
+      }
+      if (document.getElementById('ap-photo').files[0]) {
+        formData.append('photo', document.getElementById('ap-photo').files[0]);
+      }
+      jobSubmit.disabled = true;
+      jobSubmit.innerHTML = 'Submitting... <i class="fas fa-spinner fa-spin ms-2"></i>';
+      fetch('submit-form.php', { method: 'POST', body: formData })
+        .then(function(res) {
+          if (!res.ok) throw new Error('Submission failed');
+          return res.json();
+        })
+        .then(function(data) {
+          if (!data || data.ok !== true) throw new Error(data && data.error ? data.error : 'Submission failed');
+          alert('Application submitted successfully! Our recruitment team will review your application and get in touch with you shortly.');
+          jobApplyForm.reset();
+          jobApplyForm.querySelectorAll('input:not([type="submit"]):not([type="button"]), textarea').forEach(function(field) { field.value = ''; });
+          jobApplyForm.querySelectorAll('select').forEach(function(field) { field.selectedIndex = 0; });
+          if (apCustomWrap) apCustomWrap.style.display = 'none';
+          updateSubmitState();
+        })
+        .catch(function(err) {
+          alert(err.message || 'Unable to submit application. Please check your attached files or try again.');
+        })
+        .finally(function() {
+          jobSubmit.innerHTML = 'Submit Application <i class="fas fa-arrow-right ms-2"></i>';
+          updateSubmitState();
+        });
+    });
+  </script>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>

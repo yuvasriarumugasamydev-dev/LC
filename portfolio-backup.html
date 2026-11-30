@@ -1,0 +1,859 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>if(/\.(html|php)$/i.test(location.pathname)){history.replaceState(null,'',(location.pathname.replace(/\.(html|php)$/i,'').replace(/\/index$/i,'')||'/')+location.search+location.hash);}</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Life Changers Ind</title>
+  <meta name="description" content="Explore Life Changers Ind's project portfolio - web apps, mobile apps, e-commerce, and digital solutions delivered for clients across India.">
+  <link rel="icon" href="assets/logo/image-mark-transparent.png?v=logo-favicon-2" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css?v=christmas-active-hat-drop-1" rel="stylesheet">
+  <style>
+    .project-logo-tile {
+      display: grid;
+      place-items: center;
+      min-height: 170px;
+      padding: 24px;
+      background: #fff;
+      border: 1px solid rgba(84, 103, 181, .16);
+      border-radius: 18px;
+      box-shadow: 0 10px 28px rgba(15, 22, 56, .06);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .project-logo-tile:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(15, 22, 56, .13); }
+    .project-logo-tile img { display: block; width: 100%; height: 110px; object-fit: contain; }
+    .portfolio-showcase { background: #fff; }
+    .showcase-card { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 48px; align-items: center; padding: 28px; margin-bottom: 34px; border-radius: 24px; background: #fff; box-shadow: 0 14px 42px rgba(15, 22, 56, .08); }
+    .showcase-card:nth-child(even) .showcase-visual { order: 2; }
+    .showcase-visual { padding: 18px; background: #f7f9ff; border-radius: 18px; }
+    .showcase-visual img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; border-radius: 10px; }
+    .showcase-title-row { display: flex; align-items: center; gap: 16px; margin: 0 0 20px; }
+    .showcase-title-logo { width: 68px; height: 68px; min-width: 68px; object-fit: contain; padding: 0; border-radius: 0; background: transparent; border: none; box-shadow: none; }
+    .showcase-content h2 { position: relative; display: inline-block; margin: 0; padding-bottom: 10px; font-size: clamp(1.5rem, 2.6vw, 2.3rem); font-weight: 850; line-height: 1.18; letter-spacing: -.035em; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .showcase-content h2::after { content: ""; position: absolute; bottom: 0; left: 0; width: 56px; height: 4px; border-radius: 10px; background: var(--gradient-primary); }
+    .showcase-content p { color: #4a5578; font-size: 1.03rem; line-height: 1.7; }
+    .showcase-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+    .showcase-tags span { padding: 6px 13px; border-radius: 50px; color: #fff; background: var(--gradient-primary); font-size: .78rem; font-weight: 700; }
+    .showcase-features { margin: 18px 0 24px; padding-left: 20px; color: #4a5578; line-height: 1.8; }
+    .showcase-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .showcase-link { display: inline-flex; align-items: center; gap: 10px; padding: 13px 24px; border-radius: 12px; background: var(--gradient-primary); color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 4px 20px rgba(59, 76, 138, .45); }
+    .showcase-link:hover { color: #fff; transform: translateY(-2px); }
+    .showcase-enquire-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      background: linear-gradient(#ffffff, #ffffff) padding-box,
+                  linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%) border-box;
+      border: 1.5px solid transparent;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 4px 14px rgba(59, 76, 138, 0.08);
+    }
+    .showcase-enquire-btn,
+    .showcase-enquire-btn span,
+    .showcase-enquire-btn i {
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: #FF5062;
+    }
+    .showcase-enquire-btn i {
+      display: inline-block;
+      transition: transform 0.25s ease;
+    }
+    .showcase-enquire-btn:hover {
+      background: linear-gradient(#ffffff, #ffffff) padding-box,
+                  linear-gradient(135deg, #273C82 0%, #FF334B 100%) border-box;
+      border: 2px solid transparent;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255, 80, 98, 0.26), 0 2px 10px rgba(59, 76, 138, 0.16);
+    }
+    .showcase-enquire-btn:hover,
+    .showcase-enquire-btn:hover span,
+    .showcase-enquire-btn:hover i {
+      background: linear-gradient(135deg, #273C82 0%, #FF263F 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .showcase-enquire-btn {
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .showcase-enquire-btn:hover i {
+      transform: translateX(3px) translateY(-1px);
+    }
+    /* ENQUIRE POPUP MODAL STYLES */
+    .enquire-modal-backdrop {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(15, 22, 56, 0.65);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .enquire-modal-backdrop.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .enquire-modal-dialog {
+      background: #ffffff;
+      width: 100%;
+      max-width: 620px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: 24px;
+      box-shadow: 0 25px 70px rgba(10, 16, 48, 0.35);
+      border: 1px solid rgba(59, 76, 138, 0.14);
+      overflow: hidden;
+      transform: scale(0.92) translateY(20px);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .enquire-modal-backdrop.active .enquire-modal-dialog {
+      transform: scale(1) translateY(0);
+    }
+    .enquire-modal-header {
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid #edf0f8;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      background: #fafbff;
+      flex-shrink: 0;
+    }
+    .enquire-modal-title-wrap h3 {
+      margin: 0 0 4px 0;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0f1638;
+    }
+    .enquire-modal-title-wrap p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #637092;
+    }
+    .enquire-modal-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, rgba(59, 76, 138, 0.1), rgba(255, 80, 98, 0.12));
+      color: #ff5062;
+      border: 1px solid rgba(255, 80, 98, 0.2);
+      margin-bottom: 6px;
+    }
+    .enquire-modal-close {
+      background: #edf1fb;
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      color: #556085;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+    .enquire-modal-close:hover {
+      background: #ff5062;
+      color: #fff;
+      transform: rotate(90deg);
+    }
+    .enquire-modal-body {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+    }
+    .enquire-form-group {
+      margin-bottom: 16px;
+    }
+    .enquire-form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #273456;
+      margin-bottom: 6px;
+    }
+    .enquire-form-label span.req {
+      color: #ff5062;
+    }
+    .enquire-form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #dfe5f2;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      color: #0f1638;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      box-sizing: border-box;
+      font-family: inherit;
+      background-color: #ffffff;
+    }
+    .enquire-form-control:focus {
+      border-color: #3b4c8a;
+      box-shadow: 0 0 0 3px rgba(59, 76, 138, 0.12);
+    }
+    select.enquire-form-control {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%233B4C8A' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 38px;
+      cursor: pointer;
+    }
+    .enquire-submit-btn {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      color: #ffffff;
+      border: none;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 22px rgba(59, 76, 138, 0.28);
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+    .enquire-submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(255, 80, 98, 0.35);
+    }
+    .enquire-submit-btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .enquire-success-msg {
+      display: none;
+      text-align: center;
+      padding: 24px 10px;
+    }
+    .enquire-success-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(37, 211, 102, 0.12);
+      color: #25D366;
+      font-size: 2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .ai-chat-toggle { position: fixed; right: 28px; bottom: 28px; z-index: 1050; width: 58px; height: 58px; border: 0; border-radius: 18px; color: #fff; background: var(--gradient-primary); box-shadow: 0 10px 28px rgba(59, 76, 138, .38); font-size: 1.35rem; transition: transform .2s ease; }
+    .ai-chat-toggle:hover { transform: translateY(-3px); }
+    .ai-chat-panel { position: fixed; right: 28px; bottom: 98px; z-index: 1050; display: none; width: min(360px, calc(100vw - 32px)); overflow: hidden; border: 1px solid rgba(84, 103, 181, .16); border-radius: 20px; background: #fff; box-shadow: 0 20px 52px rgba(15, 22, 56, .22); }
+    .ai-chat-panel.open { display: block; animation: chatIn .22s ease-out; }
+    .ai-chat-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px; color: #fff; background: var(--gradient-primary); }
+    .ai-chat-panel { width: min(390px, calc(100vw - 32px)); }
+    .ai-chat-messages { display: flex; flex-direction: column; gap: 11px; height: 340px; padding: 16px; overflow-y: auto; background: #f8faff; }
+    .ai-message { max-width: 90%; padding: 11px 14px; border-radius: 14px; color: #34415f; background: #fff; box-shadow: 0 3px 10px rgba(15, 22, 56, .06); font-size: .88rem; line-height: 1.5; }
+    .ai-message strong { color: #0f1638; }
+    .ai-message a { color: #1767e8; font-weight: 700; text-decoration: underline; display: inline-block; margin-top: 4px; }
+    .ai-message a:hover { color: #ff5062; }
+    .ai-message.user { align-self: flex-end; color: #fff; background: var(--gradient-primary); }
+    .ai-message.user strong { color: #fff; }
+    .ai-chat-form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid #edf0f8; }.ai-chat-form input { min-width: 0; flex: 1; padding: 10px 12px; border: 1px solid #dfe4f2; border-radius: 10px; outline: 0; font-size: .88rem; }.ai-chat-form input:focus { border-color: #3B4C8A; }.ai-chat-send { width: 40px; border: 0; border-radius: 10px; color: #fff; background: var(--gradient-primary); }
+    @keyframes chatIn { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+    @media (max-width: 767.98px) { .showcase-card { grid-template-columns: 1fr; gap: 26px; padding: 18px; } .showcase-card:nth-child(even) .showcase-visual { order: initial; } }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body><div id="scrollProgressBar"></div>
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="nav-logo" href="index.html"><img src="assets/logo/image-mark-transparent.png" alt="Logo"><div><div class="nav-logo-name">Life Changers Ind</div><div class="nav-logo-tag">Enlightenment to the Future</div></div></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Our Products</a></li>
+        <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions-group d-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <a href="https://wa.me/919486042369" class="nav-social-btn nav-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/lifechangersind/" class="nav-social-btn nav-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/lc.ind.50" class="nav-social-btn nav-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="nav-social-btn nav-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="portfolio-page-hero" data-star-burst>
+  <div class="container content text-center">
+    <h1>Our <span class="gradient-text">Portfolio</span></h1>
+    <div class="hero-tagline">Crafting Digital Excellence Across Web, App &amp; Cloud</div>
+    <div class="breadcrumb-lc mt-2"><a href="index.html">Home</a><span>/</span><span style="color:#FF7B89">Portfolio</span></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO GRID -->
+<section class="portfolio-section section-padding">
+  <div class="container">
+    <!-- Project logos: project content will be added later. -->
+    <div class="row g-4 mb-5 project-logo-grid">
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/1.png" alt="Project logo 1"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/2.png" alt="Project logo 2"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/3.png" alt="Project logo 3"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/4.png" alt="Project logo 4"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/5.png" alt="Project logo 5"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/6.png" alt="Project logo 6"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/7.png" alt="Project logo 7"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/9.png" alt="Project logo 9"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/10.png" alt="Project logo 10"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/11.png" alt="Project logo 11"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/12.png" alt="Project logo 12"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/13.png" alt="Project logo 13"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/14.png" alt="Project logo 14"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="project-logo-tile"><img src="Logos/58.png" alt="Project logo 58"></div></div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-graduation-cap" style="color:rgba(84,103,181,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">Live Demo <i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Education</span>
+            <h4>LC Academy Learning Portal</h4>
+            <p>A full-featured e-learning platform with course management, video streaming, and student progress tracking.</p>
+            <div class="tech-tags"><span class="tech-tag">React.js</span><span class="tech-tag">Node.js</span><span class="tech-tag">MongoDB</span><span class="tech-tag">AWS</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-1">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-shopping-bag" style="color:rgba(45,212,229,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">Live Demo <i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">E-commerce</span>
+            <h4>FreshMart Online Store</h4>
+            <p>Multi-vendor grocery e-commerce platform with real-time inventory, payment integration, and delivery tracking.</p>
+            <div class="tech-tags"><span class="tech-tag">WooCommerce</span><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">Razorpay</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-2">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-mobile-alt" style="color:rgba(192,108,247,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">Play Store <i class="fab fa-google-play"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Mobile App</span>
+            <h4>AgroConnect Farmer App</h4>
+            <p>Mobile platform connecting farmers directly to buyers, featuring real-time crop pricing, weather updates, and market trends.</p>
+            <div class="tech-tags"><span class="tech-tag">Flutter</span><span class="tech-tag">Firebase</span><span class="tech-tag">Google Maps</span><span class="tech-tag">Node.js</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Project 4 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-hospital" style="color:rgba(58,224,143,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">Live Demo <i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Healthcare</span>
+            <h4>MediCare Clinic Management</h4>
+            <p>Complete hospital management system with appointment booking, patient records, billing, and analytics dashboard.</p>
+            <div class="tech-tags"><span class="tech-tag">React.js</span><span class="tech-tag">Express.js</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Chart.js</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Project 5 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-1">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-utensils" style="color:rgba(255,183,3,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">Live Demo <i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Food & Beverage</span>
+            <h4>QuickBite Restaurant App</h4>
+            <p>Food delivery and table reservation app with live order tracking, menu management, and loyalty rewards system.</p>
+            <div class="tech-tags"><span class="tech-tag">React Native</span><span class="tech-tag">Node.js</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Stripe</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Project 6 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-2">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-paint-brush" style="color:rgba(255,107,107,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">View Design <i class="fab fa-figma"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">UI/UX Design</span>
+            <h4>FinTrack Fintech Dashboard</h4>
+            <p>Premium UI/UX design for a personal finance tracking application with dark mode, charts, and smart insights interface.</p>
+            <div class="tech-tags"><span class="tech-tag">Figma</span><span class="tech-tag">Adobe XD</span><span class="tech-tag">Prototyping</span><span class="tech-tag">Design System</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Project 7 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-building" style="color:rgba(84,103,181,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">Live Demo <i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Real Estate</span>
+            <h4>HomeFind Property Portal</h4>
+            <p>Real estate listing platform with advanced search filters, virtual tour embedding, and direct agent contact features.</p>
+            <div class="tech-tags"><span class="tech-tag">React.js</span><span class="tech-tag">Node.js</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Google Maps</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Project 8 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-1">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-chart-bar" style="color:rgba(255,216,74,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">Live Demo <i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Analytics</span>
+            <h4>BizInsight Analytics Platform</h4>
+            <p>Business intelligence SaaS with real-time data visualization, custom reporting, and team collaboration tools.</p>
+            <div class="tech-tags"><span class="tech-tag">React.js</span><span class="tech-tag">D3.js</span><span class="tech-tag">Node.js</span><span class="tech-tag">Redis</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Project 9 -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-2">
+        <div class="project-card h-100">
+          <div class="project-img">
+            <div class="proj-placeholder"><i class="fas fa-globe" style="color:rgba(27,223,255,0.6);"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="btn-lc btn-primary-lc btn-sm-lc">Live Demo <i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-lc btn-outline-lc btn-sm-lc">Details <i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Corporate Website</span>
+            <h4>TechCorp Enterprise Website</h4>
+            <p>Premium corporate website with multi-language support, CMS integration, and advanced contact management system.</p>
+            <div class="tech-tags"><span class="tech-tag">WordPress</span><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">Elementor</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5 animate-on-scroll">
+      <p style="color:var(--clr-grey);margin-bottom:24px;">These are sample project showcases. Contact us to discuss your specific project needs.</p>
+      <a href="contact.html" class="btn-lc btn-primary-lc">Start Your Project <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT SHOWCASE -->
+<section class="portfolio-showcase section-padding">
+  <div class="container">
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://lcacademy.in/" target="_blank" rel="noopener" aria-label="Open LC Academy"><img src="log/portfolio1.png" alt="LC Academy project preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/1.png" alt="LC Academy Logo" class="showcase-title-logo"><h2>LC Academy Learning Platform</h2></div><div class="showcase-tags"><span>Education</span><span>AI Learning</span><span>Courses</span><span style="background:linear-gradient(135deg,#8B5CF6,#6D28D9);"><i class="fas fa-robot me-1"></i> 24/7 AI Tutor</span></div><p>An engaging AI-driven learning platform that brings courses, career paths, quizzes, and personal AI-assisted learning together &mdash; learn anything at your own pace with smart AI tutors.</p><ul class="showcase-features"><li>Interactive courses, quizzes &amp; curated career learning paths</li><li>AI-powered self learning &amp; intelligent question generator</li><li>24/7 personal AI study assistant &amp; interactive student dashboard</li><li>Responsive, modern interface for seamless learning on any device</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://lcacademy.in/" target="_blank" rel="noopener">Explore Academy <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="LC Academy Learning Platform"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://createfreeresume.in/" target="_blank" rel="noopener" aria-label="Open Create Free Resume"><img src="log/portfolio2.png" alt="Portfolio project two preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/14.png" alt="Create Free Resume Logo" class="showcase-title-logo"><h2>Create Free Resume</h2></div><div class="showcase-tags"><span>Resume Builder</span><span>AI Powered</span><span>Career Tool</span><span style="background:linear-gradient(135deg,#10B981,#059669);"><i class="fas fa-gift me-1"></i> 100% Free</span></div><p>A simple, professional resume builder that helps job seekers create polished, ATS-friendly resumes quickly and confidently.</p><ul class="showcase-features"><li>Create professional resumes with ease</li><li>AI-powered writing assistance &amp; smart suggestions</li><li>Download ready-to-use resume formats instantly</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://createfreeresume.in/" target="_blank" rel="noopener">Build Resume Free <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="Create Free Resume"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://juicyapp.in/" target="_blank" rel="noopener" aria-label="Open Juicy App"><img src="Logos/juicy.png" alt="Juicy Messaging Platform preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/image.png" alt="Juicy Logo" class="showcase-title-logo"><h2>Juicy Messaging Platform</h2></div><div class="showcase-tags"><span>Messaging</span><span>Voice Call</span><span>Video Call</span><span style="background:linear-gradient(135deg,#00C4FF,#0077B6);"><i class="fas fa-comments me-1"></i> Real-time Chat</span></div><p>A simple, WhatsApp-style communication platform that keeps people connected through instant messages, chats, voice calls, and video calls.</p><ul class="showcase-features"><li>Instant one-to-one chat and group messaging</li><li>Crystal-clear, reliable voice calling</li><li>Face-to-face HD video calls from any device</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://juicyapp.in/" target="_blank" rel="noopener">Open Juicy App <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="Juicy Messaging Platform"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://www.asvpay.com/" target="_blank" rel="noopener" aria-label="Open ASV Pay"><img src="log/portfolio3.png" alt="Portfolio project three preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/10.png" alt="Smart Billing Logo" class="showcase-title-logo"><h2>Smart Billing Software</h2></div><div class="showcase-tags"><span>Billing</span><span>Invoices</span><span>Business Management</span><span style="background:linear-gradient(135deg,#10B981,#059669);font-weight:800;"><i class="fas fa-tag me-1"></i> 1-Year Plan for &#8377;499</span></div><p>A reliable billing platform that helps businesses create accurate invoices, manage payments, and keep their day-to-day accounts organized &mdash; with full 1-year packages starting at just &#8377;499.</p><ul class="showcase-features"><li>Get complete 1-Year Billing Software package for just &#8377;499</li><li>Create professional GST-compliant invoices in seconds</li><li>Track payments, expenses, and billing records in real-time</li><li>Manage customers and business transactions easily</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://www.asvpay.com/" target="_blank" rel="noopener">Try Billing Software <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="Smart Billing Software"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://goye.in/whatsapp-bulk-message-sender" target="_blank" rel="noopener" aria-label="Open Goye WhatsApp bulk message sender"><img src="log/portfolio4.png" alt="Portfolio project four preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/image copy.png" alt="WhatsApp Bulk Sender Logo" class="showcase-title-logo"><h2>WhatsApp Bulk Message Sender</h2></div><div class="showcase-tags"><span>Bulk Messaging</span><span>Web Scraping</span><span>Group Scraping</span><span style="background:linear-gradient(135deg,#10B981,#059669);font-weight:800;"><i class="fas fa-tag me-1"></i> Plans Starting at &#8377;49</span></div><p>A powerful WhatsApp marketing platform to reach customers efficiently with bulk campaigns, contact discovery, and scheduled messages &mdash; with affordable plans starting from just &#8377;49.</p><ul class="showcase-features"><li>Budget-friendly starter plans starting at just &#8377;49 (packages from &#8377;49 - &#8377;79)</li><li>Send personalised WhatsApp bulk messages at scale</li><li>Extract customer contact data through web and group scraping</li><li>Schedule messages, track delivery, and manage campaigns with ease</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://goye.in/whatsapp-bulk-message-sender" target="_blank" rel="noopener">Explore Bulk Sender <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="WhatsApp Bulk Message Sender"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section section-padding">
+  <div class="container content text-center">
+    <h2 class="section-title" style="color:#fff;">Have a Project in Mind?</h2>
+    <p style="color:rgba(255,255,255,0.8);font-size:1.1rem;max-width:520px;margin:0 auto 36px;line-height:1.8;">Let's turn your idea into a powerful digital product. Get in touch and let's make it happen!</p>
+    <a href="contact.html" class="btn-lc" style="background:#fff;color:var(--clr-navy);font-weight:700;border-radius:100px;padding:14px 36px;">Let's Talk <i class="fas fa-arrow-right"></i></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4"><a class="nav-logo mb-4 d-inline-flex" href="index.html"><img src="assets/logo/image-mark-transparent.png" alt="Logo"><div class="ms-2"><div class="nav-logo-name">Life Changers Ind</div><div class="nav-logo-tag">Enlightenment to the Future</div></div></a><p class="footer-desc">A premier IT & Software Development Company delivering innovative digital solutions from Tirunelveli, Tamil Nadu.</p><div class="footer-social"><a href="https://wa.me/919486042369" class="footer-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a><a href="https://www.instagram.com/lifechangersind/" class="footer-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a><a href="https://www.facebook.com/lc.ind.50" class="footer-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a><a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="footer-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a></div></div>
+      <div class="col-sm-6 col-lg-2"><h6 class="footer-heading">Company</h6><ul class="footer-links"><li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li><li><a href="products.html"><i class="fas fa-chevron-right"></i> Our Products</a></li><li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li><li><a href="team.html"><i class="fas fa-chevron-right"></i> Our Team</a></li><li><a href="careers.html"><i class="fas fa-chevron-right"></i> Careers</a></li><li><a href="internship.html"><i class="fas fa-chevron-right"></i> Internship</a></li></ul></div>
+      <div class="col-sm-6 col-lg-2"><h6 class="footer-heading">Services</h6><ul class="footer-links"><li><a href="graphics-design.html"><i class="fas fa-chevron-right"></i> Graphics Design</a></li><li><a href="digital-marketing.html"><i class="fas fa-chevron-right"></i> Digital Marketing</a></li><li><a href="web-development.html"><i class="fas fa-chevron-right"></i> Web Development</a></li><li><a href="software-development.html"><i class="fas fa-chevron-right"></i> Software Development</a></li><li><a href="app-development.html"><i class="fas fa-chevron-right"></i> App Development</a></li><li><a href="ai-solutions.html"><i class="fas fa-chevron-right"></i> AI Solutions</a></li></ul></div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact Info</h6>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span><a href="https://maps.google.com/?q=Life+Changers+Ind+5%2F106A+JJ+Nagar+Reddiarpatti+Tirunelveli+Tamil+Nadu+627007" target="_blank" rel="noopener">5/106A, JJ Nagar, Reddiarpatti, Tirunelveli, TN 627007</a></span></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span><a href="tel:+919486042369">+91 94860 42369</a> | <a href="tel:+919943042369">+91 99430 42369</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@lifechangersind.com">info@lifechangersind.com</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon &ndash; Sat: 24 Hours</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Life Changers Ind. All rights reserved.</p></div>
+  </div>
+</footer>
+<button class="ai-chat-toggle" id="aiChatToggle" type="button" aria-label="Open AI chat assistant" aria-expanded="false"><i class="fas fa-robot"></i></button>
+<section class="ai-chat-panel" id="aiChatPanel" aria-label="LC AI chat assistant">
+  <div class="ai-chat-head"><div><strong>LC AI Assistant</strong><small>Online Ã‚Â· Ready to help</small></div><button class="ai-chat-close" id="aiChatClose" type="button" aria-label="Close chat"><i class="fas fa-xmark"></i></button></div>
+  <div class="ai-chat-messages" id="aiChatMessages"><div class="ai-message">Hi! IÃ¢â‚¬â„¢m the Life Changers Ind assistant. Ask me about our services, projects, or how to get started.</div></div>
+  <form class="ai-chat-form" id="aiChatForm"><input id="aiChatInput" type="text" placeholder="Type your message..." autocomplete="off" aria-label="Chat message"><button class="ai-chat-send" type="submit" aria-label="Send message"><i class="fas fa-paper-plane"></i></button></form>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js?v=single-cursor-15"></script>
+<script>
+  (function () {
+    var toggle = document.getElementById('aiChatToggle'), panel = document.getElementById('aiChatPanel'), close = document.getElementById('aiChatClose'), form = document.getElementById('aiChatForm'), input = document.getElementById('aiChatInput'), messages = document.getElementById('aiChatMessages');
+    function setOpen(open) { panel.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open); if (open) input.focus(); }
+    function reply(text) { if (window.getLCChatReply) return window.getLCChatReply(text); var lower = text.toLowerCase(); if (lower.includes('service')) return 'We provide web development, mobile apps, software, AI solutions, digital marketing, and graphic design.'; if (lower.includes('portfolio') || lower.includes('project')) return 'You can explore our featured projects on this page. Select View Project to see each product live.'; if (lower.includes('contact') || lower.includes('price') || lower.includes('quote')) return 'Our team would be happy to discuss your requirement. Please visit the Contact page or message us on WhatsApp for a quote.'; return 'Thanks for your message! Our team can help with your digital project. Ask about our services, portfolio, or how to contact us.'; }
+    function add(text, user) { var message = document.createElement('div'); message.className = 'ai-message' + (user ? ' user' : ''); if (user) { message.textContent = text; } else { message.innerHTML = text; } messages.appendChild(message); messages.scrollTop = messages.scrollHeight; }
+    toggle.addEventListener('click', function () { setOpen(!panel.classList.contains('open')); }); close.addEventListener('click', function () { setOpen(false); }); form.addEventListener('submit', function (event) { event.preventDefault(); var text = input.value.trim(); if (!text) return; add(text, true); input.value = ''; window.setTimeout(function () { add(reply(text), false); }, 350); });
+  }());
+</script>
+<script src="assets/js/star-burst.js"></script>
+<!-- ENQUIRE POPUP MODAL -->
+<div class="enquire-modal-backdrop" id="enquireModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="enquire-modal-dialog">
+    <div class="enquire-modal-header">
+      <div class="enquire-modal-title-wrap">
+        <span class="enquire-modal-badge" id="modalProductBadge"><i class="fas fa-cube me-1"></i> <span id="modalBadgeText">Product Enquiry</span></span>
+        <h3 id="modalProductTitle">How Can We <span class="gradient-text">Help You?</span></h3>
+        <p>Fill out the form below and we'll get back to you within 24 hours with a personalized response.</p>
+      </div>
+      <button type="button" class="enquire-modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="enquire-modal-body">
+      <form id="enquireModalForm">
+        <div class="row g-3">
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalName">Your Name <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalName" name="name" placeholder="Full name" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalEmail">Email Address <span class="req">*</span></label>
+            <input type="email" class="enquire-form-control" id="modalEmail" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalPhone">Phone Number</label>
+            <input type="tel" class="enquire-form-control" id="modalPhone" name="phone" placeholder="10 digit phone number" inputmode="numeric" maxlength="10" pattern="[0-9]{10}">
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalService">Service Interested In</label>
+            <select class="enquire-form-control" id="modalService" name="service" required>
+              <option value="" disabled>Select a service</option>
+              <optgroup label="Our Products">
+                <option value="LC Academy Learning Platform">LC Academy Learning Platform</option>
+                <option value="Create Free Resume">Create Free Resume</option>
+                <option value="Juicy Messaging Platform">Juicy Messaging Platform</option>
+                <option value="Smart Billing Software">Smart Billing Software</option>
+                <option value="WhatsApp Bulk Message Sender">WhatsApp Bulk Message Sender</option>
+              </optgroup>
+              <optgroup label="Our Services">
+                <option value="Graphics Design">Graphics Design</option>
+                <option value="Digital Marketing">Digital Marketing</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Software Development">Software Development</option>
+                <option value="App Development">App Development</option>
+                <option value="AI Solutions">AI Solutions</option>
+                <option value="Internship Inquiry">Internship Inquiry</option>
+                <option value="Career / Job Application">Career / Job Application</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Other">Other (Type your service...)</option>
+              </optgroup>
+            </select>
+            <div id="modalCustomServiceWrap" style="display: none; margin-top: 10px;">
+              <input type="text" class="enquire-form-control" id="modalCustomService" name="custom_service" placeholder="Please specify your service..." autocomplete="off">
+            </div>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalSubject">Subject <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalSubject" name="subject" placeholder="Brief subject of your inquiry" required>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalMessage">Message <span class="req">*</span></label>
+            <textarea class="enquire-form-control" id="modalMessage" name="message" rows="4" placeholder="Tell us about your project, requirements, timeline, and budget (if applicable)..." required></textarea>
+          </div>
+          <div class="col-12">
+            <div id="modalFormError" class="alert alert-danger py-2 px-3 small d-none mb-0" role="alert"></div>
+          </div>
+          <div class="col-12 mt-2">
+            <button type="submit" class="enquire-submit-btn" id="modalSubmitBtn">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </form>
+      <div class="enquire-success-msg" id="modalSuccessMsg">
+        <div class="enquire-success-icon"><i class="fas fa-check"></i></div>
+        <h4 style="font-weight:800; color:#0f1638; margin-bottom:8px;">Thank You!</h4>
+        <p style="color:#637092; font-size:0.95rem; margin-bottom:20px;">Your enquiry has been received. Our team will contact you within 24 hours regarding <strong id="modalSuccessProductName" style="color:#3B4C8A;"></strong>.</p>
+        <button type="button" class="btn-lc btn-primary-lc" id="modalDoneBtn" style="padding:10px 24px;">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const modal = document.getElementById('enquireModal');
+    const closeBtn = document.getElementById('modalCloseBtn');
+    const doneBtn = document.getElementById('modalDoneBtn');
+    const form = document.getElementById('enquireModalForm');
+    const successMsg = document.getElementById('modalSuccessMsg');
+    const modalBadgeText = document.getElementById('modalBadgeText');
+    const modalService = document.getElementById('modalService');
+    const modalCustomServiceWrap = document.getElementById('modalCustomServiceWrap');
+    const modalCustomService = document.getElementById('modalCustomService');
+    const modalSubject = document.getElementById('modalSubject');
+    const modalSuccessProductName = document.getElementById('modalSuccessProductName');
+    const modalFormError = document.getElementById('modalFormError');
+    const modalSubmitBtn = document.getElementById('modalSubmitBtn');
+
+    if (modalService && modalCustomServiceWrap) {
+      modalService.addEventListener('change', function() {
+        if (this.value === 'Other') {
+          modalCustomServiceWrap.style.display = 'block';
+          if (modalCustomService) modalCustomService.focus();
+        } else {
+          modalCustomServiceWrap.style.display = 'none';
+          if (modalCustomService) modalCustomService.value = '';
+        }
+      });
+    }
+
+    function openModal(productName) {
+      if (!modal) return;
+      const prod = productName || 'Software Solution';
+      if (modalBadgeText) modalBadgeText.textContent = prod;
+      if (modalSuccessProductName) modalSuccessProductName.textContent = prod;
+
+      // Auto-fill and select the Service Interested In dropdown
+      if (modalService) {
+        let matched = false;
+        for (let i = 0; i < modalService.options.length; i++) {
+          if (modalService.options[i].value.trim().toLowerCase() === prod.trim().toLowerCase()) {
+            modalService.selectedIndex = i;
+            matched = true;
+            break;
+          }
+        }
+        if (!matched) {
+          const newOpt = document.createElement('option');
+          newOpt.value = prod;
+          newOpt.textContent = prod;
+          newOpt.selected = true;
+          modalService.appendChild(newOpt);
+        }
+      }
+
+      // Auto-fill Subject field
+      if (modalSubject) {
+        modalSubject.value = 'Enquiry regarding ' + prod;
+      }
+
+      if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+      if (modalCustomService) modalCustomService.value = '';
+
+      form.style.display = 'block';
+      successMsg.style.display = 'none';
+      modalFormError.classList.add('d-none');
+      modalSubmitBtn.disabled = false;
+      modalSubmitBtn.innerHTML = '<span>Send Message</span> <i class="fas fa-paper-plane"></i>';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => {
+        const nameInput = document.getElementById('modalName');
+        if (nameInput) nameInput.focus();
+      }, 100);
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        form.reset();
+        if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+        if (modalCustomService) modalCustomService.value = '';
+        form.style.display = 'block';
+        successMsg.style.display = 'none';
+        modalFormError.classList.add('d-none');
+      }, 300);
+    }
+
+    document.querySelectorAll('.showcase-enquire-btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const product = this.getAttribute('data-product') || 'Software Solution';
+        openModal(product);
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (doneBtn) doneBtn.addEventListener('click', closeModal);
+
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+        closeModal();
+      }
+    });
+
+    if (form) {
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        modalFormError.classList.add('d-none');
+        modalFormError.textContent = '';
+
+        const name = (document.getElementById('modalName').value || '').trim();
+        const email = (document.getElementById('modalEmail').value || '').trim();
+        const phone = (document.getElementById('modalPhone').value || '').trim();
+        let service = (modalService ? modalService.value : '') || 'General Inquiry';
+        if (service === 'Other' && modalCustomService && modalCustomService.value.trim() !== '') {
+          service = 'Other: ' + modalCustomService.value.trim();
+        }
+        const subject = (modalSubject ? modalSubject.value : '').trim();
+        const message = (document.getElementById('modalMessage').value || '').trim();
+
+        if (phone && !/^[0-9]{10}$/.test(phone)) {
+          modalFormError.textContent = 'Please enter a valid 10-digit mobile number.';
+          modalFormError.classList.remove('d-none');
+          return;
+        }
+
+        modalSubmitBtn.disabled = true;
+        modalSubmitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span> Sending...';
+
+        try {
+          const res = await fetch('submit-form.php', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              type: 'contact',
+              fields: {
+                name: name,
+                email: email,
+                phone: phone,
+                service: service,
+                subject: subject,
+                message: message
+              }
+            })
+          });
+
+          const data = await res.json();
+          if (res.ok && data.ok) {
+            form.style.display = 'none';
+            successMsg.style.display = 'block';
+          } else {
+            modalFormError.textContent = data.error || 'Failed to submit enquiry. Please try again or contact us directly.';
+            modalFormError.classList.remove('d-none');
+            modalSubmitBtn.disabled = false;
+            modalSubmitBtn.innerHTML = '<span>Send Message</span> <i class="fas fa-paper-plane"></i>';
+          }
+        } catch (err) {
+          console.error(err);
+          modalFormError.textContent = 'A network error occurred. Please try again.';
+          modalFormError.classList.remove('d-none');
+          modalSubmitBtn.disabled = false;
+          modalSubmitBtn.innerHTML = '<span>Send Message</span> <i class="fas fa-paper-plane"></i>';
+        }
+      });
+    }
+  })();
+</script>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>
+

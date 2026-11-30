@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gradient Text Examples - Life Changers Ind</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+    
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(135deg, #070A1C 0%, #0E1435 50%, #161E4C 100%);
+      min-height: 100vh;
+      padding: 60px 20px;
+    }
+    
+    .gradient-text {
+      background: linear-gradient(135deg, #FF5062 0%, #FF7B89 50%, #FFA875 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+    }
+    
+    .example-card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 40px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    }
+    
+    .title {
+      color: #FFFFFF;
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    
+    .example-title {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 15px;
+    }
+    
+    .size-huge {
+      font-size: clamp(3rem, 8vw, 6rem);
+      line-height: 1.1;
+      text-align: center;
+    }
+    
+    .size-large {
+      font-size: clamp(2rem, 5vw, 4rem);
+      line-height: 1.2;
+    }
+    
+    .size-medium {
+      font-size: clamp(1.5rem, 3vw, 2.5rem);
+      line-height: 1.3;
+    }
+    
+    .size-small {
+      font-size: clamp(1rem, 2vw, 1.5rem);
+      line-height: 1.4;
+    }
+    
+    .color-info {
+      background: rgba(255, 80, 98, 0.1);
+      border: 1px solid rgba(255, 80, 98, 0.3);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    
+    .color-swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin: 10px 15px 10px 0;
+    }
+    
+    .color-box {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+    
+    .color-label {
+      color: #FFFFFF;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    
+    .color-code {
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 0.85rem;
+      font-family: 'Courier New', monospace;
+    }
+    
+    .css-code {
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 20px;
+      color: #10B981;
+      font-family: 'Courier New', monospace;
+      font-size: 0.9rem;
+      overflow-x: auto;
+    }
+    
+    .white-text {
+      color: #FFFFFF;
+    }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body>
+  <div class="container">
+    
+    <h1 class="title">
+      Life Changers <span class="gradient-text">Gradient Text</span> Examples
+    </h1>
+    
+    <!-- Example 1: Hero Size -->
+    <div class="example-card">
+      <div class="example-title">Hero / Banner Size (Huge)</div>
+      <h1 class="gradient-text size-huge">
+        We Are Life Changers
+      </h1>
+    </div>
+    
+    <!-- Example 2: Graphics Design -->
+    <div class="example-card">
+      <div class="example-title">Section Header (Large)</div>
+      <h2 class="size-large">
+        <span class="gradient-text">GRAPHICS</span> <span class="white-text">DESIGN</span>
+      </h2>
+    </div>
+    
+    <!-- Example 3: Digital Future -->
+    <div class="example-card">
+      <div class="example-title">Call to Action (Large)</div>
+      <h2 class="size-large">
+        <span class="white-text">Unlock your</span> <span class="gradient-text">Digital Future</span>
+      </h2>
+    </div>
+    
+    <!-- Example 4: Mixed Style -->
+    <div class="example-card">
+      <div class="example-title">Mixed Style Headers</div>
+      <h3 class="size-medium mb-4">
+        <span class="white-text">Empowering Your</span> <span class="gradient-text">Digital Evolution</span>
+      </h3>
+      <h3 class="size-medium mb-4">
+        <span class="white-text">Transform Your</span> <span class="gradient-text">Business</span>
+      </h3>
+      <h3 class="size-medium">
+        <span class="gradient-text">Innovation</span> <span class="white-text">Meets</span> <span class="gradient-text">Excellence</span>
+      </h3>
+    </div>
+    
+    <!-- Example 5: Small Text -->
+    <div class="example-card">
+      <div class="example-title">Subheaders & Cards (Medium/Small)</div>
+      <h4 class="size-small mb-3">
+        <span class="gradient-text">Brand Identity Design</span>
+      </h4>
+      <p style="color: rgba(255,255,255,0.7); line-height: 1.7;">
+        Comprehensive brand identity solutions including logo design, color schemes, and visual guidelines that make your brand memorable.
+      </p>
+    </div>
+    
+    <!-- Example 6: Portfolio Variations -->
+    <div class="example-card">
+      <div class="example-title">Portfolio & Services</div>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h4 class="size-small gradient-text mb-2">Web Development</h4>
+          <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">Custom websites built for performance</p>
+        </div>
+        <div class="col-md-6">
+          <h4 class="size-small gradient-text mb-2">AI Solutions</h4>
+          <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">Intelligent automation for your business</p>
+        </div>
+        <div class="col-md-6">
+          <h4 class="size-small gradient-text mb-2">Digital Marketing</h4>
+          <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">Data-driven marketing strategies</p>
+        </div>
+        <div class="col-md-6">
+          <h4 class="size-small gradient-text mb-2">App Development</h4>
+          <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">Native & cross-platform mobile apps</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Color Reference -->
+    <div class="color-info">
+      <h3 class="gradient-text size-medium mb-4">Gradient Color Reference</h3>
+      
+      <div class="d-flex flex-wrap">
+        <div class="color-swatch">
+          <div class="color-box" style="background: #FF5062;"></div>
+          <div>
+            <div class="color-label">Coral Red</div>
+            <div class="color-code">#FF5062</div>
+          </div>
+        </div>
+        
+        <div class="color-swatch">
+          <div class="color-box" style="background: #FF7B89;"></div>
+          <div>
+            <div class="color-label">Pink</div>
+            <div class="color-code">#FF7B89</div>
+          </div>
+        </div>
+        
+        <div class="color-swatch">
+          <div class="color-box" style="background: #FFA875;"></div>
+          <div>
+            <div class="color-label">Peach</div>
+            <div class="color-code">#FFA875</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="css-code">
+<span style="color: #64B5F6;">.gradient-text</span> {
+  <span style="color: #FFB74D;">background:</span> linear-gradient(<span style="color: #81C784;">135deg</span>, <span style="color: #FF5062;">#FF5062</span> 0%, <span style="color: #FF7B89;">#FF7B89</span> 50%, <span style="color: #FFA875;">#FFA875</span> 100%);
+  <span style="color: #FFB74D;">-webkit-background-clip:</span> text;
+  <span style="color: #FFB74D;">-webkit-text-fill-color:</span> transparent;
+  <span style="color: #FFB74D;">background-clip:</span> text;
+  <span style="color: #FFB74D;">font-family:</span> <span style="color: #A5D6A7;">'Outfit'</span>, sans-serif;
+  <span style="color: #FFB74D;">font-weight:</span> <span style="color: #81C784;">800</span>;
+}
+      </div>
+    </div>
+    
+    <!-- Back to Home -->
+    <div class="text-center mt-5">
+      <a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 32px; background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%); color: white; border-radius: 50px; text-decoration: none; font-weight: 700; box-shadow: 0 8px 24px rgba(255, 80, 98, 0.4);">
+        <i class="fas fa-home"></i> Back to Home
+      </a>
+      <a href="export.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 32px; background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); color: white; border: 1.5px solid rgba(255,255,255,0.3); border-radius: 50px; text-decoration: none; font-weight: 700; margin-left: 15px;">
+        <i class="fas fa-arrow-right"></i> View Export Page
+      </a>
+    </div>
+    
+  </div>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>

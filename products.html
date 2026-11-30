@@ -1,0 +1,1155 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>if(/\.(html|php)$/i.test(location.pathname)){history.replaceState(null,'',(location.pathname.replace(/\.(html|php)$/i,'').replace(/\/index$/i,'')||'/')+location.search+location.hash);}</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Software Products | Life Changers Ind</title>
+  <meta name="description" content="Discover Life Changers Ind software products for billing, inventory, education, business operations and messaging. View product details and enquire online.">
+  <link rel="icon" href="assets/logo/image-mark-transparent.png?v=logo-favicon-2" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css?v=remove-large-products-hero-snowman-1" rel="stylesheet">
+  <style>
+    .product-badge-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 18px 0;
+    }
+    .product-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 50px;
+      background: rgba(39, 60, 130, 0.08);
+      color: #273C82;
+      border: 1px solid rgba(39, 60, 130, 0.18);
+    }
+    .product-feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px 0;
+    }
+    .product-feature-list li {
+      font-size: 0.88rem;
+      color: #4A5578;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .product-feature-list li i {
+      color: #10B981;
+      font-size: 0.82rem;
+    }
+    .product-card {
+      background: #FFFFFF;
+      border-radius: 22px;
+      padding: 34px 28px;
+      border: 1.5px solid rgba(84, 103, 181, 0.16);
+      box-shadow: 0 12px 32px rgba(15, 22, 56, 0.06);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .product-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #273C82 0%, #FF5062 50%, #00C4FF 100%);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.4s ease;
+      z-index: 2;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 50px rgba(15, 22, 56, 0.14);
+      border-color: rgba(0, 196, 255, 0.45);
+    }
+    .product-card:hover::before {
+      transform: scaleX(1);
+    }
+    .product-icon-wrap {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.85rem;
+      margin-bottom: 18px;
+      transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .product-card:hover .product-icon-wrap {
+      transform: scale(1.08) rotate(-3deg);
+    }
+    .product-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #0F1638;
+      margin-bottom: 8px;
+    }
+    .product-card p {
+      font-size: 0.9rem;
+      color: #4A5578;
+      line-height: 1.68;
+      margin-bottom: 0;
+    }
+    .product-logo-tile {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      place-items: center;
+      min-height: 170px;
+      padding: 24px;
+      overflow: hidden;
+      background: linear-gradient(145deg, rgba(255,255,255,.98), rgba(245,247,255,.94));
+      border: 1px solid rgba(112, 129, 207, .24);
+      border-radius: 22px;
+      box-shadow: 0 14px 34px rgba(20, 29, 70, .08), inset 0 1px 0 rgba(255,255,255,.9);
+      transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .product-logo-tile::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      inset: 0 0 auto;
+      height: 4px;
+      background: linear-gradient(90deg, #4356a7, #ff5062, #ffad73);
+      opacity: .9;
+    }
+    .product-logo-tile::after {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      width: 175px;
+      height: 175px;
+      right: -70px;
+      top: -80px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,80,98,.12), transparent 68%);
+      transition: transform .35s ease;
+    }
+    .product-logo-tile:hover {
+      transform: translateY(-8px);
+      border-color: rgba(255, 80, 98, .42);
+      box-shadow: 0 22px 44px rgba(25, 34, 82, .15), 0 8px 18px rgba(255,80,98,.08);
+    }
+    .product-logo-tile:hover::after { transform: scale(1.2); }
+    .product-logo-tile img { display: block; width: 100%; height: 110px; object-fit: contain; }
+    .product-logo-tile.has-details {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      padding: 27px 30px 25px;
+      text-align: left;
+    }
+    .product-logo-grid > [class*="col-"] { display: flex; }
+    .product-logo-tile.has-details img {
+      display: block;
+      width: 112px;
+      height: 88px;
+      margin: 0 auto 17px;
+      padding: 7px;
+      border-radius: 18px;
+      background: rgba(255,255,255,.78);
+      box-shadow: 0 8px 20px rgba(37, 49, 104, .1);
+    }
+    .product-logo-tile.has-details img.product-transparent-logo {
+      padding: 0;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+    .product-logo-tile h3 {
+      margin: 0 0 5px;
+      color: #0F1638;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -.02em;
+    }
+    .product-logo-tagline {
+      display: block;
+      color: #ed4961;
+      font-size: .84rem;
+      font-weight: 800;
+      font-style: italic;
+      margin-bottom: 13px;
+    }
+    .product-logo-points {
+      margin: 0;
+      padding-left: 18px;
+      color: #4a5578;
+      font-size: .84rem;
+      line-height: 1.63;
+    }
+    .product-logo-points li::marker { color: #ff5062; }
+    .product-logo-content { display: flex; flex: 1; flex-direction: column; }
+    .product-enquiry-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: auto;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #273C82, #ff5062);
+      color: #fff;
+      font-size: .82rem;
+      font-weight: 700;
+      font-family: inherit;
+      border: 0;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 8px 18px rgba(39, 60, 130, .22);
+      position: relative;
+      z-index: 1;
+      width: fit-content;
+      min-width: 150px;
+      white-space: nowrap;
+    }
+    .product-enquiry-btn:hover {
+      color: #fff;
+    }
+    .product-enquiry-btn:focus-visible {
+      outline: 3px solid rgba(255, 80, 98, 0.35);
+      outline-offset: 3px;
+    }
+    @media (max-width: 767.98px) {
+      .product-logo-tile.has-details { padding: 23px 20px 22px; border-radius: 18px; }
+      .product-logo-tile.has-details img { width: 95px; height: 76px; margin-bottom: 13px; }
+      .product-logo-tile h3 { font-size: 1.02rem; }
+      .product-logo-points { font-size: .78rem; }
+    }
+    /* Phone: show each product card on its own row for readable details. */
+    @media (max-width: 575.98px) {
+      .product-logo-grid > [class*="col-"] {
+        flex: 0 0 100%;
+        width: 100%;
+      }
+      .product-logo-tile.has-details { padding: 24px 22px; }
+    }
+    @media (min-width: 768px) { .product-logo-grid > .col-6:has(.has-details) { width: 50%; } }
+  
+    /* PORTFOLIO SHOWCASE STYLES ON PRODUCTS PAGE */
+    .portfolio-showcase { background: #fff; }
+    .showcase-card { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 48px; align-items: center; padding: 28px; margin-bottom: 34px; border-radius: 24px; background: #fff; box-shadow: 0 14px 42px rgba(15, 22, 56, .08); }
+    .showcase-card:nth-child(even) .showcase-visual { order: 2; }
+    .showcase-visual { padding: 18px; background: #f7f9ff; border-radius: 18px; }
+    .showcase-visual img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; border-radius: 10px; }
+    .showcase-title-row { display: flex; align-items: center; gap: 16px; margin: 0 0 20px; }
+    .showcase-title-logo { width: 68px; height: 68px; min-width: 68px; object-fit: contain; padding: 0; border-radius: 0; background: transparent; border: none; box-shadow: none; }
+    .showcase-content h2 { position: relative; display: inline-block; margin: 0; padding-bottom: 10px; font-size: clamp(1.5rem, 2.6vw, 2.3rem); font-weight: 850; line-height: 1.18; letter-spacing: -.035em; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .showcase-content h2::after { content: ""; position: absolute; bottom: 0; left: 0; width: 56px; height: 4px; border-radius: 10px; background: var(--gradient-primary); }
+    .showcase-content p { color: #4a5578; font-size: 1.03rem; line-height: 1.7; }
+    .showcase-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+    .showcase-tags span { padding: 6px 13px; border-radius: 50px; color: #fff; background: var(--gradient-primary); font-size: .78rem; font-weight: 700; }
+    .showcase-features { margin: 18px 0 24px; padding-left: 20px; color: #4a5578; line-height: 1.8; }
+    .showcase-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .showcase-link { display: inline-flex; align-items: center; gap: 10px; padding: 13px 24px; border-radius: 12px; background: var(--gradient-primary); color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 4px 20px rgba(59, 76, 138, .45); }
+    .showcase-link:hover { color: #fff; transform: translateY(-2px); }
+    .showcase-enquire-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      background: linear-gradient(#ffffff, #ffffff) padding-box,
+                  linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%) border-box;
+      border: 1.5px solid transparent;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 4px 14px rgba(59, 76, 138, 0.08);
+    }
+    .showcase-enquire-btn span,
+    .showcase-enquire-btn i {
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: #FF5062;
+    }
+    .showcase-enquire-btn i {
+      display: inline-block;
+      transition: transform 0.25s ease;
+    }
+    .showcase-enquire-btn:hover {
+      background: linear-gradient(#ffffff, #ffffff) padding-box,
+                  linear-gradient(135deg, #273C82 0%, #FF334B 100%) border-box;
+      border: 2px solid transparent;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255, 80, 98, 0.26), 0 2px 10px rgba(59, 76, 138, 0.16);
+    }
+    .showcase-enquire-btn:hover span,
+    .showcase-enquire-btn:hover i {
+      background: linear-gradient(135deg, #273C82 0%, #FF263F 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .showcase-enquire-btn:hover i {
+      transform: translateX(3px) translateY(-1px);
+    }
+
+    /* ENQUIRE POPUP MODAL */
+    .enquire-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 14, 40, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .enquire-modal-backdrop.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .enquire-modal-dialog {
+      background: #ffffff;
+      width: 100%;
+      max-width: 620px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: 24px;
+      box-shadow: 0 25px 70px rgba(10, 16, 48, 0.35);
+      border: 1px solid rgba(59, 76, 138, 0.14);
+      overflow: hidden;
+      transform: scale(0.92) translateY(20px);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .enquire-modal-backdrop.active .enquire-modal-dialog {
+      transform: scale(1) translateY(0);
+    }
+    .enquire-modal-header {
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid #edf0f8;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      background: #fafbff;
+      flex-shrink: 0;
+    }
+    .enquire-modal-title-wrap h3 {
+      margin: 0 0 4px 0;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0f1638;
+    }
+    .enquire-modal-title-wrap p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #637092;
+    }
+    .enquire-modal-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, rgba(59, 76, 138, 0.1), rgba(255, 80, 98, 0.12));
+      color: #ff5062;
+      border: 1px solid rgba(255, 80, 98, 0.2);
+      margin-bottom: 6px;
+    }
+    .enquire-modal-close {
+      background: #edf1fb;
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      color: #556085;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+    .enquire-modal-close:hover {
+      background: #ff5062;
+      color: #fff;
+      transform: rotate(90deg);
+    }
+    .enquire-modal-body {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+    }
+    .enquire-form-group {
+      margin-bottom: 16px;
+    }
+    .enquire-form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #273456;
+      margin-bottom: 6px;
+    }
+    .enquire-form-label span.req {
+      color: #ff5062;
+    }
+    .enquire-form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #dfe5f2;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      color: #0f1638;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      box-sizing: border-box;
+      font-family: inherit;
+      background-color: #ffffff;
+    }
+    .enquire-form-control:focus {
+      border-color: #3b4c8a;
+      box-shadow: 0 0 0 3px rgba(59, 76, 138, 0.12);
+    }
+    select.enquire-form-control {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%233B4C8A' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 38px;
+      cursor: pointer;
+    }
+    .enquire-submit-btn {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      color: #ffffff;
+      border: none;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 22px rgba(59, 76, 138, 0.28);
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+    .enquire-submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(255, 80, 98, 0.35);
+    }
+    .enquire-submit-btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .enquire-success-msg {
+      display: none;
+      text-align: center;
+      padding: 24px 10px;
+    }
+    .enquire-success-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(37, 211, 102, 0.12);
+      color: #25D366;
+      font-size: 2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 767.98px) {
+      .showcase-card { grid-template-columns: 1fr; gap: 26px; padding: 18px; }
+      .showcase-card:nth-child(even) .showcase-visual { order: initial; }
+      .showcase-actions { flex-wrap: nowrap; gap: 8px; }
+      .showcase-actions .showcase-link,
+      .showcase-actions .showcase-enquire-btn { min-width: 0; padding: 10px 12px; font-size: .88rem; white-space: nowrap; }
+      .showcase-actions:has(> a[href*="play.google.com"]) { flex-wrap: wrap; }
+      .showcase-actions:has(> a[href*="play.google.com"]) .showcase-enquire-btn { order: 2; }
+      .showcase-actions:has(> a[href*="play.google.com"]) > a[href*="play.google.com"] { order: 3; flex: 0 0 auto; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <meta name="keywords" content="business software products India, billing software, inventory management software, school management software, business apps">
+  <link rel="canonical" href="https://www.lifechangersind.com/products">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Life Changers Ind">
+  <meta property="og:title" content="Business Software Products | Life Changers Ind">
+  <meta property="og:description" content="Discover Life Changers Ind software products for billing, inventory, education, business operations and messaging. View product details and enquire online.">
+  <meta property="og:url" content="https://www.lifechangersind.com/products">
+  <meta property="og:image" content="https://www.lifechangersind.com/assets/logo/image.png">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Business Software Products | Life Changers Ind">
+  <meta name="twitter:description" content="Discover Life Changers Ind software products for billing, inventory, education, business operations and messaging. View product details and enquire online.">
+  <meta name="twitter:image" content="https://www.lifechangersind.com/assets/logo/image.png">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body><div id="scrollProgressBar"></div>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+      <div>
+        <div class="nav-logo-name">Life Changers Ind</div>
+        <div class="nav-logo-tag">Enlightenment to the Future</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="products.html">Our Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions-group d-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <a href="https://wa.me/919486042369" class="nav-social-btn nav-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/lifechangersind/" class="nav-social-btn nav-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/lc.ind.50" class="nav-social-btn nav-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="nav-social-btn nav-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="products-page-hero" data-star-burst>
+  <div class="container content text-center">
+    <h1>Our <span class="gradient-text">Software Products</span></h1>
+    <div class="hero-tagline">Scalable, Intelligent &amp; High-Performance Business Platforms</div>
+    <div class="breadcrumb-lc mt-2" style="display:flex!important;width:max-content;margin:14px auto 0"><a href="index.html">Home</a><span>/</span><span style="color:#FF7B89">Our Products</span></div>
+  </div>
+</section>
+
+
+<!-- FEATURED PRODUCTS SHOWCASE -->
+<section class="portfolio-showcase section-padding">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag" style="margin:0 auto 20px;">Flagship Products</div>
+      <h2 class="section-title">Our <span class="gradient-text">Key Products</span></h2>
+      <div class="divider center"></div>
+      <p class="section-subtitle" style="max-width:640px;margin:0 auto;">Explore our ready-to-deploy digital platforms and software solutions designed for high performance, modern user experience, and scalability.</p>
+    </div>
+
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://lcacademy.in/" target="_blank" rel="noopener" aria-label="Open LC Academy"><img src="log/portfolio1.png" alt="LC Academy project preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/1.png" alt="LC Academy Logo" class="showcase-title-logo"><h2>LC Academy</h2></div><div class="showcase-tags"><span>Education</span><span>AI Learning</span><span>Courses</span><span style="background:linear-gradient(135deg,#8B5CF6,#6D28D9);"><i class="fas fa-robot me-1"></i> 24/7 AI Tutor</span></div><p>An engaging AI-driven learning platform that brings courses, career paths, quizzes, and personal AI-assisted learning together &mdash; learn anything at your own pace with smart AI tutors.</p><ul class="showcase-features"><li>Interactive courses, quizzes &amp; curated career learning paths</li><li>AI-powered self learning &amp; intelligent question generator</li><li>24/7 personal AI study assistant &amp; interactive student dashboard</li><li>Responsive, modern interface for seamless learning on any device</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://lcacademy.in/" target="_blank" rel="noopener">Explore Academy <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="LC Academy"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://createfreeresume.in/" target="_blank" rel="noopener" aria-label="Open Resume Builder"><img src="log/portfolio2.png" alt="Resume Builder preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/14.png" alt="Resume Builder Logo" class="showcase-title-logo"><h2>Resume Builder</h2></div><div class="showcase-tags"><span>Resume Builder</span><span>AI Powered</span><span>Career Tool</span><span style="background:linear-gradient(135deg,#10B981,#059669);"><i class="fas fa-gift me-1"></i> 100% Free</span></div><p>A simple, professional resume builder that helps job seekers create polished, ATS-friendly resumes quickly and confidently.</p><ul class="showcase-features"><li>Create professional resumes with ease</li><li>AI-powered writing assistance &amp; smart suggestions</li><li>Download ready-to-use resume formats instantly</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://createfreeresume.in/" target="_blank" rel="noopener">Build Resume Free <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="Resume Builder"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://juicyapp.in/" target="_blank" rel="noopener" aria-label="Open Juicy"><img src="Logos/juicy.png" alt="Juicy app preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/image.png" alt="Juicy Logo" class="showcase-title-logo"><h2>Juicy</h2></div><div class="showcase-tags"><span>Messaging</span><span>Voice Call</span><span>Video Call</span><span style="background:linear-gradient(135deg,#00C4FF,#0077B6);"><i class="fas fa-comments me-1"></i> Real-time Chat</span></div><p>A simple, WhatsApp-style communication platform for instant messages, voice and video calls, plus fun games to enjoy with friends.</p><ul class="showcase-features"><li>Instant one-to-one chat and group messaging</li><li>Crystal-clear, reliable voice calling</li><li>Face-to-face HD video calls from any device</li><li>Play games and have fun with friends</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://juicyapp.in/" target="_blank" rel="noopener">Open Juicy App <i class="fas fa-arrow-up-right-from-square"></i></a><a class="showcase-link" href="https://play.google.com/store/apps/details?id=com.juicychat.app" target="_blank" rel="noopener" style="background:#138a4b;box-shadow:0 4px 20px rgba(19,138,75,.28);"><i class="fab fa-google-play"></i> Available on Google Play</a><button type="button" class="showcase-enquire-btn" data-product="Juicy"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://www.asvpay.com/" target="_blank" rel="noopener" aria-label="Open ASV Pay"><img src="log/portfolio3.png" alt="Portfolio project three preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/10.png" alt="AVPay Logo" class="showcase-title-logo"><h2>AVPay</h2></div><div class="showcase-tags"><span>Billing</span><span>Invoices</span><span>Business Management</span><span style="background:linear-gradient(135deg,#10B981,#059669);font-weight:800;"><i class="fas fa-tag me-1"></i> 1-Year Plan for &#8377;499</span></div><p>A reliable billing platform that helps businesses create accurate invoices, manage payments, and keep their day-to-day accounts organized &mdash; with full 1-year packages starting at just &#8377;499.</p><ul class="showcase-features"><li>Get complete 1-Year Billing Software package for just &#8377;499</li><li>Create professional GST-compliant invoices in seconds</li><li>Track payments, expenses, and billing records in real-time</li><li>Manage customers and business transactions easily</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://www.asvpay.com/" target="_blank" rel="noopener">Try AVPay <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="AVPay"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+    <article class="showcase-card animate-on-scroll">
+      <div class="showcase-visual"><a href="https://goye.in/whatsapp-bulk-message-sender" target="_blank" rel="noopener" aria-label="Open Goyee"><img src="log/portfolio4.png" alt="Goyee preview"></a></div>
+      <div class="showcase-content"><div class="showcase-title-row"><img src="Logos/image copy.png" alt="Goyee Logo" class="showcase-title-logo"><h2>Goyee</h2></div><div class="showcase-tags"><span>Bulk Messaging</span><span>Web Scraping</span><span>Group Scraping</span><span style="background:linear-gradient(135deg,#10B981,#059669);font-weight:800;"><i class="fas fa-tag me-1"></i> Plans Starting at &#8377;49</span></div><p>A powerful WhatsApp marketing platform to reach customers efficiently with bulk campaigns, contact discovery, and scheduled messages &mdash; with affordable plans starting from just &#8377;49.</p><ul class="showcase-features"><li>Budget-friendly starter plans starting at just &#8377;49 (packages from &#8377;49 - &#8377;79)</li><li>Send personalised WhatsApp bulk messages at scale</li><li>Extract customer contact data through web and group scraping</li><li>Schedule messages, track delivery, and manage campaigns with ease</li></ul><div class="showcase-actions"><a class="showcase-link" href="https://goye.in/whatsapp-bulk-message-sender" target="_blank" rel="noopener">Explore Goyee <i class="fas fa-arrow-up-right-from-square"></i></a><button type="button" class="showcase-enquire-btn" data-product="Goyee"><i class="fas fa-paper-plane"></i> <span>Enquire Now</span></button></div></div>
+    </article>
+  </div>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section class="section-padding" style="background:#F8FAFD;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag" style="margin:0 auto 20px;">Ready To Deploy</div>
+      <h2 class="section-title">Built For <span class="gradient-text">Scalability &amp; Efficiency</span></h2>
+      <div class="divider center"></div>
+      <p class="section-subtitle" style="max-width:620px;margin:0 auto;">Explore our software for retail, team operations, education, healthcare, church communities, restaurant service, and gaming.</p>
+    </div>
+
+    <!-- Project logos: product details will be added later. -->
+    <div class="row g-4 mb-5 product-logo-grid">
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/3.png" alt="Product logo 3"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/4.png" alt="Product logo 4"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/5.png" alt="Product logo 5"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/6.png" alt="Product logo 6"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/7.png" alt="Product logo 7"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/9.png" alt="Product logo 9"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/11.png" alt="Product logo 11"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/12.png" alt="Product logo 12"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img src="Logos/13.png" alt="Product logo 13"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img class="product-transparent-logo" src="Logos/product-logos/product-11.png" alt="Elixir logo"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img class="product-transparent-logo" src="Logos/product-logos/product-12.png" alt="Mission Map logo"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img class="product-transparent-logo" src="Logos/product-logos/product-13.png" alt="Enzo logo"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img class="product-transparent-logo" src="Logos/product-logos/product-14.png" alt="Aziel logo"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img class="product-transparent-logo" src="Logos/product-logos/chraz-logo.png" alt="Chraz chef logo"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img class="product-transparent-logo" src="Logos/product-logos/product-15.png" alt="Priscillic logo"></div></div>
+      <div class="col-6 col-md-4 col-lg-3 animate-on-scroll"><div class="product-logo-tile"><img class="product-transparent-logo" src="Logos/product-logos/product-16.png" alt="Blaze Runner logo"></div></div>
+    </div>
+
+    <!-- Previous product detail cards are retained in source for later content updates. -->
+    <div class="row g-4 d-none">
+      <!-- 1. Billing & POS Software -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="product-card">
+          <div>
+            <div class="product-icon-wrap" style="background:linear-gradient(135deg,rgba(37,99,235,0.12),rgba(0,196,255,0.18));color:#2563EB;border:1.5px solid rgba(37,99,235,0.22);">
+              <i class="fas fa-file-invoice-dollar"></i>
+            </div>
+            <h3>AVPay</h3>
+            <p>Fast, reliable retail and supermarket billing software with GST compliance and barcode scanning.</p>
+            <div class="product-badge-group">
+              <span class="product-tag">GST Compliant</span>
+              <span class="product-tag">Barcode Support</span>
+              <span class="product-tag">Thermal Print</span>
+            </div>
+            <ul class="product-feature-list">
+              <li><i class="fas fa-check-circle"></i> Instant 3-second billing &amp; invoice generation</li>
+              <li><i class="fas fa-check-circle"></i> Real-time inventory &amp; stock alert tracking</li>
+              <li><i class="fas fa-check-circle"></i> Daily sales, profit &amp; tax reports</li>
+              <li><i class="fas fa-check-circle"></i> Multi-counter and multi-branch support</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="btn-lc btn-primary-lc w-100 text-center">Request Live Demo <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+
+      <!-- 2. School & College ERP -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-1">
+        <div class="product-card">
+          <div>
+            <div class="product-icon-wrap" style="background:linear-gradient(135deg,rgba(255,80,98,0.12),rgba(255,140,150,0.18));color:#FF5062;border:1.5px solid rgba(255,80,98,0.25);">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3>School &amp; College ERP</h3>
+            <p>Complete academic administration ERP with online fee collection, student records, and parent communication.</p>
+            <div class="product-badge-group">
+              <span class="product-tag">Fee Gateway</span>
+              <span class="product-tag">Smart Attendance</span>
+              <span class="product-tag">SMS &amp; App Alerts</span>
+            </div>
+            <ul class="product-feature-list">
+              <li><i class="fas fa-check-circle"></i> Automated student admission &amp; ID card system</li>
+              <li><i class="fas fa-check-circle"></i> Online UPI/Card fee payment &amp; receipts</li>
+              <li><i class="fas fa-check-circle"></i> RFID/Biometric attendance syncing</li>
+              <li><i class="fas fa-check-circle"></i> Automated report cards &amp; timetable builder</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="btn-lc btn-primary-lc w-100 text-center">Request Live Demo <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+
+      <!-- 3. WhatsApp Automation -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-2">
+        <div class="product-card">
+          <div>
+            <div class="product-icon-wrap" style="background:linear-gradient(135deg,rgba(37,211,102,0.14),rgba(18,140,126,0.18));color:#128C7E;border:1.5px solid rgba(37,211,102,0.28);">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <h3>WhatsApp Bulk &amp; Marketing</h3>
+            <p>Direct customer engagement platform leveraging the official WhatsApp Cloud API for automated sales &amp; support.</p>
+            <div class="product-badge-group">
+              <span class="product-tag">Official API</span>
+              <span class="product-tag">Auto Chatbot</span>
+              <span class="product-tag">High Delivery</span>
+            </div>
+            <ul class="product-feature-list">
+              <li><i class="fas fa-check-circle"></i> Broadcast campaigns to 10,000+ contacts instantly</li>
+              <li><i class="fas fa-check-circle"></i> 24/7 AI chatbot answering FAQs &amp; orders</li>
+              <li><i class="fas fa-check-circle"></i> Shared team inbox with multi-agent support</li>
+              <li><i class="fas fa-check-circle"></i> Automated invoice &amp; payment reminders</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="btn-lc btn-primary-lc w-100 text-center">Request Live Demo <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+
+      <!-- 4. CRM & Lead Management -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="product-card">
+          <div>
+            <div class="product-icon-wrap" style="background:linear-gradient(135deg,rgba(245,158,11,0.12),rgba(251,191,36,0.2));color:#D97706;border:1.5px solid rgba(245,158,11,0.28);">
+              <i class="fas fa-chart-pie"></i>
+            </div>
+            <h3>CRM &amp; Lead Management</h3>
+            <p>Accelerate deal closures and never miss a lead with our intuitive, automated sales tracking CRM.</p>
+            <div class="product-badge-group">
+              <span class="product-tag">Lead Pipeline</span>
+              <span class="product-tag">Follow-up Alerts</span>
+              <span class="product-tag">Analytics</span>
+            </div>
+            <ul class="product-feature-list">
+              <li><i class="fas fa-check-circle"></i> Auto-capture leads from Meta, Google &amp; Website</li>
+              <li><i class="fas fa-check-circle"></i> Visual drag-and-drop deal pipeline stages</li>
+              <li><i class="fas fa-check-circle"></i> Automated staff reminders for follow-ups</li>
+              <li><i class="fas fa-check-circle"></i> Executive revenue &amp; conversion analytics</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="btn-lc btn-primary-lc w-100 text-center">Request Live Demo <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+
+      <!-- 5. Hospital & Clinic Management -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-1">
+        <div class="product-card">
+          <div>
+            <div class="product-icon-wrap" style="background:linear-gradient(135deg,rgba(168,85,247,0.12),rgba(192,108,247,0.18));color:#A855F7;border:1.5px solid rgba(168,85,247,0.25);">
+              <i class="fas fa-hospital-user"></i>
+            </div>
+            <h3>Hospital &amp; Clinic Management</h3>
+            <p>Comprehensive healthcare operations management from token appointment booking to pharmacy billing.</p>
+            <div class="product-badge-group">
+              <span class="product-tag">OPD / IPD</span>
+              <span class="product-tag">E-Prescription</span>
+              <span class="product-tag">Lab Tests</span>
+            </div>
+            <ul class="product-feature-list">
+              <li><i class="fas fa-check-circle"></i> Doctor appointment scheduling &amp; queue token</li>
+              <li><i class="fas fa-check-circle"></i> Fast digital prescription generation</li>
+              <li><i class="fas fa-check-circle"></i> Integrated pharmacy billing &amp; expiry tracking</li>
+              <li><i class="fas fa-check-circle"></i> Secure electronic health records (EHR)</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="btn-lc btn-primary-lc w-100 text-center">Request Live Demo <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+
+      <!-- 6. E-Commerce Platform -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll animate-delay-2">
+        <div class="product-card">
+          <div>
+            <div class="product-icon-wrap" style="background:linear-gradient(135deg,rgba(20,160,180,0.14),rgba(50,220,230,0.18));color:#0E9AA7;border:1.5px solid rgba(20,160,180,0.25);">
+              <i class="fas fa-shopping-bag"></i>
+            </div>
+            <h3>E-Commerce &amp; Online Store</h3>
+            <p>Ready-to-launch online retail store with razorpay payment gateway, mobile-responsive layout, and order tracking.</p>
+            <div class="product-badge-group">
+              <span class="product-tag">UPI / Cards</span>
+              <span class="product-tag">Order Tracking</span>
+              <span class="product-tag">SEO Ready</span>
+            </div>
+            <ul class="product-feature-list">
+              <li><i class="fas fa-check-circle"></i> Lightning-fast mobile-friendly product catalog</li>
+              <li><i class="fas fa-check-circle"></i> Integrated Razorpay / PhonePe payment gateways</li>
+              <li><i class="fas fa-check-circle"></i> Automated customer order WhatsApp alerts</li>
+              <li><i class="fas fa-check-circle"></i> Powerful merchant dashboard for sales &amp; stock</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="btn-lc btn-primary-lc w-100 text-center">Request Live Demo <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    const productDetails = {
+      '3.png': ['LC Studio Manager', 'Secure. Simple. Streamlined.', ['Role-based access: Manager, Admin & User', 'Subscription plans with secure payments', 'Preview & select albums & frames digitally', 'Admins manage accounts with ease', 'Login authentication for system security']],
+      '4.png': ['Financio', 'Apply. Track. Pay&mdash;Securely.', ['Secure registration & login', 'Online loan applications with KYC upload', 'Real-time loan status tracking', 'EMI calculator for monthly estimates', 'Complete loan history & repayment records', 'Notifications for approvals, rejections & due dates']],
+      '5.png': ['LC Review Hub', 'Connect. Review. Earn.', ['Unique reseller IDs with profiles & updates', 'Comments, replies, ratings & helpful reviews', 'Real reviews with images, videos & product links', 'Search & filter by product, category, or ratings', 'Admin dashboard for users, reviews & reports']],
+      '6.png': ['Swap Knowledge', 'Connect. Learn. Grow.', ['Subject-based learning with expert staff', 'View staff profiles, availability & expertise', 'Submit doubts & join live sessions via Google Meet', 'Follow staff for updates & guidance']],
+      '7.png': ['Subscription Manager', 'Products, Invoices & Renewals&mdash;Made Simple.', ['Add & manage products with full details', 'Auto-generate invoices for subscriptions', 'Track renewal dates, status & payments', 'Manage client details & subscription history', 'Separate module for maintenance & payments', 'Automated reminders for renewals & dues', 'Analytics on subscriptions, renewals & revenue']],
+      '9.png': ['Corner Stone', 'Manage Everything In One Place.', ['Add & manage members', 'Track deposits, withdrawals & expenses', 'Monitor inventory & contributions', 'Share announcements, messages & videos', 'Assign assistants for easier management', 'Members view updates & celebrate birthdays', 'Stay connected with your religious family']],
+      '11.png': ['Quick Cart', 'Flexible Pricing. Real-Time Billing.', ['Manage M.R.O.P, Retail & Wholesale rates', 'Dynamic cart with product & quantity selection', 'Auto-update stock with every transaction', 'Choose pricing mode before checkout', 'Generate bills & track full billing history', 'View past transactions by customer visit']],
+      '12.png': ['Wasfah', 'No sign-up. No hassle. Just invoices.', ['Real-time preview with easy interface', 'Send or download as PDF', 'Add your branding for a pro look', 'Ideal for freelancers & small businesses', 'Secure, private & completely free']],
+      '13.png': ['Nexo', 'Smarter, Faster, Tax-Ready Billing For Retail.', ['Secure Admin Login for authorized access', 'Easy product updates with tax & stock control', 'Auto-calculates totals with Tax', 'Unique bill numbers & print-ready layout', 'Customer history lookup by phone or bill ID', 'Sleek interface with auto-refresh after each sale']],
+      'product-11.png': ['Elixir', 'Track Smarter. Stock Faster. Beep&mdash;Done.', ['Auto-generate and print barcode stickers', 'Scan at checkout with no manual entry', 'Real-time stock updates and low-stock alerts', 'Seamless billing with full inventory control']],
+      'product-12.png': ['Mission Map', 'Attendance, Tasks & Teamwork&mdash;Made Effortless.', ['Face recognition with location verification', 'Automated absence emails and leave approvals', 'Continuous presence monitoring with alerts', 'Daily tasks and live project tracking', 'Real-time voice calls and text chats']],
+      'product-13.png': ['Enzo', 'All-in-One Platform For Retail Efficiency.', ['Create tax-ready professional invoices', 'Track stock, batches and expiry in real time', 'Auto-update inventory with every transaction', 'View sales, purchase and stock reports', 'Access from desktop or mobile']],
+      'product-14.png': ['Aziel', 'Location-Aware. Role-Ready. Fully Secure.', ['Create employee accounts with manager approval', 'GPS tracking and location-verified check-in', 'Assign tasks and announcements with live updates', 'Track attendance, reports and leave approvals', 'Centralized admin dashboard with role-based access']],
+      'chraz-logo.png': ['Chraz', 'Simplify. Streamline. Serve Better.', ['Manage menus in real time', 'Track groceries and receive expiry alerts', 'Manage staff roles with face-recognition attendance', 'Tax-inclusive billing and flexible payments', 'Review order history and customer credits']],
+      'product-15.png': ['Priscillic', 'Free Christian Music App.', ['Stream Christian music with karaoke and chord sheets', 'Upload, share and discover faith-based content', 'AI-powered recommendations and social features', 'Secure multi-device access with regular updates']],
+      'product-16.png': ['Blaze Runner', 'Adventure-driven endless runner game.', ['Race through blazing paths and dodge obstacles', 'Collect coins, power-ups and bonus items', 'Answer fun knowledge quizzes to boost your score', 'Dynamic terrain challenges reflexes and skills', 'Fun gameplay for kids, teens and adults']]
+    };
+
+    document.querySelectorAll('.product-logo-tile img').forEach(function (logo) {
+      const details = productDetails[logo.getAttribute('src').split('/').pop()];
+      if (!details) return;
+      const content = document.createElement('div');
+      content.className = 'product-logo-content';
+      content.innerHTML = '<h3>' + details[0] + '</h3><span class="product-logo-tagline">' + details[1] + '</span><ul class="product-logo-points">' + details[2].map(function (point) { return '<li>' + point + '</li>'; }).join('') + '</ul><button type="button" class="product-enquiry-btn showcase-enquire-btn" data-product="' + details[0] + '"><i class="fas fa-paper-plane"></i><span>Enquire Now</span></button>';
+      logo.parentElement.classList.add('has-details');
+      logo.parentElement.appendChild(content);
+    });
+  })();
+</script>
+
+<!-- CTA -->
+<section class="cta-section section-padding">
+  <div class="container content text-center">
+    <h2 class="section-title" style="color:#fff;">Need a Custom Feature or Software Demo?</h2>
+    <p style="color:rgba(255,255,255,0.8);font-size:1.1rem;max-width:560px;margin:0 auto 36px;line-height:1.8;">Our engineering team can customize any of our products or build custom modules specifically designed for your business needs.</p>
+    <a href="contact.html" class="btn-lc" style="background:#fff;color:var(--clr-navy);font-weight:700;border-radius:100px;padding:14px 36px;">Schedule a Product Demo <i class="fas fa-arrow-right ms-1"></i></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="nav-logo mb-4 d-inline-flex" href="index.html">
+          <img src="assets/logo/image-mark-transparent.png" alt="Logo">
+          <div class="ms-2">
+            <div class="nav-logo-name">Life Changers Ind</div>
+            <div class="nav-logo-tag">Enlightenment to the Future</div>
+          </div>
+        </a>
+        <p class="footer-desc">A premier IT &amp; Software Development Company delivering innovative digital solutions from Tirunelveli, Tamil Nadu.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/919486042369" class="footer-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/lifechangersind/" class="footer-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/lc.ind.50" class="footer-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="footer-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="products.html"><i class="fas fa-chevron-right"></i> Our Products</a></li>
+          <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+          <li><a href="team.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+          <li><a href="careers.html"><i class="fas fa-chevron-right"></i> Careers</a></li>
+          <li><a href="internship.html"><i class="fas fa-chevron-right"></i> Internship</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Services</h6>
+        <ul class="footer-links">
+          <li><a href="graphics-design.html"><i class="fas fa-chevron-right"></i> Graphics Design</a></li>
+          <li><a href="digital-marketing.html"><i class="fas fa-chevron-right"></i> Digital Marketing</a></li>
+          <li><a href="web-development.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+          <li><a href="software-development.html"><i class="fas fa-chevron-right"></i> Software Development</a></li>
+          <li><a href="app-development.html"><i class="fas fa-chevron-right"></i> App Development</a></li>
+          <li><a href="ai-solutions.html"><i class="fas fa-chevron-right"></i> AI Solutions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact Info</h6>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span><a href="https://maps.google.com/?q=Life+Changers+Ind+5%2F106A+JJ+Nagar+Reddiarpatti+Tirunelveli+Tamil+Nadu+627007" target="_blank" rel="noopener">5/106A, JJ Nagar, Reddiarpatti, Tirunelveli, TN 627007</a></span></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span><a href="tel:+919486042369">+91 94860 42369</a> | <a href="tel:+919943042369">+91 99430 42369</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@lifechangersind.com">info@lifechangersind.com</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon &ndash; Sat: 24 Hours</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Life Changers Ind. All rights reserved.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" title="Back to Top" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+<!-- ENQUIRE POPUP MODAL -->
+<div class="enquire-modal-backdrop" id="enquireModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="enquire-modal-dialog">
+    <div class="enquire-modal-header">
+      <div class="enquire-modal-title-wrap">
+        <span class="enquire-modal-badge" id="modalProductBadge"><i class="fas fa-cube me-1"></i> <span id="modalBadgeText">Product Enquiry</span></span>
+        <h3 id="modalProductTitle">How Can We <span class="gradient-text">Help You?</span></h3>
+        <p>Fill out the form below and we'll get back to you within 24 hours with a personalized response.</p>
+      </div>
+      <button type="button" class="enquire-modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="enquire-modal-body">
+      <form id="enquireModalForm">
+        <div class="row g-3">
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalName">Your Name <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalName" name="name" placeholder="Full name" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalEmail">Email Address <span class="req">*</span></label>
+            <input type="email" class="enquire-form-control" id="modalEmail" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalPhone">Phone Number</label>
+            <input type="tel" class="enquire-form-control" id="modalPhone" name="phone" placeholder="10 digit phone number" inputmode="numeric" maxlength="10" pattern="[0-9]{10}">
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalService">Service Interested In</label>
+            <select class="enquire-form-control" id="modalService" name="service" required>
+              <option value="" disabled>Select a service</option>
+              <optgroup label="Our Products">
+                <option value="LC Academy">LC Academy</option>
+                <option value="Resume Builder">Resume Builder</option>
+                <option value="Juicy">Juicy</option>
+                <option value="AVPay">AVPay</option>
+                <option value="Goyee">Goyee</option>
+                <option value="Elixir">Elixir</option>
+                <option value="Mission Map">Mission Map</option>
+                <option value="Enzo">Enzo</option>
+                <option value="Aziel">Aziel</option>
+                <option value="Chraz">Chraz</option>
+                <option value="Priscillic">Priscillic</option>
+                <option value="Blaze Runner">Blaze Runner</option>
+              </optgroup>
+              <optgroup label="Our Services">
+                <option value="Graphics Design">Graphics Design</option>
+                <option value="Digital Marketing">Digital Marketing</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Software Development">Software Development</option>
+                <option value="App Development">App Development</option>
+                <option value="AI Solutions">AI Solutions</option>
+                <option value="Internship Inquiry">Internship Inquiry</option>
+                <option value="Career / Job Application">Career / Job Application</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Other">Other (Type your service...)</option>
+              </optgroup>
+            </select>
+            <div id="modalCustomServiceWrap" style="display: none; margin-top: 10px;">
+              <input type="text" class="enquire-form-control" id="modalCustomService" name="custom_service" placeholder="Please specify your service..." autocomplete="off">
+            </div>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalSubject">Subject <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalSubject" name="subject" placeholder="Brief subject of your inquiry" required>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalMessage">Message <span class="req">*</span></label>
+            <textarea class="enquire-form-control" id="modalMessage" name="message" rows="4" placeholder="Tell us about your project, requirements, timeline, and budget (if applicable)..." required></textarea>
+          </div>
+          <div class="col-12">
+            <div id="modalFormError" class="alert alert-danger py-2 px-3 small d-none mb-0" role="alert"></div>
+          </div>
+          <div class="col-12 mt-2">
+            <button type="submit" class="enquire-submit-btn" id="modalSubmitBtn">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </form>
+      <div class="enquire-success-msg" id="modalSuccessMsg">
+        <div class="enquire-success-icon"><i class="fas fa-check"></i></div>
+        <h4 style="font-weight:800; color:#0f1638; margin-bottom:8px;">Thank You!</h4>
+        <p style="color:#637092; font-size:0.95rem; margin-bottom:20px;">Your enquiry has been received. Our team will contact you within 24 hours regarding <strong id="modalSuccessProductName" style="color:#3B4C8A;"></strong>.</p>
+        <button type="button" class="btn-lc btn-primary-lc" id="modalDoneBtn" style="padding:10px 24px;">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js?v=single-cursor-15"></script>
+<script src="assets/js/star-burst.js"></script>
+<script>
+  (function() {
+    const modal = document.getElementById('enquireModal');
+    const closeBtn = document.getElementById('modalCloseBtn');
+    const doneBtn = document.getElementById('modalDoneBtn');
+    const form = document.getElementById('enquireModalForm');
+    const successMsg = document.getElementById('modalSuccessMsg');
+    const modalBadgeText = document.getElementById('modalBadgeText');
+    const modalService = document.getElementById('modalService');
+    const modalCustomServiceWrap = document.getElementById('modalCustomServiceWrap');
+    const modalCustomService = document.getElementById('modalCustomService');
+    const modalSubject = document.getElementById('modalSubject');
+    const modalSuccessProductName = document.getElementById('modalSuccessProductName');
+    const modalFormError = document.getElementById('modalFormError');
+    const modalSubmitBtn = document.getElementById('modalSubmitBtn');
+
+    if (modalService && modalCustomServiceWrap) {
+      modalService.addEventListener('change', function() {
+        if (this.value === 'Other') {
+          modalCustomServiceWrap.style.display = 'block';
+          if (modalCustomService) modalCustomService.focus();
+        } else {
+          modalCustomServiceWrap.style.display = 'none';
+          if (modalCustomService) modalCustomService.value = '';
+        }
+      });
+    }
+
+    function openModal(productName) {
+      if (!modal) return;
+      const prod = productName || 'Software Solution';
+      if (modalBadgeText) modalBadgeText.textContent = prod;
+      if (modalSuccessProductName) modalSuccessProductName.textContent = prod;
+
+      // Auto-fill and select the Service Interested In dropdown
+      if (modalService) {
+        let matched = false;
+        for (let i = 0; i < modalService.options.length; i++) {
+          if (modalService.options[i].value.trim().toLowerCase() === prod.trim().toLowerCase()) {
+            modalService.selectedIndex = i;
+            matched = true;
+            break;
+          }
+        }
+        if (!matched) {
+          const newOpt = document.createElement('option');
+          newOpt.value = prod;
+          newOpt.textContent = prod;
+          newOpt.selected = true;
+          modalService.appendChild(newOpt);
+        }
+      }
+
+      // Auto-fill Subject field
+      if (modalSubject) {
+        modalSubject.value = 'Enquiry regarding ' + prod;
+      }
+
+      if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+      if (modalCustomService) modalCustomService.value = '';
+
+      form.style.display = 'block';
+      successMsg.style.display = 'none';
+      modalFormError.classList.add('d-none');
+      modalSubmitBtn.disabled = false;
+      modalSubmitBtn.innerHTML = '<span>Send Message</span> <i class="fas fa-paper-plane"></i>';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => {
+        const nameInput = document.getElementById('modalName');
+        if (nameInput) nameInput.focus();
+      }, 100);
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        form.reset();
+        if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+        if (modalCustomService) modalCustomService.value = '';
+        form.style.display = 'block';
+        successMsg.style.display = 'none';
+        modalFormError.classList.add('d-none');
+      }, 300);
+    }
+
+    document.querySelectorAll('.showcase-enquire-btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const product = this.getAttribute('data-product') || 'Software Solution';
+        openModal(product);
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (doneBtn) doneBtn.addEventListener('click', closeModal);
+
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+        closeModal();
+      }
+    });
+
+    if (form) {
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        modalFormError.classList.add('d-none');
+        modalFormError.textContent = '';
+
+        const name = (document.getElementById('modalName').value || '').trim();
+        const email = (document.getElementById('modalEmail').value || '').trim();
+        const phone = (document.getElementById('modalPhone').value || '').trim();
+        let service = (modalService ? modalService.value : '') || 'General Inquiry';
+        if (service === 'Other' && modalCustomService && modalCustomService.value.trim() !== '') {
+          service = 'Other: ' + modalCustomService.value.trim();
+        }
+        const subject = (modalSubject ? modalSubject.value : '').trim();
+        const message = (document.getElementById('modalMessage').value || '').trim();
+
+        if (phone && !/^[0-9]{10}$/.test(phone)) {
+          modalFormError.textContent = 'Please enter a valid 10-digit mobile number.';
+          modalFormError.classList.remove('d-none');
+          return;
+        }
+
+        modalSubmitBtn.disabled = true;
+        modalSubmitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span> Sending...';
+
+        try {
+          const res = await fetch('submit-form.php', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              type: 'contact',
+              fields: {
+                name: name,
+                email: email,
+                phone: phone,
+                service: service,
+                subject: subject,
+                message: message
+              }
+            })
+          });
+
+          const data = await res.json();
+          if (res.ok && data.ok) {
+            form.style.display = 'none';
+            successMsg.style.display = 'block';
+          } else {
+            modalFormError.textContent = data.error || 'Failed to submit enquiry. Please try again or contact us directly.';
+            modalFormError.classList.remove('d-none');
+            modalSubmitBtn.disabled = false;
+            modalSubmitBtn.innerHTML = '<span>Send Message</span> <i class="fas fa-paper-plane"></i>';
+          }
+        } catch (err) {
+          console.error(err);
+          modalFormError.textContent = 'A network error occurred. Please try again.';
+          modalFormError.classList.remove('d-none');
+          modalSubmitBtn.disabled = false;
+          modalSubmitBtn.innerHTML = '<span>Send Message</span> <i class="fas fa-paper-plane"></i>';
+        }
+      });
+    }
+  })();
+</script>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>

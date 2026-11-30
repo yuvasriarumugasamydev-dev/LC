@@ -1,0 +1,508 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Showcase v2 - Life Changers Ind</title>
+  <link rel="icon" href="assets/logo/image-mark-transparent.png?v=logo-favicon-2" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css?v=christmas-active-hat-drop-1" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@800;900&display=swap');
+    
+    body {
+      background: #0A0D1F;
+      overflow-x: hidden;
+    }
+    
+    /* Hero Banner Section */
+    .showcase-banner {
+      background: #0A0D1F;
+      padding: 200px 0 120px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .showcase-banner::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 20% 30%, rgba(255, 80, 98, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(59, 76, 138, 0.08) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    
+    .banner-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(3.5rem, 9vw, 8rem);
+      font-weight: 900;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin: 0;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .banner-title .white-text {
+      color: #FFFFFF;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+    }
+    
+    /* SOLID GRADIENT TEXT - LIFE CHANGERS STYLE */
+    .banner-title .gradient-text {
+      background: linear-gradient(135deg, #FF5062 0%, #FF7B89 50%, #FFA875 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: relative;
+      display: inline-block;
+      filter: drop-shadow(0 4px 20px rgba(255, 80, 98, 0.6));
+    }
+    
+    /* Content Section */
+    .showcase-section {
+      background: #0A0D1F;
+      padding: 80px 0;
+      position: relative;
+    }
+    
+    .section-header {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+    
+    .section-title-big {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(3rem, 7vw, 6rem);
+      font-weight: 900;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 30px;
+    }
+    
+    .section-desc {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+    
+    /* Image Grid */
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin-top: 60px;
+    }
+    
+    .image-card {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: #141828;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .image-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 20px 60px rgba(255, 80, 98, 0.3);
+      border-color: rgba(255, 80, 98, 0.3);
+    }
+    
+    .image-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    
+    .image-card:hover img {
+      transform: scale(1.05);
+    }
+    
+    .image-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(10, 13, 31, 0.95) 0%, transparent 100%);
+      padding: 30px 20px;
+      transform: translateY(100%);
+      transition: transform 0.4s ease;
+    }
+    
+    .image-card:hover .image-overlay {
+      transform: translateY(0);
+    }
+    
+    .image-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #FF5062 0%, #FF7B89 50%, #FFA875 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+    
+    .image-desc {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    
+    /* Different Banner Styles */
+    .banner-style-1 {
+      background: #0A0D1F;
+      padding: 100px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .banner-style-1::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: 
+        repeating-linear-gradient(
+          45deg,
+          transparent,
+          transparent 10px,
+          rgba(255, 80, 98, 0.02) 10px,
+          rgba(255, 80, 98, 0.02) 20px
+        );
+    }
+    
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .showcase-banner {
+        padding: 140px 0 80px;
+      }
+      
+      .banner-title {
+        font-size: 3rem;
+        letter-spacing: 1px;
+      }
+      
+      .section-title-big {
+        font-size: 2.5rem;
+      }
+      
+      .image-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body><div id="scrollProgressBar"></div>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+      <div>
+        <div class="nav-logo-name">Life Changers Ind</div>
+        <div class="nav-logo-tag">Enlightenment to the Future</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="showcase-v2.html">Showcase</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions-group d-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <a href="https://wa.me/919486042369" class="nav-social-btn nav-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/lifechangersind/" class="nav-social-btn nav-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/lc.ind.50" class="nav-social-btn nav-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="nav-social-btn nav-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- BANNER 1: GRAPHICS DESIGN -->
+<section class="showcase-banner">
+  <div class="container position-relative">
+    <div class="text-center">
+      <h1 class="banner-title">
+        <span class="white-text">GRAPHICS</span><br>
+        <span class="gradient-text">DESIGN</span>
+      </h1>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: GRAPHICS DESIGN PORTFOLIO -->
+<section class="showcase-section">
+  <div class="container">
+    
+    <div class="section-header">
+      <h2 class="section-title-big">
+        <span style="color: #FFFFFF;">GRAPHICS</span> <span class="gradient-text">DESIGN</span>
+      </h2>
+      <p class="section-desc">
+        Creating stunning visual identities that captivate and convert. Our design expertise brings your brand to life with creativity and precision.
+      </p>
+    </div>
+    
+    <div class="image-grid">
+      
+      <div class="image-card">
+        <img src="2/2 (1).jpg" alt="Brand Identity Design">
+        <div class="image-overlay">
+          <h3 class="image-title">Brand Identity Design</h3>
+          <p class="image-desc">Comprehensive brand identity solutions including logo design and visual guidelines.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (2).jpg" alt="Marketing Collateral">
+        <div class="image-overlay">
+          <h3 class="image-title">Marketing Collateral</h3>
+          <p class="image-desc">Professional brochures, flyers, and promotional materials for your campaigns.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (3).jpg" alt="Social Media Graphics">
+        <div class="image-overlay">
+          <h3 class="image-title">Social Media Graphics</h3>
+          <p class="image-desc">Eye-catching social media posts and banners optimized for engagement.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (4).jpg" alt="UI/UX Design">
+        <div class="image-overlay">
+          <h3 class="image-title">UI/UX Design</h3>
+          <p class="image-desc">Intuitive user interfaces that enhance experience and drive conversions.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (5).jpg" alt="Packaging Design">
+        <div class="image-overlay">
+          <h3 class="image-title">Packaging Design</h3>
+          <p class="image-desc">Creative packaging solutions that make your products stand out.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (6).jpg" alt="Infographic Design">
+        <div class="image-overlay">
+          <h3 class="image-title">Infographic Design</h3>
+          <p class="image-desc">Transform complex data into visually appealing infographics.</p>
+        </div>
+      </div>
+      
+    </div>
+    
+  </div>
+</section>
+
+<!-- BANNER 2: DIGITAL FUTURE -->
+<section class="banner-style-1">
+  <div class="container position-relative">
+    <div class="text-center">
+      <h1 class="banner-title">
+        <span class="white-text">UNLOCK YOUR</span><br>
+        <span class="gradient-text">DIGITAL FUTURE</span>
+      </h1>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: DIGITAL FUTURE SERVICES -->
+<section class="showcase-section">
+  <div class="container">
+    
+    <div class="section-header">
+      <h2 class="section-title-big">
+        <span style="color: #FFFFFF;">UNLOCK YOUR</span><br>
+        <span class="gradient-text">DIGITAL FUTURE</span>
+      </h2>
+      <p class="section-desc">
+        Step into tomorrow with innovative solutions that drive growth, enhance efficiency, and unlock new possibilities for your business.
+      </p>
+    </div>
+    
+    <div class="image-grid">
+      
+      <div class="image-card">
+        <img src="2/2 (7).jpg" alt="AI Solutions">
+        <div class="image-overlay">
+          <h3 class="image-title">AI Solutions</h3>
+          <p class="image-desc">Harness artificial intelligence to automate processes and gain insights.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (8).jpg" alt="Cloud Solutions">
+        <div class="image-overlay">
+          <h3 class="image-title">Cloud Solutions</h3>
+          <p class="image-desc">Scalable cloud infrastructure that grows with your business.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (9).jpg" alt="Digital Transformation">
+        <div class="image-overlay">
+          <h3 class="image-title">Digital Transformation</h3>
+          <p class="image-desc">Modernize your operations and enhance customer experiences.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (10).jpg" alt="Web Development">
+        <div class="image-overlay">
+          <h3 class="image-title">Web Development</h3>
+          <p class="image-desc">High-performance websites built for the modern web.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (11).jpg" alt="Mobile Apps">
+        <div class="image-overlay">
+          <h3 class="image-title">Mobile Apps</h3>
+          <p class="image-desc">Native and cross-platform mobile applications.</p>
+        </div>
+      </div>
+      
+      <div class="image-card">
+        <img src="2/2 (12).jpg" alt="Digital Marketing">
+        <div class="image-overlay">
+          <h3 class="image-title">Digital Marketing</h3>
+          <p class="image-desc">Data-driven strategies that deliver measurable results.</p>
+        </div>
+      </div>
+      
+    </div>
+    
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section section-padding">
+  <div class="container content text-center">
+    <h2 class="section-title mb-3" style="font-size: clamp(2rem, 5vw, 3.5rem);">
+      Ready to Transform Your <span class="gradient-text">Digital Presence</span>?
+    </h2>
+    <p class="section-subtitle mx-auto mb-4" style="color: rgba(255,255,255,0.85); max-width: 700px;">
+      Let's collaborate to bring your vision to life with cutting-edge technology and creative excellence.
+    </p>
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <a href="contact.html" class="btn-lc btn-primary-lc">
+        Get in Touch <i class="fas fa-envelope"></i>
+      </a>
+      <a href="services.html" class="btn-lc btn-outline-lc">
+        View All Services <i class="fas fa-th"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="nav-logo mb-4 d-inline-flex" href="index.html">
+          <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+          <div class="ms-2">
+            <div class="nav-logo-name">Life Changers Ind</div>
+            <div class="nav-logo-tag">Enlightenment to the Future</div>
+          </div>
+        </a>
+        <p class="footer-desc">
+          A premier IT & Software Development Company delivering innovative digital solutions from Tirunelveli, Tamil Nadu to the world.
+        </p>
+        <div class="footer-social-links">
+          <a href="https://wa.me/919486042369" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/lifechangersind/" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/lc.ind.50" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+          <li><a href="team.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+          <li><a href="careers.html"><i class="fas fa-chevron-right"></i> Careers</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Services</h6>
+        <ul class="footer-links">
+          <li><a href="graphics-design.html"><i class="fas fa-chevron-right"></i> Graphics Design</a></li>
+          <li><a href="digital-marketing.html"><i class="fas fa-chevron-right"></i> Digital Marketing</a></li>
+          <li><a href="web-development.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+          <li><a href="app-development.html"><i class="fas fa-chevron-right"></i> App Development</a></li>
+          <li><a href="ai-solutions.html"><i class="fas fa-chevron-right"></i> AI Solutions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact Info</h6>
+        <ul class="footer-contact-info">
+          <li><i class="fas fa-map-marker-alt"></i> Tirunelveli, Tamil Nadu, India</li>
+          <li><i class="fa-solid fa-phone"></i> +91 94860 42369</li>
+          <li><i class="fas fa-envelope"></i> info@lifechangersind.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Life Changers Ind. All rights reserved.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js?v=single-cursor-15"></script>
+<script>
+  // Scroll Progress Bar
+  window.addEventListener('scroll', () => {
+    const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+    document.getElementById('scrollProgressBar').style.width = scrolled + '%';
+  });
+
+  // Navbar scroll effect
+  const navbar = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+</script>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>

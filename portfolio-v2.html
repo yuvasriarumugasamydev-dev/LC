@@ -1,0 +1,726 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Life Changers Ind | 9999+ Successful Projects</title>
+  <meta name="description" content="Explore our portfolio of 9999+ successful client projects across various industries">
+  <link rel="icon" href="assets/logo/image-mark-transparent.png?v=logo-favicon-2" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css?v=christmas-active-hat-drop-1" rel="stylesheet">
+  <style>
+    /* Portfolio Card Design */
+    .portfolio-card {
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 8px 30px rgba(15, 22, 56, 0.08);
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      border: 1px solid rgba(84, 103, 181, 0.1);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .portfolio-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 48px rgba(255, 80, 98, 0.15);
+      border-color: rgba(255, 80, 98, 0.3);
+    }
+    
+    .client-logo-box {
+      width: 100%;
+      height: 160px;
+      background: linear-gradient(135deg, #F7F9FF 0%, #F0F4FF 100%);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      padding: 16px;
+      border: 1px solid rgba(84, 103, 181, 0.08);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .client-logo-box::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 80, 98, 0.05) 0%, transparent 50%);
+    }
+    
+    .client-logo-box img {
+      max-width: 85%;
+      max-height: 85%;
+      object-fit: contain;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .project-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #0F1638;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    
+    .project-type {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, rgba(59, 76, 138, 0.08) 0%, rgba(255, 80, 98, 0.08) 100%);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #3B4C8A;
+    }
+    
+    .project-type i {
+      color: #FF5062;
+      font-size: 0.75rem;
+    }
+    
+    .project-description {
+      display: none;
+      color: #4A5578;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+    
+    .portfolio-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: auto;
+    }
+    
+    .btn-view {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 16px;
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      color: #FFFFFF;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(59, 76, 138, 0.25);
+      transition: all 0.3s ease;
+      border: none;
+    }
+    
+    .btn-view:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255, 80, 98, 0.35);
+      color: #FFFFFF;
+    }
+    
+    .btn-enquire {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 16px;
+      background: #FFFFFF;
+      border: 2px solid transparent;
+      background: linear-gradient(#ffffff, #ffffff) padding-box,
+                  linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%) border-box;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      color: #3B4C8A;
+    }
+    
+    .btn-enquire:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 80, 98, 0.18);
+      background: linear-gradient(135deg, rgba(59, 76, 138, 0.04) 0%, rgba(255, 80, 98, 0.04) 100%);
+      color: #FF5062;
+    }
+    
+    .portfolio-section {
+      padding: 90px 0;
+      background: #F8FAFD;
+    }
+    
+    .section-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    
+
+    
+    @media (max-width: 768px) {
+      .portfolio-section {
+        padding: 60px 0;
+      }
+      
+      .client-logo-box {
+        height: 130px;
+      }
+      
+      .project-title {
+        font-size: 1.15rem;
+      }
+      
+      .portfolio-actions {
+        flex-direction: column;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body><div id="scrollProgressBar"></div>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+      <div>
+        <div class="nav-logo-name">Life Changers Ind</div>
+        <div class="nav-logo-tag">Enlightenment to the Future</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Our Products</a></li>
+        <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions-group d-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <a href="https://wa.me/919486042369" class="nav-social-btn nav-social-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/lifechangersind/" class="nav-social-btn nav-social-ig" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/lc.ind.50" class="nav-social-btn nav-social-fb" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="nav-social-btn nav-social-li" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="portfolio-page-hero" data-star-burst>
+  <div class="container content text-center">
+    <h1>Our <span class="gradient-text">Portfolio</span></h1>
+    <div class="hero-tagline">Crafting Digital Excellence Across Web, App &amp; Cloud</div>
+    <div class="breadcrumb-lc mt-2"><a href="index.html">Home</a><span>/</span><span style="color:#FF7B89">Portfolio</span></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section class="portfolio-section">
+  <div class="container">
+    
+    <div class="row g-4">
+      
+      <!-- 1. CSI Bell Pins -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 8.png" alt="CSI Bell Pins logo">
+          </div>
+          <div class="project-type"><i class="fas fa-globe"></i> Website & Digital Marketing</div>
+          <h3 class="project-title">CSI Bell Pins</h3>
+          <p class="project-description">Professional website development with comprehensive digital marketing strategy to enhance online presence.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 2. Rhythm Musical Instruments -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 2.png" alt="Rhythm Musical Instruments logo">
+          </div>
+          <div class="project-type"><i class="fas fa-music"></i> Website & Digital Marketing</div>
+          <h3 class="project-title">Rhythm Musical Instruments</h3>
+          <p class="project-description">E-commerce website for musical instruments with digital marketing campaigns.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 3. Royal Kids Chess Academy -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 3.png" alt="Royal Kids Chess Academy logo">
+          </div>
+          <div class="project-type"><i class="fas fa-chess"></i> Website</div>
+          <h3 class="project-title">Royal Kids Chess Academy</h3>
+          <p class="project-description">Educational website with registration system and online learning resources.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 4. Yexus Green Resort -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 4.png" alt="Yexus Green Resort logo">
+          </div>
+          <div class="project-type"><i class="fas fa-hotel"></i> Website</div>
+          <h3 class="project-title">Yexus Green Resort</h3>
+          <p class="project-description">Resort booking website with gallery, amenities showcase and online reservations.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 5. Murugu Mahal -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 5.png" alt="Murugu Mahal logo">
+          </div>
+          <div class="project-type"><i class="fas fa-bullhorn"></i> Digital Marketing</div>
+          <h3 class="project-title">Murugu Mahal</h3>
+          <p class="project-description">Comprehensive digital marketing campaigns for event venue and catering services.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 6. Myopathy Kappagam -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 7.png" alt="Myopathy Kappagam logo">
+          </div>
+          <div class="project-type"><i class="fas fa-laptop-medical"></i> Website, App & Software</div>
+          <h3 class="project-title">Myopathy Kappagam</h3>
+          <p class="project-description">Complete healthcare solution with website, mobile app and patient management software.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 7. Bagavath UCCS -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 6.png" alt="Bagavath UCCS logo">
+          </div>
+          <div class="project-type"><i class="fas fa-globe"></i> Website</div>
+          <h3 class="project-title">Bagavath UCCS</h3>
+          <p class="project-description">Corporate website for cooperative credit society with member portal.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 8. Bhogar Bakers -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 9.png" alt="Bhogar Bakers logo">
+          </div>
+          <div class="project-type"><i class="fas fa-paint-brush"></i> Graphic Designs</div>
+          <h3 class="project-title">Bhogar Bakers</h3>
+          <p class="project-description">Complete branding and graphic design package including logo, packaging and marketing materials.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 9. Sam Skin Clinic -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/image copy 10.png" alt="Sam Skin Clinic logo">
+          </div>
+          <div class="project-type"><i class="fas fa-bullhorn"></i> Digital Marketing</div>
+          <h3 class="project-title">Sam Skin Clinic and Aesthetic Centre</h3>
+          <p class="project-description">Strategic digital marketing campaigns for skincare and aesthetic services.</p>
+          <div class="portfolio-actions">
+            <a href="#" class="btn-view"><i class="fas fa-eye"></i> View</a>
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 10. El Shaddai Nursing Home -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/el_shaddai.png" alt="El Shaddai Nursing Home logo">
+          </div>
+          <div class="project-type"><i class="fas fa-hospital"></i> Healthcare &amp; Clinic</div>
+          <h3 class="project-title">El Shaddai Nursing Home</h3>
+          <p class="project-description">Healthcare website with online appointment booking and comprehensive digital marketing.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 11. Dr. John Dental Clinic -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/john_dental.png" alt="Dr. John Dental Clinic logo">
+          </div>
+          <div class="project-type"><i class="fas fa-tooth"></i> Healthcare Website</div>
+          <h3 class="project-title">Dr. John Dental Clinic</h3>
+          <p class="project-description">Dental clinic website with service details and patient appointment booking.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 12. MSM Bakery & Sweets -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/msm_bakery.png" alt="MSM Bakery &amp; Sweets logo">
+          </div>
+          <div class="project-type"><i class="fas fa-bread-slice"></i> Branding &amp; Digital Marketing</div>
+          <h3 class="project-title">MSM Bakery &amp; Sweets</h3>
+          <p class="project-description">Social media marketing and complete digital brand strategy for confectionery.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 13. Coffee Haus Cafe & Eatery -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/coffee_haus.png" alt="Coffee Haus Cafe &amp; Eatery logo">
+          </div>
+          <div class="project-type"><i class="fas fa-coffee"></i> Graphic Design &amp; Branding</div>
+          <h3 class="project-title">Coffee Haus Cafe &amp; Eatery</h3>
+          <p class="project-description">Complete branding package with menu design, visual identity and promotional materials.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 14. JB Express -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/jb_express.png" alt="JB Express logo">
+          </div>
+          <div class="project-type"><i class="fas fa-shipping-fast"></i> Logistics &amp; Courier Portal</div>
+          <h3 class="project-title">JB Express</h3>
+          <p class="project-description">Express parcel delivery and courier logistics portal with shipment booking services.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 15. Success Academy Study Centre (SASC) -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/sasc.png" alt="Success Academy Study Centre logo">
+          </div>
+          <div class="project-type"><i class="fas fa-graduation-cap"></i> Education &amp; Coaching</div>
+          <h3 class="project-title">Success Academy Study Centre</h3>
+          <p class="project-description">Comprehensive coaching institute portal for academic excellence and competitive job training.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 16. Admission Abroad -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/admission_abroad.png" alt="Admission Abroad logo">
+          </div>
+          <div class="project-type"><i class="fas fa-university"></i> Overseas Education Consultancy</div>
+          <h3 class="project-title">Admission Abroad</h3>
+          <p class="project-description">International study overseas consulting platform for university admissions and visa guidance.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 17. Athichan's Homestay -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/athichan_homestay.png" alt="Athichan's Homestay logo">
+          </div>
+          <div class="project-type"><i class="fas fa-umbrella-beach"></i> Hospitality &amp; Tourism</div>
+          <h3 class="project-title">Athichan's Homestay</h3>
+          <p class="project-description">Resort homestay booking website with amenities showcase, lake view gallery and reservations.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 18. Shining Contracting -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/shining_contracting.png" alt="Shining Contracting logo">
+          </div>
+          <div class="project-type"><i class="fas fa-hard-hat"></i> Civil Contracting &amp; Construction</div>
+          <h3 class="project-title">Shining Contracting</h3>
+          <p class="project-description">Commercial contracting and engineering construction firm showcase with project portfolio.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 19. Seen Advisory -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/seen_advisory.png" alt="Seen Advisory logo">
+          </div>
+          <div class="project-type"><i class="fas fa-chart-line"></i> Corporate Financial Advisory</div>
+          <h3 class="project-title">Seen Advisory</h3>
+          <p class="project-description">Strategic corporate financial planning, advisory solutions and management consultancy.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 20. Value Star -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/value_star.png" alt="Value Star logo">
+          </div>
+          <div class="project-type"><i class="fas fa-star"></i> Retail &amp; Commercial Solutions</div>
+          <h3 class="project-title">Value Star</h3>
+          <p class="project-description">Modern retail and commercial goods brand with digital marketing and multi-channel presence.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 21. Zenad -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/zenad.png" alt="Zenad logo">
+          </div>
+          <div class="project-type"><i class="fas fa-network-wired"></i> Enterprise IT &amp; Cloud</div>
+          <h3 class="project-title">Zenad</h3>
+          <p class="project-description">Bilingual IT infrastructure, software solutions and enterprise cloud technology development.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 22. Future Elements -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/future.png" alt="Future Elements logo">
+          </div>
+          <div class="project-type"><i class="fas fa-microchip"></i> Next-Gen Tech &amp; Software</div>
+          <h3 class="project-title">Future Elements</h3>
+          <p class="project-description">Innovative smart technology systems, digital automation, and forward-looking software tools.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 23. RHFCC Infrastructure -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/rhfcc.png" alt="RHFCC Infrastructure logo">
+          </div>
+          <div class="project-type"><i class="fas fa-city"></i> Real Estate &amp; Architecture</div>
+          <h3 class="project-title">RHFCC Infrastructure</h3>
+          <p class="project-description">Premier urban architecture, real estate development, and residential construction showcase.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 24. Royal Star Enterprises -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/royal_star.png" alt="Royal Star Enterprises logo">
+          </div>
+          <div class="project-type"><i class="fas fa-crown"></i> Trading &amp; Global Services</div>
+          <h3 class="project-title">Royal Star Enterprises</h3>
+          <p class="project-description">Global commercial trading, import-export solutions, and strategic business operations.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 25. AAC Group -->
+      <div class="col-lg-4 col-md-6">
+        <div class="portfolio-card">
+          <div class="client-logo-box">
+            <img src="Logos/cleaned/aac.png" alt="AAC Group logo">
+          </div>
+          <div class="project-type"><i class="fas fa-layer-group"></i> Diversified Enterprise</div>
+          <h3 class="project-title">AAC Group</h3>
+          <p class="project-description">Multi-sector business conglomerate platform with venture portfolio and stakeholder services.</p>
+          <div class="portfolio-actions">
+            <a href="contact.html" class="btn-enquire"><i class="fas fa-paper-plane"></i> Enquire</a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+    
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section section-padding">
+  <div class="container content text-center">
+    <h2 class="section-title mb-3">
+      Want to Be Our <span class="gradient-text">Next Success Story</span>?
+    </h2>
+    <p class="section-subtitle mx-auto mb-4" style="color: rgba(255,255,255,0.85);">
+      Join 1999+ happy clients who have transformed their businesses with our solutions.
+    </p>
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <a href="contact.html" class="btn-lc btn-primary-lc">
+        Start Your Project <i class="fas fa-arrow-right"></i>
+      </a>
+      <a href="services.html" class="btn-lc btn-outline-lc">
+        Our Services <i class="fas fa-briefcase"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="nav-logo mb-4 d-inline-flex" href="index.html">
+          <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+          <div class="ms-2">
+            <div class="nav-logo-name">Life Changers Ind</div>
+            <div class="nav-logo-tag">Enlightenment to the Future</div>
+          </div>
+        </a>
+        <p class="footer-desc">
+          A premier IT & Software Development Company delivering innovative digital solutions.
+        </p>
+        <div class="footer-social-links">
+          <a href="https://wa.me/919486042369" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/lifechangersind/" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/lc.ind.50" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="portfolio-full.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Services</h6>
+        <ul class="footer-links">
+          <li><a href="graphics-design.html"><i class="fas fa-chevron-right"></i> Graphics Design</a></li>
+          <li><a href="web-development.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+          <li><a href="app-development.html"><i class="fas fa-chevron-right"></i> App Development</a></li>
+          <li><a href="ai-solutions.html"><i class="fas fa-chevron-right"></i> AI Solutions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact</h6>
+        <ul class="footer-contact-info">
+          <li><i class="fas fa-map-marker-alt"></i> Tirunelveli, Tamil Nadu</li>
+          <li><i class="fas fa-phone-alt"></i> +91 94860 42369</li>
+          <li><i class="fas fa-envelope"></i> info@lifechangersind.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Life Changers Ind. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js?v=single-cursor-15"></script>
+<script src="assets/js/star-burst.js"></script>
+<script>
+  window.addEventListener('scroll', () => {
+    const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+    document.getElementById('scrollProgressBar').style.width = scrolled + '%';
+  });
+  
+  const navbar = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+</script>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>

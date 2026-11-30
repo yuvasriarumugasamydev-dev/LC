@@ -1,0 +1,15 @@
+RewriteEngine On
+DirectoryIndex index.html index.php
+
+# Keep existing files and folders (images, stylesheets, uploads, and pages).
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Serve matching PHP or HTML pages for clean URLs, both at the domain root
+# and when the site is installed in a subfolder. No RewriteBase is required.
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L]
+
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]

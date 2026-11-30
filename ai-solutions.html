@@ -1,0 +1,1137 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>if(/\.(html|php)$/i.test(location.pathname)){history.replaceState(null,'',(location.pathname.replace(/\.(html|php)$/i,'').replace(/\/index$/i,'')||'/')+location.search+location.hash);}</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Solutions for Businesses | Life Changers Ind, Tirunelveli</title>
+  <meta name="description" content="Explore practical AI solutions from Life Changers Ind, including AI chatbots and business automation for companies in Tirunelveli and across India.">
+  <link rel="icon" href="assets/logo/image-mark-transparent.png?v=logo-favicon-2" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="css/style.css?v=christmas-active-hat-drop-1" rel="stylesheet">
+
+  <style>
+    /* ENQUIRE POPUP MODAL STYLES */
+    .enquire-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 14, 40, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .enquire-modal-backdrop.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .enquire-modal-dialog {
+      background: #ffffff;
+      width: 100%;
+      max-width: 620px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: 24px;
+      box-shadow: 0 25px 70px rgba(10, 16, 48, 0.35);
+      border: 1px solid rgba(59, 76, 138, 0.14);
+      overflow: hidden;
+      transform: scale(0.92) translateY(20px);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .enquire-modal-backdrop.active .enquire-modal-dialog {
+      transform: scale(1) translateY(0);
+    }
+    .enquire-modal-header {
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid #edf0f8;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      background: #fafbff;
+      flex-shrink: 0;
+    }
+    .enquire-modal-title-wrap h3 {
+      margin: 0 0 4px 0;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0f1638;
+    }
+    .enquire-modal-title-wrap p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #637092;
+    }
+    .enquire-modal-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, rgba(59, 76, 138, 0.1), rgba(255, 80, 98, 0.12));
+      color: #ff5062;
+      border: 1px solid rgba(255, 80, 98, 0.2);
+      margin-bottom: 6px;
+    }
+    .enquire-modal-close {
+      background: #edf1fb;
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      color: #556085;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+    .enquire-modal-close:hover {
+      background: #ff5062;
+      color: #fff;
+      transform: rotate(90deg);
+    }
+    .enquire-modal-body {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+    }
+    .enquire-form-group {
+      margin-bottom: 16px;
+    }
+    .enquire-form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #273456;
+      margin-bottom: 6px;
+    }
+    .enquire-form-label span.req {
+      color: #ff5062;
+    }
+    .enquire-form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #dfe5f2;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      color: #0f1638;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      box-sizing: border-box;
+      font-family: inherit;
+      background-color: #ffffff;
+    }
+    .enquire-form-control:focus {
+      border-color: #3b4c8a;
+      box-shadow: 0 0 0 3px rgba(59, 76, 138, 0.12);
+    }
+    select.enquire-form-control {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%233B4C8A' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 38px;
+      cursor: pointer;
+    }
+    .enquire-submit-btn {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #3B4C8A 0%, #FF5062 100%);
+      color: #ffffff;
+      border: none;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 22px rgba(59, 76, 138, 0.28);
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+    .enquire-submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(255, 80, 98, 0.35);
+    }
+    .enquire-submit-btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .enquire-success-msg {
+      display: none;
+      text-align: center;
+      padding: 24px 10px;
+    }
+    .enquire-success-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(37, 211, 102, 0.12);
+      color: #25D366;
+      font-size: 2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    /* Common Card Enquiry Button Style */
+    .card-enquire-btn,
+    .open-enquiry-modal {
+      background: linear-gradient(135deg, #273C82 0%, #A855F7 55%, #FF5062 100%);
+      border: 1px solid transparent;
+      border-radius: 999px;
+      padding: 10px 17px;
+      cursor: pointer;
+      font-family: inherit;
+      color: #FFFFFF;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 6px 16px rgba(63, 81, 153, .22);
+      transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+      text-decoration: none;
+    }
+    .card-enquire-btn:hover,
+    .open-enquiry-modal:hover {
+      color: #FFFFFF;
+      background: linear-gradient(135deg, #FF5062 0%, #A855F7 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 9px 20px rgba(168, 85, 247, .3);
+    }
+    /* Custom Futuristic Styling for AI Solutions */
+    .ai-hero {
+      background: radial-gradient(circle at top right, rgba(168, 85, 247, 0.18), transparent 45%),
+                  radial-gradient(circle at bottom left, rgba(0, 196, 255, 0.15), transparent 45%),
+                  linear-gradient(135deg, #070A1C 0%, #0E1236 55%, #181545 100%);
+      padding: 90px 0 60px;
+      position: relative;
+      overflow: hidden;
+      color: #FFFFFF;
+    }
+    .ai-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 36px 36px;
+      pointer-events: none;
+    }
+    .ai-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(168, 85, 247, 0.14);
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      border-radius: 100px;
+      padding: 7px 22px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #C084FC;
+      margin-bottom: 22px;
+      box-shadow: 0 0 20px rgba(168, 85, 247, 0.2);
+    }
+    .ai-hero-title {
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      font-weight: 900;
+      line-height: 1.15;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+    }
+    .ai-hero-tagline {
+      font-size: clamp(1.1rem, 2.2vw, 1.45rem);
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #FF5062 0%, #A855F7 50%, #00C4FF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 22px;
+      display: inline-block;
+    }
+    .ai-hero-desc {
+      font-size: 1.1rem;
+      color: #B2BDDB;
+      line-height: 1.85;
+      max-width: 620px;
+      margin-bottom: 34px;
+    }
+    .ai-stat-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      padding: 16px 20px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .ai-stat-pill:hover {
+      transform: translateY(-4px);
+      border-color: rgba(168, 85, 247, 0.4);
+      background: rgba(255, 255, 255, 0.09);
+    }
+    .ai-stat-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      flex-shrink: 0;
+    }
+    .ai-stat-val {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.1;
+      font-family: var(--font-head);
+    }
+    .ai-stat-lbl {
+      font-size: 0.76rem;
+      color: #9098BF;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    /* Core AI Card */
+    .ai-pillar-card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      padding: 40px 34px;
+      border: 1.5px solid rgba(84, 103, 181, 0.14);
+      box-shadow: 0 14px 40px rgba(15, 22, 56, 0.05);
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+    .ai-pillar-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: var(--ai-border-gradient, linear-gradient(90deg, #A855F7, #00C4FF));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease;
+    }
+    .ai-pillar-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 50px rgba(15, 22, 56, 0.12);
+      border-color: rgba(168, 85, 247, 0.35);
+    }
+    .ai-pillar-card:hover::before {
+      transform: scaleX(1);
+    }
+    .ai-card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .ai-card-icon {
+      width: 66px;
+      height: 66px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.85rem;
+      transition: transform 0.35s ease;
+    }
+    .ai-pillar-card:hover .ai-card-icon {
+      transform: scale(1.1) rotate(4deg);
+    }
+    .ai-card-badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 50px;
+      white-space: nowrap;
+    }
+    .ai-card-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #0F1638;
+      margin-bottom: 14px;
+      line-height: 1.3;
+    }
+    .ai-card-desc {
+      font-size: 0.94rem;
+      color: #4A5578;
+      line-height: 1.8;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    /* Sub feature items */
+    .ai-feature-item {
+      padding: 12px 16px;
+      background: #F8FAFD;
+      border-radius: 14px;
+      margin-bottom: 10px;
+      border: 1px solid rgba(84, 103, 181, 0.08);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: #1E293B;
+    }
+    .ai-feature-item i {
+      color: #10B981;
+      margin-top: 3px;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .ai-feature-item strong {
+      color: #0F1638;
+      display: inline-block;
+      margin-right: 4px;
+    }
+
+    /* Why Choose AI Cards */
+    .why-ai-card {
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 32px 26px;
+      border: 1.5px solid rgba(84, 103, 181, 0.14);
+      box-shadow: 0 10px 28px rgba(15, 22, 56, 0.04);
+      height: 100%;
+      transition: all 0.35s ease;
+    }
+    .why-ai-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 45px rgba(15, 22, 56, 0.1);
+      border-color: rgba(168, 85, 247, 0.3);
+    }
+    .why-ai-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 18px;
+    }
+
+    /* Interactive Simulation Box */
+    .ai-sim-box {
+      background: rgba(12, 16, 42, 0.95);
+      border: 1.5px solid rgba(168, 85, 247, 0.3);
+      border-radius: 24px;
+      padding: 24px;
+      color: #FFFFFF;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    .chat-bubble-ai {
+      background: rgba(168, 85, 247, 0.2);
+      border: 1px solid rgba(168, 85, 247, 0.4);
+      border-radius: 16px 16px 16px 4px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+      color: #E2E8F0;
+    }
+    .chat-bubble-user {
+      background: rgba(0, 196, 255, 0.15);
+      border: 1px solid rgba(0, 196, 255, 0.35);
+      border-radius: 16px 16px 4px 16px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+      margin-left: auto;
+      max-width: 80%;
+      color: #E2E8F0;
+      text-align: right;
+    }
+  </style>
+  <link rel="stylesheet" href="css/guided-chatbot.css?v=no-extra-hat-2">
+  <meta name="keywords" content="AI solutions India, AI chatbot development, business automation, AI development Tirunelveli, artificial intelligence services">
+  <link rel="canonical" href="https://www.lifechangersind.com/ai-solutions">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Life Changers Ind">
+  <meta property="og:title" content="AI Solutions for Businesses | Life Changers Ind, Tirunelveli">
+  <meta property="og:description" content="Explore practical AI solutions from Life Changers Ind, including AI chatbots and business automation for companies in Tirunelveli and across India.">
+  <meta property="og:url" content="https://www.lifechangersind.com/ai-solutions">
+  <meta property="og:image" content="https://www.lifechangersind.com/assets/logo/image.png">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI Solutions for Businesses | Life Changers Ind, Tirunelveli">
+  <meta name="twitter:description" content="Explore practical AI solutions from Life Changers Ind, including AI chatbots and business automation for companies in Tirunelveli and across India.">
+  <meta name="twitter:image" content="https://www.lifechangersind.com/assets/logo/image.png">
+  <link rel="stylesheet" href="css/christmas-decor.css?v=6-snowflake-corners">
+</head>
+<body><div id="scrollProgressBar"></div>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+      <div>
+        <div class="nav-logo-name">Life Changers Ind</div>
+        <div class="nav-logo-tag">Enlightenment to the Future</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Our Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions-group d-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <a href="https://wa.me/919486042369" class="nav-social-btn nav-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/lifechangersind/" class="nav-social-btn nav-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/lc.ind.50" class="nav-social-btn nav-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="nav-social-btn nav-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="ai-hero">
+  <div class="container position-relative text-center" style="z-index: 2;">
+    <h1 class="ai-hero-title mt-3">
+      AI <span class="gradient-text">SOLUTIONS</span>
+    </h1>
+    <div class="ai-hero-tagline">
+      THE AI UPRISING IS HERE.
+    </div>
+    <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+      <a href="#ai-capabilities" class="btn-lc btn-primary-lc">
+        Explore AI Solutions <i class="fas fa-arrow-down"></i>
+      </a>
+      <a href="https://wa.me/919486042369?text=Hi%20Life%20Changers%20IND,%20I%20want%20to%20implement%20AI%20Chatbots%20and%20Automation!" target="_blank" class="btn-lc btn-outline-lc">
+        <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem;"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BREADCRUMB BAR -->
+<div style="background:#FFFFFF;border-bottom:1px solid rgba(84,103,181,0.12);padding:14px 0;">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <div class="breadcrumb-lc mb-0">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="services.html">Services</a>
+        <span>/</span>
+        <span style="color:var(--clr-accent);font-weight:700;">AI Solutions</span>
+      </div>
+      <div class="d-none d-md-flex align-items-center gap-3" style="font-size:0.86rem;color:#4A5578;">
+        <span><i class="fas fa-microchip text-primary"></i> Neural Natural Language Processing</span>
+        <span>&bull;</span>
+        <span><i class="fas fa-headset text-success"></i> Automated Voice &amp; Chat</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CORE AI CAPABILITIES SECTION (Directly From Poster) -->
+<section id="ai-capabilities" class="section-padding" style="background:#F8FAFD;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag" style="background:rgba(168,85,247,0.12);border-color:rgba(168,85,247,0.28);color:#A855F7;margin:0 auto 16px;">
+        Core AI Offerings
+      </div>
+      <h2 class="section-title">
+        Intelligent Automation <span class="gradient-text">Built For Scale</span>
+      </h2>
+      <div class="divider center"></div>
+      <p class="section-subtitle" style="margin:0 auto;">
+        Our AI-driven tools deliver smarter communication, faster responses, and measurable results&mdash;helping businesses stay ahead in a digital-first world.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- 01. AI CHATBOTS -->
+      <div class="col-lg-6">
+        <div class="ai-pillar-card" style="--ai-border-gradient: linear-gradient(90deg, #A855F7, #FF5062);">
+          <div class="ai-card-header">
+            <div class="ai-card-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;">
+              <i class="fas fa-comments"></i>
+            </div>
+            <span class="ai-card-badge" style="background:rgba(168,85,247,0.1);color:#A855F7;border:1px solid rgba(168,85,247,0.25);">
+              Autonomous Pillar 01
+            </span>
+          </div>
+
+          <h3 class="ai-card-title">AI Chatbots</h3>
+          <p class="ai-card-desc">
+            Our AI Chatbots provide instant, intelligent customer support across websites, apps, and social media platforms. They are built to understand queries, provide accurate answers, and guide users seamlessly&mdash;reducing wait times and improving satisfaction.
+          </p>
+
+          <div>
+            <div class="ai-feature-item">
+              <i class="fas fa-clock"></i>
+              <div><strong>24/7 Availability:</strong> Always ready to assist customers, day or night, with zero downtime.</div>
+            </div>
+            <div class="ai-feature-item">
+              <i class="fas fa-user-check"></i>
+              <div><strong>Personalized Responses:</strong> Tailored interactions based on customer behavior, history, and preferences.</div>
+            </div>
+            <div class="ai-feature-item">
+              <i class="fas fa-network-wired"></i>
+              <div><strong>Multi-Platform Integration:</strong> Works across websites, mobile applications, and messaging channels.</div>
+            </div>
+            <div class="ai-feature-item">
+              <i class="fas fa-funnel-dollar"></i>
+              <div><strong>Lead Generation:</strong> Captures qualified inquiries and converts them directly into potential business revenue.</div>
+            </div>
+            <div class="ai-feature-item">
+              <i class="fas fa-hand-holding-usd"></i>
+              <div><strong>Cost Efficiency:</strong> Reduces the need for large human support teams while maintaining top-tier service.</div>
+            </div>
+          </div>
+          <button type="button" class="open-enquiry-modal mt-4" data-service="AI Chatbots" data-title="AI Chatbots" data-subject="Enquiry for AI Chatbot Solutions">Enquire About Chatbots <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- 02. AI MESSAGING & TELECALLING -->
+      <div class="col-lg-6">
+        <div class="ai-pillar-card" style="--ai-border-gradient: linear-gradient(90deg, #00C4FF, #3F5199);">
+          <div class="ai-card-header">
+            <div class="ai-card-icon" style="background:rgba(0,196,255,0.12);color:#00C4FF;">
+              <i class="fas fa-phone-volume"></i>
+            </div>
+            <span class="ai-card-badge" style="background:rgba(0,196,255,0.1);color:#00C4FF;border:1px solid rgba(0,196,255,0.25);">
+              Autonomous Pillar 02
+            </span>
+          </div>
+
+          <h3 class="ai-card-title">AI Messaging &amp; Telecalling</h3>
+          <p class="ai-card-desc">
+            Our AI Messaging &amp; Telecalling solutions combine automated communication across calls and messages to deliver faster, smarter customer engagement. From lead generation to customer support, these tools ensure businesses connect with clients professionally and at scale.
+          </p>
+
+          <div>
+            <div class="ai-feature-item">
+              <i class="fas fa-bullhorn"></i>
+              <div><strong>Automated Outreach:</strong> Send personalized messages and make calls simultaneously to reach more customers.</div>
+            </div>
+            <div class="ai-feature-item">
+              <i class="fas fa-comment-dots"></i>
+              <div><strong>Multi-Channel Engagement:</strong> Communicate via SMS, WhatsApp, email, and voice calls for maximum impact.</div>
+            </div>
+            <div class="ai-feature-item">
+              <i class="fas fa-headset"></i>
+              <div><strong>Customer Support:</strong> Provide consistent, accurate information without frustrating long wait times.</div>
+            </div>
+            <div class="ai-feature-item">
+              <i class="fas fa-chart-pie"></i>
+              <div><strong>Data Insights:</strong> Record and analyze interactions in real time to improve strategies and customer experiences.</div>
+            </div>
+            <div class="ai-feature-item">
+              <i class="fas fa-expand-arrows-alt"></i>
+              <div><strong>Scalability:</strong> Expand outreach seamlessly to millions of clients without increasing manpower or costs.</div>
+            </div>
+          </div>
+          <button type="button" class="open-enquiry-modal mt-4" data-service="AI Messaging &amp; Telecalling" data-title="AI Messaging &amp; Telecalling" data-subject="Enquiry for AI Messaging &amp; Telecalling">Enquire About Automation <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: WHY CHOOSE AI SOLUTIONS FROM LIFE CHANGERS IND? (Directly from Poster) -->
+<section class="section-padding" style="background:#FFFFFF;border-top:1px solid rgba(84,103,181,0.12);border-bottom:1px solid rgba(84,103,181,0.12);">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag" style="margin:0 auto 16px;">The Competitive Advantage</div>
+      <h2 class="section-title">
+        Why Choose AI Solutions From <span class="gradient-text">Life Changers IND?</span>
+      </h2>
+      <div class="divider center"></div>
+      <p class="section-subtitle" style="margin:0 auto;">
+        Engineered to supercharge operational efficiency and maximize customer satisfaction through modern artificial intelligence.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Efficiency -->
+      <div class="col-md-6 col-lg-3">
+        <div class="why-ai-card">
+          <div class="why-ai-icon" style="background:rgba(0,196,255,0.12);color:#00C4FF;">
+            <i class="fas fa-tachometer-alt"></i>
+          </div>
+          <h4 style="font-weight:800;color:#0F1638;margin-bottom:10px;">Efficiency</h4>
+          <p style="font-size:0.9rem;color:#4A5578;line-height:1.7;margin-bottom:0;">
+            Automate repetitive tasks and manual processes, freeing up valuable human resources for strategic business innovation.
+          </p>
+        </div>
+      </div>
+
+      <!-- Scalability -->
+      <div class="col-md-6 col-lg-3">
+        <div class="why-ai-card">
+          <div class="why-ai-icon" style="background:rgba(168,85,247,0.12);color:#A855F7;">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h4 style="font-weight:800;color:#0F1638;margin-bottom:10px;">Scalability</h4>
+          <p style="font-size:0.9rem;color:#4A5578;line-height:1.7;margin-bottom:0;">
+            Handle thousands of customer interactions simultaneously without compromising responsiveness, accuracy, or quality.
+          </p>
+        </div>
+      </div>
+
+      <!-- Innovation -->
+      <div class="col-md-6 col-lg-3">
+        <div class="why-ai-card">
+          <div class="why-ai-icon" style="background:rgba(255,80,98,0.12);color:#FF5062;">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h4 style="font-weight:800;color:#0F1638;margin-bottom:10px;">Innovation</h4>
+          <p style="font-size:0.9rem;color:#4A5578;line-height:1.7;margin-bottom:0;">
+            Stay leagues ahead of competitors with cutting-edge conversational models, sentiment analysis, and intelligent algorithms.
+          </p>
+        </div>
+      </div>
+
+      <!-- Customer-Centric -->
+      <div class="col-md-6 col-lg-3">
+        <div class="why-ai-card">
+          <div class="why-ai-icon" style="background:rgba(16,185,129,0.12);color:#10B981;">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h4 style="font-weight:800;color:#0F1638;margin-bottom:10px;">Customer-Centric</h4>
+          <p style="font-size:0.9rem;color:#4A5578;line-height:1.7;margin-bottom:0;">
+            Deliver faster, smarter, and deeply personalized experiences that turn first-time visitors into brand champions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION BANNER -->
+<section class="section-padding" style="background:#070A1C;position:relative;">
+  <div class="container">
+    <div style="background:radial-gradient(circle at top right, rgba(168, 85, 247, 0.25), transparent 50%), radial-gradient(circle at bottom left, rgba(0, 196, 255, 0.2), transparent 50%), linear-gradient(135deg, #070A1C 0%, #0F1638 100%);border:1.5px solid rgba(168, 85, 247, 0.3);border-radius:30px;padding:60px 40px;color:#FFFFFF;box-shadow:0 24px 60px rgba(7, 10, 28, 0.4);" class="text-center">
+      <div class="section-tag" style="background:rgba(168,85,247,0.15);border-color:rgba(168,85,247,0.3);color:#C084FC;margin-bottom:20px;">
+        The AI Uprising Is Here
+      </div>
+      <h2 style="font-size:clamp(2rem, 3.8vw, 3rem);font-weight:800;color:#FFFFFF;margin-bottom:18px;">
+        Ready To Deploy AI That Grows Your Business?
+      </h2>
+      <p style="font-size:1.05rem;color:#B2BDDB;max-width:640px;margin:0 auto 36px;line-height:1.8;">
+        Transform customer experience and scale direct outreach today. Talk to our artificial intelligence engineers for a custom demonstration.
+      </p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="contact.html" class="btn-lc btn-primary-lc">
+          Request AI Consultation <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="https://wa.me/919486042369?text=Hi%20Life%20Changers%20IND,%20I%20want%20to%20implement%20AI%20Chatbots%20and%20Automation!" target="_blank" class="btn-lc btn-outline-lc">
+          <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem;"></i> WhatsApp Us Now
+        </a>
+        <a href="services.html" class="btn-lc btn-outline-lc" style="color:#FFFFFF;border-color:rgba(255,255,255,0.25);">
+          View All Services <i class="fas fa-list"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="nav-logo mb-4 d-inline-flex" href="index.html">
+          <img src="assets/logo/image-mark-transparent.png" alt="Life Changers Ind Logo">
+          <div class="ms-2">
+            <div class="nav-logo-name">Life Changers Ind</div>
+            <div class="nav-logo-tag">Enlightenment to the Future</div>
+          </div>
+        </a>
+        <p class="footer-desc">
+          A premier IT &amp; Software Development Company delivering innovative digital solutions from Tirunelveli, Tamil Nadu.
+        </p>
+        <div class="footer-social">
+          <a href="https://wa.me/919486042369" class="footer-social-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/lifechangersind/" class="footer-social-ig" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/lc.ind.50" class="footer-social-fb" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/life-changers-ind-5696b720a" class="footer-social-li" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="products.html"><i class="fas fa-chevron-right"></i> Our Products</a></li>
+          <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+          <li><a href="team.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+          <li><a href="careers.html"><i class="fas fa-chevron-right"></i> Careers</a></li>
+          <li><a href="internship.html"><i class="fas fa-chevron-right"></i> Internship</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Services</h6>
+        <ul class="footer-links">
+          <li><a href="graphics-design.html"><i class="fas fa-chevron-right"></i> Graphics Design</a></li>
+          <li><a href="digital-marketing.html"><i class="fas fa-chevron-right"></i> Digital Marketing</a></li>
+          <li><a href="web-development.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+          <li><a href="software-development.html"><i class="fas fa-chevron-right"></i> Software Development</a></li>
+          <li><a href="app-development.html"><i class="fas fa-chevron-right"></i> App Development</a></li>
+          <li><a href="ai-solutions.html"><i class="fas fa-chevron-right"></i> AI Solutions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact Info</h6>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span><a href="https://maps.google.com/?q=Life+Changers+Ind+5%2F106A+JJ+Nagar+Reddiarpatti+Tirunelveli+Tamil+Nadu+627007" target="_blank" rel="noopener">5/106A, JJ Nagar, Reddiarpatti, Tirunelveli, TN 627007</a></span></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span><a href="tel:+919486042369">+91 94860 42369</a> | <a href="tel:+919943042369">+91 99430 42369</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@lifechangersind.com">info@lifechangersind.com</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon &ndash; Sat: 24 Hours</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Life Changers Ind. All rights reserved.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" title="Back to Top" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js?v=single-cursor-15"></script>
+<script src="assets/js/star-burst.js"></script>
+<script>
+  // Dynamic Scroll Progress Bar
+  window.addEventListener('scroll', function() {
+    var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    var scrolled = (winScroll / height) * 100;
+    var progressBar = document.getElementById('scrollProgressBar');
+    if (progressBar) {
+      progressBar.style.width = scrolled + '%';
+    }
+  });
+
+  // Back to top button
+  var backToTop = document.getElementById('backToTop');
+  if (backToTop) {
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 300) {
+        backToTop.style.display = 'flex';
+      } else {
+        backToTop.style.display = 'none';
+      }
+    });
+    backToTop.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+</script>
+<!-- ENQUIRE POPUP MODAL -->
+<div class="enquire-modal-backdrop" id="enquireModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="enquire-modal-dialog">
+    <div class="enquire-modal-header">
+      <div class="enquire-modal-title-wrap">
+        <span class="enquire-modal-badge" id="modalProductBadge"><i class="fas fa-layer-group me-1"></i> <span id="modalBadgeText">AI Solutions</span></span>
+        <h3 id="modalProductTitle">Deploy Autonomous <span class='gradient-text'>AI Solutions</span></h3>
+        <p>Tell us what you need and our specialized team will connect with you within 24 hours.</p>
+      </div>
+      <button type="button" class="enquire-modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="enquire-modal-body">
+      <form id="enquireModalForm">
+        <div class="row g-3">
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalName">Your Name <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalName" name="name" placeholder="Full name" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalEmail">Email Address <span class="req">*</span></label>
+            <input type="email" class="enquire-form-control" id="modalEmail" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalPhone">Phone Number</label>
+            <input type="tel" class="enquire-form-control" id="modalPhone" name="phone" placeholder="10 digit phone number" inputmode="numeric" maxlength="10" pattern="[0-9]{10}">
+          </div>
+          <div class="col-md-6 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalService">Service / Solution Interested In</label>
+            <select class="enquire-form-control" id="modalService" name="service" required>
+              <option value="" disabled>Select a service</option>
+                            <optgroup label="AI Solutions & Automation">
+                <option value="AI Chatbots">AI Chatbots (Multi-Channel & 24/7)</option>
+                <option value="AI Messaging & Telecalling">AI Messaging & Telecalling Automation</option>
+                <option value="AI Analytics">AI Predictive Analytics & Data Insights</option>
+                <option value="AI Solutions">AI Solutions (Custom Implementation)</option>
+              </optgroup>
+              <optgroup label="Other Services & Solutions">
+                <option value="Web Development">Web Development</option>
+                <option value="Graphics Design">Graphics Design</option>
+                <option value="Digital Marketing">Digital Marketing</option>
+                <option value="Software Development">Software Development</option>
+                <option value="App Development">App Development</option>
+                <option value="AI Solutions">AI Solutions</option>
+                <option value="Other">Other (Type your custom request...)</option>
+              </optgroup>
+              <optgroup label="Our Products">
+                <option value="LC Academy Learning Platform">LC Academy Learning Platform</option>
+                <option value="Create Free Resume">Create Free Resume</option>
+                <option value="Juicy Messaging Platform">Juicy Messaging Platform</option>
+                <option value="Smart Billing Software">Smart Billing Software</option>
+                <option value="WhatsApp Bulk Message Sender">WhatsApp Bulk Message Sender</option>
+              </optgroup>
+            </select>
+            <div id="modalCustomServiceWrap" style="display: none; margin-top: 10px;">
+              <input type="text" class="enquire-form-control" id="modalCustomService" name="custom_service" placeholder="Please specify your requirement..." autocomplete="off">
+            </div>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalSubject">Subject <span class="req">*</span></label>
+            <input type="text" class="enquire-form-control" id="modalSubject" name="subject" placeholder="Brief subject of your enquiry" required>
+          </div>
+          <div class="col-12 enquire-form-group mb-0">
+            <label class="enquire-form-label" for="modalMessage">Project Requirements / Message <span class="req">*</span></label>
+            <textarea class="enquire-form-control" id="modalMessage" name="message" rows="4" placeholder="Describe your goals, requirements, timeline, or any specific details..." required></textarea>
+          </div>
+          <div class="col-12">
+            <div id="modalFormError" class="alert alert-danger py-2 px-3 small d-none mb-0" role="alert"></div>
+          </div>
+          <div class="col-12 mt-2">
+            <button type="submit" class="enquire-submit-btn" id="modalSubmitBtn">
+              <span>Submit Project Enquiry</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </form>
+      <div class="enquire-success-msg" id="modalSuccessMsg">
+        <div class="enquire-success-icon"><i class="fas fa-check"></i></div>
+        <h4 style="font-weight:800; color:#0f1638; margin-bottom:8px;">Thank You!</h4>
+        <p style="color:#637092; font-size:0.95rem; margin-bottom:20px;">Your enquiry has been received successfully. Our team will contact you within 24 hours regarding <strong id="modalSuccessProductName" style="color:#3B4C8A;"></strong>.</p>
+        <button type="button" class="btn-lc btn-primary-lc" id="modalDoneBtn" style="padding:10px 24px;">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const modal = document.getElementById('enquireModal');
+    const closeBtn = document.getElementById('modalCloseBtn');
+    const doneBtn = document.getElementById('modalDoneBtn');
+    const form = document.getElementById('enquireModalForm');
+    const successMsg = document.getElementById('modalSuccessMsg');
+    const modalBadgeText = document.getElementById('modalBadgeText');
+    const modalService = document.getElementById('modalService');
+    const modalCustomServiceWrap = document.getElementById('modalCustomServiceWrap');
+    const modalCustomService = document.getElementById('modalCustomService');
+    const modalSubject = document.getElementById('modalSubject');
+    const modalSuccessProductName = document.getElementById('modalSuccessProductName');
+    const modalFormError = document.getElementById('modalFormError');
+    const modalSubmitBtn = document.getElementById('modalSubmitBtn');
+
+    if (modalService && modalCustomServiceWrap) {
+      modalService.addEventListener('change', function() {
+        if (this.value === 'Other') {
+          modalCustomServiceWrap.style.display = 'block';
+          if (modalCustomService) modalCustomService.focus();
+        } else {
+          modalCustomServiceWrap.style.display = 'none';
+        }
+      });
+    }
+
+    function openModal(serviceName, displayTitle, subjectText) {
+      if (!modal) return;
+      if (modalBadgeText) modalBadgeText.textContent = displayTitle || serviceName || 'AI Solutions';
+      if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+      if (modalCustomService) modalCustomService.value = '';
+
+      if (modalService) {
+        let matched = false;
+        for (let i = 0; i < modalService.options.length; i++) {
+          const opt = modalService.options[i];
+          if (opt.value && serviceName && opt.value.toLowerCase() === serviceName.toLowerCase()) {
+            modalService.selectedIndex = i;
+            matched = true;
+            break;
+          }
+        }
+        if (!matched) {
+          for (let i = 0; i < modalService.options.length; i++) {
+            const opt = modalService.options[i];
+            if (opt.value && serviceName && (opt.text.toLowerCase().includes(serviceName.toLowerCase()) || serviceName.toLowerCase().includes(opt.value.toLowerCase()))) {
+              modalService.selectedIndex = i;
+              matched = true;
+              break;
+            }
+          }
+        }
+        if (!matched) {
+          modalService.value = 'Other';
+          if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'block';
+          if (modalCustomService) modalCustomService.value = serviceName || '';
+        }
+      }
+
+      if (modalSubject) {
+        modalSubject.value = subjectText || ('Enquiry for ' + (displayTitle || serviceName || 'Services'));
+      }
+
+      modal.classList.add('active');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      const firstInput = document.getElementById('modalName');
+      if (firstInput) setTimeout(() => firstInput.focus(), 150);
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        form.reset();
+        if (modalCustomServiceWrap) modalCustomServiceWrap.style.display = 'none';
+        if (modalCustomService) modalCustomService.value = '';
+        form.style.display = 'block';
+        successMsg.style.display = 'none';
+        modalFormError.classList.add('d-none');
+      }, 300);
+    }
+
+    document.querySelectorAll('.open-enquiry-modal').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const service = this.getAttribute('data-service') || 'AI Solutions';
+        const title = this.getAttribute('data-title') || service;
+        const subject = this.getAttribute('data-subject') || ('Enquiry for ' + title);
+        openModal(service, title, subject);
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (doneBtn) doneBtn.addEventListener('click', closeModal);
+
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+        closeModal();
+      }
+    });
+
+    if (form) {
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        modalFormError.classList.add('d-none');
+        modalFormError.textContent = '';
+
+        const name = (document.getElementById('modalName').value || '').trim();
+        const email = (document.getElementById('modalEmail').value || '').trim();
+        const phone = (document.getElementById('modalPhone').value || '').trim();
+        let service = (modalService ? modalService.value : '') || 'AI Solutions';
+        if (service === 'Other' && modalCustomService && modalCustomService.value.trim() !== '') {
+          service = 'Other: ' + modalCustomService.value.trim();
+        }
+        const subject = (modalSubject ? modalSubject.value : '').trim();
+        const message = (document.getElementById('modalMessage').value || '').trim();
+
+        if (!name || !email || !subject || !message) {
+          modalFormError.textContent = 'Please fill in all required fields marked with *.';
+          modalFormError.classList.remove('d-none');
+          return;
+        }
+
+        const origBtnHtml = modalSubmitBtn.innerHTML;
+        modalSubmitBtn.disabled = true;
+        modalSubmitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span> Submitting...';
+
+        try {
+          const formData = new FormData();
+          formData.append('name', name);
+          formData.append('email', email);
+          formData.append('phone', phone);
+          formData.append('service', service);
+          formData.append('subject', subject);
+          formData.append('message', message);
+          formData.append('form_type', 'service_modal');
+
+          const response = await fetch('submit-form.php', {
+            method: 'POST',
+            body: formData
+          });
+
+          const result = await response.json();
+
+          if (result.success) {
+            form.style.display = 'none';
+            if (modalSuccessProductName) {
+              modalSuccessProductName.textContent = service;
+            }
+            successMsg.style.display = 'block';
+          } else {
+            modalFormError.textContent = result.message || 'Something went wrong. Please try again.';
+            modalFormError.classList.remove('d-none');
+          }
+        } catch (err) {
+          modalFormError.textContent = 'Network or server error. Please try again later or reach out via WhatsApp.';
+          modalFormError.classList.remove('d-none');
+        } finally {
+          modalSubmitBtn.disabled = false;
+          modalSubmitBtn.innerHTML = origBtnHtml;
+        }
+      });
+    }
+  })();
+</script>
+  <script src="assets/js/guided-chatbot.js?v=portrait-cutout-v2"></script>
+  <script src="assets/js/christmas-decor.js?v=about-story-snowflake-corners-1" defer></script>
+<script src="assets/js/site-audio.js?v=soft-reload-keeps-music-1" defer></script>
+</body>
+</html>
