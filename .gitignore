@@ -1,6 +1,12 @@
 ﻿.data/
-.sessions/
-log/
+.sessions
+/log/*
+!/log/
+!/log/portfolio1.png
+!/log/portfolio2.png
+!/log/portfolio3.png
+!/log/portfolio4.png
+/image/log/
 uploads/*
 !uploads/photos/
 uploads/photos/*
