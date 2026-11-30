@@ -14,3 +14,9 @@ uploads/photos/*
 !uploads/photos/dcbf7de26857ce946b189667.png
 .vscode/
 *.log
+!/log/bg1.png
+!/log/bg2.png
+!/log/bg3.png
+!/log/bg5.png
+!/log/bg6.png
+!/log/bg9.png
