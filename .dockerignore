@@ -1,0 +1,7 @@
+.data/
+.sessions/
+*.log
+.local-server-error.log
+.local-server.log
+.php-server-error.log
+.php-server.log
