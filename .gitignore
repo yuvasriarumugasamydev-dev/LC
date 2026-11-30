@@ -1,6 +1,10 @@
 ﻿.data/
 .sessions/
 log/
-uploads/
+uploads/*
+!uploads/photos/
+uploads/photos/*
+!uploads/photos/4ad1cf497ed784098ace1d81.png
+!uploads/photos/dcbf7de26857ce946b189667.png
 .vscode/
 *.log
